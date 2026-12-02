@@ -128,21 +128,9 @@ function Index() {
           <div className="offerings-grid">
             {offerings.map((offering, index) => <article key={offering.id} className="offering"><span className="offering-number" aria-hidden="true">0{index + 1}</span><div className="offering-body">
               <div className="offering-title"><h3>{offering.name}</h3><p className="offering-price">{offering.priceLabel}</p></div>
-              {'tagline' in offering && <p className="offering-tagline">{offering.tagline}</p>}
               <div className="offering-copy">{offering.copy.map(p => <p key={p}>{p}</p>)}</div>
-              {'timing' in offering && <p className="offering-timing">{offering.timing}</p>}
-              {'groups' in offering ? <>
-                <p className="includes-label">{offering.includesLabel}</p>
-                <div className="offering-groups">{offering.groups.map(group => <div key={group.title} className="offering-group">
-                  <h4>{group.title}</h4>
-                  <p className="offering-group-intro">{group.intro}</p>
-                  <ul>{group.items.map(item => <li key={item}><Check size={13} /><span>{item}</span></li>)}</ul>
-                </div>)}</div>
-                <p className="offering-note">{offering.footnote}</p>
-              </> : <>
-                <p className="includes-label">Includes:</p>
-                <ul>{offering.includes.map(item => <li key={item}><Check size={13} /><span>{item}</span></li>)}</ul>
-              </>}
+              <p className="includes-label">Includes:</p>
+              <ul>{offering.includes.map(item => <li key={item}><Check size={13} /><span>{item}</span></li>)}</ul>
               <div className="offering-action"><Button variant="link" onClick={() => inquire(offering.service)}>Inquire <ArrowRight /></Button></div>
             </div></article>)}
           </div>
