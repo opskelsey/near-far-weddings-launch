@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { ArrowRight, ArrowUp, Check, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { IntakeSection } from '@/components/intake-section';
-import { offerings, BOOKING_URL, COACH_CREDIT, COACH_CREDIT_WINDOW_DAYS } from '@/lib/wedding-offerings';
+import { offerings } from '@/lib/wedding-offerings';
 import hero from '@/assets/hero-meadow.jpg';
 import headshot from '@/assets/kelsey-marshall.jpg';
 import { getRequestOrigin } from '@/lib/origin.functions';
@@ -127,12 +127,11 @@ function Index() {
           <div className="section-heading"><h2 id="offerings-heading">Ways We Can <em>Work Together</em></h2></div>
           <div className="offerings-grid">
             {offerings.map((offering, index) => <article key={offering.id} className="offering"><span className="offering-number" aria-hidden="true">0{index + 1}</span><div className="offering-body">
-              <div className="offering-title"><h3>{offering.name}</h3><p className="offering-price">{offering.priceLabel}{'originalPrice' in offering && <del className="original-price" aria-label={`Original price $${offering.originalPrice}`}>${offering.originalPrice}</del>}</p></div>
+              <div className="offering-title"><h3>{offering.name}</h3><p className="offering-price">{offering.priceLabel}</p></div>
               <div className="offering-copy">{offering.copy.map(p => <p key={p}>{p}</p>)}</div>
               <p className="includes-label">Includes:</p>
               <ul>{offering.includes.map(item => <li key={item}><Check size={13} /><span>{item}</span></li>)}</ul>
-              {index === 0 && <p className="offering-note">Decide you’d like ongoing support? Your ${COACH_CREDIT} is credited toward a Month-Of or Wedding Planning & Management package if you book within {COACH_CREDIT_WINDOW_DAYS} days of your follow-up call.</p>}
-              <div className="offering-action">{index === 0 ? <Button asChild variant="link"><a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book Your Session <ArrowRight /></a></Button> : <Button variant="link" onClick={() => inquire(offering.service)}>Inquire <ArrowRight /></Button>}</div>
+              <div className="offering-action"><Button variant="link" onClick={() => inquire(offering.service)}>Inquire <ArrowRight /></Button></div>
             </div></article>)}
           </div>
         </section>
