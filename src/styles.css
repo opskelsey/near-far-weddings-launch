@@ -21,7 +21,9 @@
 
 @theme inline {
   --font-sans: 'DM Sans', sans-serif;
-  --font-display: 'The Seasons', 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Instrument Serif', 'The Seasons', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Instrument Serif', 'The Seasons', 'Cormorant Garamond', Georgia, serif;
+  --font-logo: 'The Seasons', 'Cormorant Garamond', Georgia, serif;
   --font-script: 'Stalemate', cursive;
   --color-gold: var(--gold);
   --color-parchment: var(--parchment);
@@ -150,7 +152,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .wedding-site p { line-height: 1.8; }
 .wedding-site em { font-family: var(--font-display); font-weight: 400; }
 .site-header { height: 99px; max-width: 1440px; padding: 0 6%; margin: auto; display: flex; align-items: center; justify-content: space-between; position: relative; }
-.wordmark { font-family: var(--font-display); font-size: 23px; line-height: 1; text-decoration: none; text-align: center; }
+.wordmark { font-family: var(--font-logo); font-size: 23px; line-height: 1; text-decoration: none; text-align: center; }
 .wordmark span { font-style: italic; color: var(--gold); font-size: .9em; }
 .wordmark small { display: block; font-family: var(--font-sans); font-size: 7px; margin-top: 8px; }
 .desktop-nav { display: flex; align-items: center; gap: 35px; font-size: 12px; }
