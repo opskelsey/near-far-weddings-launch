@@ -69,7 +69,7 @@ function AboutPage() {
           <div className="about-intro-grid">
             <div className="about-intro-copy">
               <p>I'm your logistics mastermind, your timeline keeper, and your biggest hype person on your wedding day. I help couples create stress-free celebrations, designed around the experiences that matter most to them.</p>
-              <p>I started planning events more than 10 years ago and have since directed and executed over 60 gatherings, from weddings and intimate banquets to corporate retreats and keynotes. Weddings hold a soft spot in my heart, but the variety of events I’ve worked on has taught me to be adaptable, resourceful, and quick at figuring things out when plans change. <br /><br />Planning a wedding shouldn’t mean losing sleep over spreadsheets and decisions. It should feel like you’ve got someone in your corner who has it all handled.</p>
+              <p>I started planning events more than 10 years ago and have since directed and executed over 60 gatherings, from weddings and intimate banquets to corporate retreats and keynotes. Weddings hold a soft spot in my heart, but the variety of events I’ve worked on has taught me to be adaptable, resourceful, and quick at figuring things out when plans change. <br /><br />On this day that you've dreamed about, you deserve to feel like you have someone in your corner who has it all handled.</p>
             </div>
             <div className="headshot-wrap about-headshot"><img src={headshot} alt="Kelsey Marshall among snow-covered evergreen trees" width={768} height={1152} loading="lazy" /><div className="headshot-caption" aria-hidden="true"><Star /></div></div>
           </div>
