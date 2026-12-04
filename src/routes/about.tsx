@@ -102,10 +102,8 @@ function AboutPage() {
             <div className="ornament"><span /><Star /><span /></div>
             <div className="section-heading"><h2 id="experience-heading">Where I’ve Practiced <em>the Magic</em></h2></div>
             <Carousel className="experience-carousel" opts={{ loop: true, watchDrag: false }} aria-labelledby="experience-heading">
-              <div className="experience-controls">
-                <CarouselPrevious className="experience-arrow" />
-                <CarouselNext className="experience-arrow" />
-              </div>
+              <CarouselPrevious className="experience-arrow experience-arrow-prev" variant="ghost" />
+              <CarouselNext className="experience-arrow experience-arrow-next" variant="ghost" />
               <CarouselContent>
               <CarouselItem aria-label="1 of 3: Reunion Banquet">
               <article className="experience-item">
