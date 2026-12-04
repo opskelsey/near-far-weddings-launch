@@ -16,3 +16,4 @@
 - Keep the organic palette and paper material in global CSS semantic tokens so shared controls and section surfaces remain consistent when colors change.
 - Keep the wordmark font in a separate global logo token from the display and serif tokens so site typography updates do not alter the logo.
 - Keep site photos as files committed to the repo and imported directly, not CDN asset pointers whose relative URLs only resolve on Lovable hosting, so the images load from GitHub and any other host.
+- Use the shared Embla carousel for About experience examples without autoplay or drag advancement; arrow controls keep navigation manual and preserve the existing copy and photos.

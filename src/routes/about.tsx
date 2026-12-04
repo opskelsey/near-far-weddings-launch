@@ -3,6 +3,7 @@ import { useState } from "react";
 import { ArrowRight, ArrowUp, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { IntakeSection } from "@/components/intake-section";
+import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import headshot from "@/assets/kelsey-marshall.jpg";
 import banquetTables from "@/assets/30_yr_banquet_2.jpg";
 import banquetHall from "@/assets/30yr_banquet.jpg";
@@ -100,7 +101,13 @@ function AboutPage() {
           <div className="about-section-inner">
             <div className="ornament"><span /><Star /><span /></div>
             <div className="section-heading"><h2 id="experience-heading">Where I’ve Practiced <em>the Magic</em></h2></div>
-            <div className="experience-list">
+            <Carousel className="experience-carousel" opts={{ loop: true, watchDrag: false }} aria-labelledby="experience-heading">
+              <div className="experience-controls">
+                <CarouselPrevious className="experience-arrow" />
+                <CarouselNext className="experience-arrow" />
+              </div>
+              <CarouselContent>
+              <CarouselItem aria-label="1 of 3: Reunion Banquet">
               <article className="experience-item">
                 <div className="experience-copy">
                   <span className="experience-number" aria-hidden="true">01</span>
@@ -113,7 +120,8 @@ function AboutPage() {
                   <img src={banquetHall} alt="The full banquet room filled with guests seated at round tables, watching the program" loading="lazy" />
                 </div>
               </article>
-
+              </CarouselItem>
+              <CarouselItem aria-label="2 of 3: Corporate Gatherings">
               <article className="experience-item">
                 <div className="experience-copy">
                   <span className="experience-number" aria-hidden="true">02</span>
@@ -126,7 +134,8 @@ function AboutPage() {
                   <img src={staffTeamPhoto} alt="The production team gathered on stage in front of a colorful illustrated backdrop for a group photo" loading="lazy" />
                 </div>
               </article>
-
+              </CarouselItem>
+              <CarouselItem aria-label="3 of 3: World Records">
               <article className="experience-item">
                 <div className="experience-copy">
                   <span className="experience-number" aria-hidden="true">03</span>
@@ -139,7 +148,9 @@ function AboutPage() {
                   <img className="is-tall" src={recordExit} alt="Skydivers exiting two aircraft in a line over the desert during a record attempt" loading="lazy" />
                 </div>
               </article>
-            </div>
+              </CarouselItem>
+              </CarouselContent>
+            </Carousel>
           </div>
         </section>
 
