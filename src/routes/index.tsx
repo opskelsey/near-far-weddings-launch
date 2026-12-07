@@ -101,8 +101,8 @@ function Index() {
             <img src={hero} alt="A bride and groom standing close together in a green meadow, looking toward hazy mountains in warm evening light" className="hero-image" width={1920} height={1280} fetchPriority="high" />
           </div>
           <div className="hero-inner">
-            <h1 id="hero-heading">Wedding Planning<br />& Month-Of Coordination</h1>
-            <p className="hero-copy">Considerate planning that honors your priorities, lifts the weight off your shoulders, and lets you feel cared for every step of the way. Serving the Greater Phoenix area and beyond.</p>
+            <h1 id="hero-heading">Wedding Planning<br />&amp; Coordination</h1>
+            <p className="hero-copy">Considerate planning lifts the weight off your shoulders and lets you feel cared for every step of the way.{"\u00a0"}<br />Serving the Greater Phoenix area and beyond.</p>
           </div>
         </section>
 
