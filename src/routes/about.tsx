@@ -82,17 +82,17 @@ function AboutPage() {
             <figure>
               <span className="quote-mark" aria-hidden="true">“</span>
               <blockquote>Kelsey does an absolutely amazing job with event planning! She is incredibly organized and detail-oriented, and it truly shows in her work. She goes above and beyond to make sure that everything runs smoothly. Her dedication, communication, and professionalism make all experiences enjoyable and stress-free. I would highly recommend Kelsey to anyone looking for someone who will make their special occasion memorable and beautiful. She is so great at what she does!</blockquote>
-              <figcaption>Windee Frassetto <span aria-hidden="true">·</span> Operations Manager</figcaption>
+              <figcaption>Windee</figcaption>
             </figure>
             <figure>
               <span className="quote-mark" aria-hidden="true">“</span>
               <blockquote>Kelsey is a true event-planning aficionado. She’s the full package: creative, attentive, timely, and organized. Kelsey listens to my ideas, helps me plan the best approach, and takes care of every little detail. She stays true to my vision while taking the weight of planning off my shoulders. She thinks of all the moving parts that I didn’t even know existed. I’m never worried when Kelsey takes on event planning for me. She never misses a step.</blockquote>
-              <figcaption>Hannah Torres <span aria-hidden="true">·</span> Program Manager</figcaption>
+              <figcaption>Hannah</figcaption>
             </figure>
             <figure>
               <span className="quote-mark" aria-hidden="true">“</span>
               <blockquote>Working with Kelsey is great because your brain is free to focus on what you care about. You know the details and problem-solving are handled. She’s excellent at anticipating and solving small issues before they ever reach you.</blockquote>
-              <figcaption>Alex Swindle <span aria-hidden="true">·</span> Event Photographer</figcaption>
+              <figcaption>Alex</figcaption>
             </figure>
           </div>
         </section>
