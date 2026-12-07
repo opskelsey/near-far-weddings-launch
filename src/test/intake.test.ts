@@ -22,6 +22,11 @@ describe('Intake submissions', () => {
     expect({ name: body.get('name'), email: body.get('email'), date: body.get('date'), services: body.get('services'), subject: body.get('subject') }).toEqual({ name: input.name, email: input.email, date: input.date, services: input.services, subject: 'Marshall & Rose Events — new inquiry' });
   });
   it('allows an undecided date', () => expect(intakeSchema.safeParse({ ...input, date: '' }).success).toBe(true));
+  it('accepts each newly offered service', () => {
+    for (const services of ['Planning & Coordination', 'Month-Of Coordination', 'Intimate Wedding Coordination']) {
+      expect(intakeSchema.safeParse({ ...input, services }).success).toBe(true);
+    }
+  });
   it('only confirms success when Web3Forms accepts the request', async () => {
     for (const response of [Response.json({ success: false }), Response.json({ success: true }, { status: 400 }), Response.json({})]) {
       expect(await deliverIntake(input, 'test-only', vi.fn<typeof fetch>().mockResolvedValue(response))).toEqual({ success: false });

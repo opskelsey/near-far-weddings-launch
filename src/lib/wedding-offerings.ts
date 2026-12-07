@@ -1,15 +1,21 @@
 export const offerings = [
   {
-    id: 'month-of', name: 'Month-Of Coordination', price: 1800, priceLabel: 'Starting at $1,800',
-    copy: ["My job is to take the plans you’ve made and turn them into a smooth, well-run wedding day—so you’re not answering vendor texts, tracking down the caterer, or wondering whether the cake arrived while you’re getting married."],
-    includes: ['Custom planning workbook: monthly checklist, personalized budget, and vendor recommendations', 'Master timeline, managed start to finish', 'Vendor outreach, final confirmations, and day-of point of contact', '10+ hours of on-site support', 'Setup and teardown oversight: florals, signage, décor, seating, and place cards', 'Getting-ready support', 'Ceremony cueing and reception flow, from processional to send-off', 'Gift, card, and personal item handling', 'Responsive support from the day you book, plus 2–3 final planning calls', 'Travel anywhere in the Greater Phoenix area included'],
-    service: 'Month-Of Coordination',
+    id: 'full-service', name: 'Planning & Coordination', price: 3500, priceLabel: 'Starting at $3,500',
+    copy: ["You want a celebration that feels like you — one that brings your favorite people together, makes room for the moments that matter, and feels just as meaningful as it does memorable. From the very beginning, I'll be alongside you as a trusted planning partner, helping turn your ideas and priorities into a thoughtful plan, building a team of creative professionals, managing the budget, and taking the lead on the details every step of the way. With steady guidance and an eye on what's ahead, you can spend less time worrying about what's next and more time enjoying the experience of bringing it all together."],
+    service: 'Planning & Coordination',
+    note: '',
   },
   {
-    id: 'full-service', name: 'Wedding Planning & Management', price: 3500, priceLabel: 'Starting at $3,500',
-    copy: ["From “we just got engaged” to “the last guest just left,” I’ll keep the logistics moving—budget, vendors, contracts, timeline, communication—and make sure nothing falls through the cracks."],
-    includes: ['Everything in Month-Of Coordination', 'Vendor sourcing: shortlists matched to your style and budget, plus outreach and booking support', 'Budget management and payment tracking through your wedding date', 'Attendance at venue tours, vendor meetings, and tastings', 'Contract review support: what to look for, questions to ask, and deadlines to track', 'Guest logistics: invitation and RSVP timeline, seating chart, and signage plan', 'Arranging travel accommodations', 'Monthly planning check-ins'],
-    service: 'Wedding Planning & Management',
+    id: 'month-of', name: 'Month-Of Coordination', price: 2300, priceLabel: '$2,300',
+    copy: ["You've invested time and thought into creating a celebration that feels like you. But as the wedding approaches, the vendor confirmations, setup logistics, and timeline details can quickly become another full-time responsibility. This package provides the experienced leadership you need to hand over those moving pieces. From our first call to the last dance, we'll manage the logistics so you can spend your wedding day laughing with friends, catching up with family, and enjoying every thoughtful detail alongside your guests."],
+    service: 'Month-Of Coordination',
+    note: '',
+  },
+  {
+    id: 'intimate', name: 'Intimate Wedding Coordination', price: 1800, priceLabel: '$1,800',
+    copy: ["You’ve thoughtfully planned your own celebration and are ready to hand over the logistics, so you can be fully present with your loved ones. The support you need - nothing more, nothing less."],
+    service: 'Intimate Wedding Coordination',
+    note: 'Maximum 50 guests.',
   },
 ] as const;
 
