@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUp, ArrowUpRight, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { IntakeSection } from '@/components/intake-section';
 import { offerings } from '@/lib/wedding-offerings';
-import hero from '@/assets/hero-meadow.jpg';
+import hero from '@/assets/vow-to-wander-elopements.jpg';
 import headshot from '@/assets/kelsey-marshall.jpg';
 import { getRequestOrigin } from '@/lib/origin.functions';
 
@@ -92,6 +92,7 @@ function Index() {
       <main>
         <section className="hm-hero" aria-labelledby="hero-heading">
           <div className="hm-hero-text">
+            <p className="hm-hero-eyebrow">FOR THE MOMENTS WORTH SAVORING</p>
             <h1 id="hero-heading">Wedding Planning<br /><em>&amp; Coordination</em></h1>
             <p className="hm-hero-copy">Considerate planning lifts the weight off your shoulders and lets you feel cared for every step of the way.{"\u00a0"}<br />Serving the Greater Phoenix area and beyond.</p>
             <div className="hm-hero-actions">
@@ -99,12 +100,14 @@ function Index() {
               <a href="#offerings" className="hm-link">Wedding Services <ArrowUpRight size={15} /></a>
             </div>
           </div>
-          <div className="hm-arch"><img src={hero} alt="A bride and groom standing close together in a green meadow, looking toward hazy mountains in warm evening light" width={1920} height={1280} fetchPriority="high" /></div>
+          <div className="hm-hero-media">
+            <div className="hm-arch"><img src={hero} alt="Close-up of a bride’s hands, engagement ring, lace gown, and warm-toned bouquet" width={1280} height={1920} fetchPriority="high" /></div>
+            <p className="hm-photo-caption">Photo courtesy of Vow to Wander Elopements</p>
+          </div>
         </section>
 
-        <section className="hm-statement" aria-labelledby="welcome-heading">
+        <section className="hm-statement">
           <div className="hm-wrap hm-statement-inner">
-            <h2 id="welcome-heading">Hello, and <em>congratulations!</em></h2>
             <p>Planning a wedding should feel magical, deeply personal, and full of good things to come. If it feels more like a pile of Post-Its, spreadsheets, and opinions, I’m here to help.</p>
           </div>
         </section>

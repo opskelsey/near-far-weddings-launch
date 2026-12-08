@@ -59,7 +59,7 @@ export function IntakeSection({ service, onServiceChange }: IntakeSectionProps) 
   }
 
   return (
-    <section id="inquire" className="intake section-space" aria-labelledby="intake-heading"><div className="intake-inner"><div className="intake-intro"><span aria-hidden="true" className="celestial-star">✦</span><h2 id="intake-heading">Let’s begin, shall we?{'\n'}</h2><p>Tell me about your day and I’ll reply within 1–2 business days.</p></div>
+    <section id="inquire" className="intake section-space" aria-labelledby="intake-heading"><div className="intake-inner"><div className="intake-intro"><span aria-hidden="true" className="celestial-star">✦</span><h2 id="intake-heading">Let’s begin, <em>shall we?</em></h2><p>Tell me about your day and I’ll reply within 1–2 business days.</p></div>
       <form onSubmit={submitNote} className="intake-form" aria-busy={sending}>
         <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} aria-hidden="true" />
         <div className="form-row form-names"><label>Your names <span>*</span><input name="name" autoComplete="name" maxLength={100} disabled={sending} required /></label><label htmlFor="wedding-date">Wedding date

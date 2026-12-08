@@ -1,4 +1,10 @@
 # Website roadmap
+- [x] Use the design system orange accent for the “FOR THE MOMENTS WORTH SAVORING” hero eyebrow.
+- [x] Remove “Hello, and congratulations!” from the homepage welcome strip and center its body copy.
+- [x] Style “shall we?” in the inquiry heading with green italics.
+- [x] Make the homepage hero taller like the original design.
+- [x] Add “FOR THE MOMENTS WORTH SAVORING” above the homepage hero heading.
+- [x] Replace the homepage hero photo with VTW_4074.jpg and credit Vow to Wander Elopements underneath.
 - [x] Remove the hero text glow, improve the photo crop and text contrast, and reduce the header logo's size and visual weight.
 - [x] Rename the business to Marshall & Rose Events throughout, update the hero subtitle spacing, and use the uploaded meadow photo for the hero and link preview.
 - [x] Move "Based in the Phoenix area and serving couples across the Valley, Sedona, and beyond." to the bottom of the homepage About-me section.
