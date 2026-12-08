@@ -8,19 +8,19 @@ import hero from '@/assets/vow-to-wander-elopements.jpg';
 import headshot from '@/assets/kelsey-marshall.jpg';
 import { getRequestOrigin } from '@/lib/origin.functions';
 
-const OG_IMAGE_ALT = 'A bride and groom standing close together in a green meadow, looking toward hazy mountains in warm evening light';
+const OG_IMAGE_ALT = 'Close-up of a bride’s hands, engagement ring, lace gown, and warm-toned bouquet';
 
 export const Route = createFileRoute("/")({
   component: Index,
   loader: async () => ({ origin: await getRequestOrigin() }),
   head: ({ loaderData }) => ({ meta: [
     ...(loaderData?.origin ? [
-      { property: 'og:image', content: `${loaderData.origin}/og-image.jpg` },
+      { property: 'og:image', content: `${loaderData.origin}/wedding-hands-share.jpg` },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
       { property: 'og:image:type', content: 'image/jpeg' },
       { property: 'og:image:alt', content: OG_IMAGE_ALT },
-      { name: 'twitter:image', content: `${loaderData.origin}/og-image.jpg` },
+      { name: 'twitter:image', content: `${loaderData.origin}/wedding-hands-share.jpg` },
       { name: 'twitter:image:alt', content: OG_IMAGE_ALT },
     ] : []),
     { title: 'Phoenix Wedding Planner & Month-Of Coordinator | Arizona & Beyond' },
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/")({
           alternateName: 'Marshall and Rose Events',
           url: `${loaderData.origin}/`,
           logo: `${loaderData.origin}/marshall-and-rose-logo.png`,
-          image: `${loaderData.origin}/og-image.jpg`,
+          image: `${loaderData.origin}/wedding-hands-share.jpg`,
           description: 'Wedding planning & month-of coordination based in Phoenix, Arizona. An experienced planner who can take the weight off your shoulders.',
           founder: { '@type': 'Person', name: 'Kelsey Marshall' },
           areaServed: ['Phoenix', 'Scottsdale', 'Tempe', 'Gilbert', 'Chandler', 'Mesa', 'Casa Grande', 'Apache Junction', 'Queen Creek', 'San Tan Valley', 'Arizona', 'Worldwide'],
@@ -125,7 +125,8 @@ function Index() {
             <p className="hm-section-eyebrow">01 / SERVICES</p>
             <h2 id="offerings-heading">Ways We Can <em>Work Together</em></h2>
             <div className="hm-cards">
-              {offerings.map((offering, index) => <article key={offering.id} className="hm-card">
+              {offerings.map((offering, index) => <article key={offering.id} className={`hm-card${offering.id === 'month-of' ? ' hm-card-featured' : ''}`}>
+                {offering.id === 'month-of' && <span className="hm-card-badge">Popular option</span>}
                 <div className="hm-card-top"><span aria-hidden="true">0{index + 1}</span><p className="offering-price">{offering.priceLabel}</p></div>
                 <h3>{offering.name}</h3>
                 <div className="hm-card-copy">{offering.copy.map(p => <p key={p}>{p}</p>)}</div>

@@ -91,6 +91,7 @@
   --popover: var(--background);
   --popover-foreground: var(--foreground);
   --primary: oklch(0.45 0.075 118);
+  --deep-olive: #525B27;
   --primary-foreground: oklch(0.985 0.012 85);
   --secondary: oklch(0.76 0.052 115);
   --secondary-foreground: oklch(0.27 0.035 118);
@@ -567,6 +568,13 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .wedding-site .hm-card-copy p, .wedding-site .hm-about-copy > p, .wedding-site .hm-card-note { line-height: 1.65; }
 .hm-card-note { margin-top: 12px; font-size: 13px; font-style: italic; color: var(--muted-foreground); }
 .hm-card-action { margin-top: auto; padding-top: 28px; }
+.home .hm-card-featured { position: relative; background: var(--deep-olive); color: var(--background); }
+.home .hm-card-featured .hm-card-top { color: inherit; border-color: color-mix(in oklch, var(--background) 30%, transparent); }
+.home .hm-card-featured h3, .home .hm-card-featured .hm-card-copy, .home .hm-card-featured .hm-card-note { color: inherit; }
+.home .hm-card-featured .hm-link { color: inherit; border-color: currentColor; }
+.home .hm-card-featured .hm-link:hover { color: var(--lace); }
+.home .hm-card-featured .hm-link:focus-visible { outline-color: var(--background); }
+.home .hm-card-badge { position: absolute; top: -14px; left: 28px; padding: 7px 14px; border: 1px solid var(--deep-olive); border-radius: 999px; background: var(--background); color: var(--deep-olive); font-size: 10px; line-height: 1.4; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 
 .hm-about { padding-block: 104px; background: color-mix(in oklch, var(--lace) 60%, var(--background)); }
 .hm-about-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 96px; align-items: center; }
@@ -639,6 +647,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .about-page .about-intro-grid { max-width: 1152px; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 96px; }
 .about-page .about-intro-copy { font-family: var(--font-sans); font-size: 13px; font-weight: 400; line-height: 1.65; color: var(--foreground); }
 .about-page .about-intro-copy p { line-height: 1.65; }
+.about-page .about-portrait { width: 100%; max-width: 420px; justify-self: end; }
 .about-page .about-headshot { width: 100%; max-width: 420px; padding: 10px; border: 0; border-radius: 999px 999px 0 0; background: color-mix(in oklch, var(--eucalyptus) 28%, var(--background)); }
 .about-page .about-headshot > img { width: 100%; aspect-ratio: .8; border-radius: 999px 999px 0 0; object-fit: cover; object-position: center 40%; }
 
@@ -647,7 +656,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .about-page .about-kind-words .testimonials-grid { max-width: 1152px; margin-top: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .about-page .about-kind-words .testimonials-grid figure { display: flex; flex-direction: column; padding: 28px; border: 0; background: var(--lace); }
 .about-page .about-kind-words .testimonials-grid figure + figure { border: 0; }
-.about-page .about-kind-words .quote-mark { height: 40px; margin: 0 0 20px; font-family: var(--font-editorial); font-size: 52px; line-height: 1; color: var(--gold); }
+.about-page .about-kind-words .quote-mark { height: 32px; margin: 0 0 4px; font-family: var(--font-editorial); font-size: 52px; line-height: 1; color: var(--gold); }
 .about-page .about-kind-words blockquote { margin: 0 0 28px; font-family: var(--font-sans); font-size: 13px; font-style: normal; font-weight: 400; line-height: 1.65; color: var(--foreground); }
 .about-page .about-kind-words figcaption { margin-top: auto; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-clay); }
 
@@ -688,9 +697,16 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .about-page .about-intro { padding-top: 48px; }
   .about-page .about-page-title { margin-bottom: 40px; font-size: clamp(44px, 13vw, 60px); }
   .about-page .about-intro-grid { grid-template-columns: 1fr; gap: 40px; }
-  .about-page .about-headshot { max-width: 320px; justify-self: center; order: -1; }
+  .about-page .about-portrait { max-width: 320px; justify-self: center; order: -1; }
+  .about-page .about-headshot { max-width: 320px; justify-self: center; }
   .about-page .about-kind-words h2, .about-page .experience .section-heading h2 { font-size: clamp(40px, 12vw, 54px); }
   .about-page .about-kind-words .testimonials-grid figure { padding: 24px 22px; }
   .about-page .experience-copy h3 { font-size: 36px; }
   .about-page .nav-cta { min-height: 44px; }
 }
+
+/* Equal text rows keep the action underline from shifting the navigation baseline. */
+:is(.home, .about-page) .desktop-nav > a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; line-height: 20px; border: 0; }
+:is(.home, .about-page) .desktop-nav > .nav-cta { position: relative; height: 44px; gap: 8px; }
+:is(.home, .about-page) .desktop-nav > .nav-cta::after { content: ''; position: absolute; left: 0; right: 0; top: calc(50% + 16px); height: 1px; background: var(--primary); }
+:is(.home, .about-page) .mobile-nav a { align-items: center; min-height: 44px; line-height: 20px; }

@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUp, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { IntakeSection } from "@/components/intake-section";
 import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
-import headshot from "@/assets/kelsey-marshall.jpg";
+import headshot from "@/assets/kelsey-marshall-desert.jpg";
 import banquetTables from "@/assets/30_yr_banquet_2.jpg";
 import banquetHall from "@/assets/30yr_banquet.jpg";
 import staffMeetingArena from "@/assets/staff_meeting.jpg";
@@ -69,7 +69,7 @@ function AboutPage() {
               <p>I'm your logistics mastermind, your timeline keeper, and your biggest hype person on your wedding day. I help couples create stress-free celebrations, designed around the experiences that matter most to them.</p>
               <p>I started planning events more than 10 years ago and have since directed and executed over 60 gatherings, from weddings and intimate banquets to corporate retreats and keynotes. Weddings hold a soft spot in my heart, but the variety of events I’ve worked on has taught me to be adaptable, resourceful, and quick at figuring things out when plans change. <br /><br />On this day that you've dreamed about, you deserve to have someone in your corner who has all the details handled.</p>
             </div>
-            <div className="headshot-wrap about-headshot"><img src={headshot} alt="Kelsey Marshall among snow-covered evergreen trees" width={768} height={1152} loading="lazy" /><div className="headshot-caption" aria-hidden="true"><Star /></div></div>
+            <figure className="about-portrait"><div className="headshot-wrap about-headshot"><img src={headshot} alt="Kelsey Marshall holding a bouquet in front of desert red-rock cliffs" width={1280} height={1920} fetchPriority="high" /></div><figcaption className="hm-photo-caption">Photo courtesy of Vow to Wander Elopements</figcaption></figure>
           </div>
         </section>
 

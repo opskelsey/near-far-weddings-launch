@@ -1,4 +1,9 @@
 # Website roadmap
+- [x] Set the homepage shared-link image to its hands-and-bouquet photo without the arch frame.
+- [x] Align header navigation text and place the action underline below it across screen sizes.
+- [x] Highlight Month-Of Coordination with guide olive fill and a Popular option label.
+- [x] Replace the About portrait with VTW_6503.jpg and add a matching photo credit.
+- [x] Tighten the whitespace beneath each About testimonial quotation mark.
 - [x] Restyle About with the homepage typography, palette, surfaces, controls, and spacing while preserving its content and carousel.
 - [x] Keep only the second half of the homepage list closing line italicized.
 - [x] Adjust the homepage services-section background to better match the original design.
