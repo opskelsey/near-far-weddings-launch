@@ -98,7 +98,7 @@ function AboutPage() {
         <section className="experience section-space" aria-labelledby="experience-heading">
           <div className="about-section-inner">
             <div className="ornament"><span /><Star /><span /></div>
-            <div className="section-heading"><h2 id="experience-heading">Where I’ve Practiced <em>the Magic</em></h2></div>
+            <div className="section-heading"><h2 id="experience-heading">Memorable&nbsp;<em>Moments</em></h2></div>
             <Carousel className="experience-carousel" opts={{ loop: true, watchDrag: false }} aria-labelledby="experience-heading">
               <CarouselPrevious className="experience-arrow experience-arrow-prev" variant="ghost" />
               <CarouselNext className="experience-arrow experience-arrow-next" variant="ghost" />
