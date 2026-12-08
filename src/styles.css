@@ -574,7 +574,9 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .home .hm-card-featured .hm-link { color: inherit; border-color: currentColor; }
 .home .hm-card-featured .hm-link:hover { color: var(--lace); }
 .home .hm-card-featured .hm-link:focus-visible { outline-color: var(--background); }
-.home .hm-card-badge { position: absolute; top: -14px; left: 28px; padding: 7px 14px; border: 1px solid var(--deep-olive); border-radius: 999px; background: var(--background); color: var(--deep-olive); font-size: 10px; line-height: 1.4; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.hm-card-top-left { display: inline-flex; align-items: center; gap: 12px; }
+.home .hm-card-popular { display: inline-flex; align-items: center; gap: 6px; padding-left: 12px; border-left: 1px solid color-mix(in oklch, var(--background) 30%, transparent); color: var(--lace); font-size: 9px; line-height: 1.4; letter-spacing: .12em; white-space: nowrap; }
+.home .hm-card-popular > span { font-size: 11px; line-height: 1; }
 
 .hm-about { padding-block: 104px; background: color-mix(in oklch, var(--lace) 60%, var(--background)); }
 .hm-about-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 96px; align-items: center; }

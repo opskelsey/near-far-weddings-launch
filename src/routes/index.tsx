@@ -126,8 +126,7 @@ function Index() {
             <h2 id="offerings-heading">Ways We Can <em>Work Together</em></h2>
             <div className="hm-cards">
               {offerings.map((offering, index) => <article key={offering.id} className={`hm-card${offering.id === 'month-of' ? ' hm-card-featured' : ''}`}>
-                {offering.id === 'month-of' && <span className="hm-card-badge">Popular option</span>}
-                <div className="hm-card-top"><span aria-hidden="true">0{index + 1}</span><p className="offering-price">{offering.priceLabel}</p></div>
+                <div className="hm-card-top"><span className="hm-card-top-left"><span aria-hidden="true">0{index + 1}</span>{offering.id === 'month-of' && <span className="hm-card-popular"><span aria-hidden="true">✦</span>Popular option</span>}</span><p className="offering-price">{offering.priceLabel}</p></div>
                 <h3>{offering.name}</h3>
                 <div className="hm-card-copy">{offering.copy.map(p => <p key={p}>{p}</p>)}</div>
                 {offering.note && <p className="hm-card-note">{offering.note}</p>}
