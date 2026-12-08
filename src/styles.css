@@ -522,7 +522,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 
 .hm-hero { max-width: 1280px; margin-inline: auto; padding: 88px 5% 96px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 64px; align-items: center; }
 .wedding-site .hm-hero h1 { font-size: clamp(48px, 7.4vw, 104px); line-height: .94; letter-spacing: -.035em; }
-.wedding-site .hm-hero-copy { max-width: 480px; margin-top: 28px; font-size: 18px; line-height: 1.65; color: var(--foreground); }
+.wedding-site .hm-hero-copy { font-weight: 400; max-width: 480px; margin-top: 28px; font-size: 18px; line-height: 1.65; color: var(--foreground); }
 .hm-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px; margin-top: 32px; }
 .hm-hero .hm-arch { justify-self: end; max-width: 440px; }
 
@@ -534,10 +534,10 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-fit { padding-block: 104px; }
 .hm-fit-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 64px; align-items: start; }
 .wedding-site .hm-fit h2 { font-size: clamp(42px, 5.4vw, 76px); line-height: .98; letter-spacing: -.03em; }
-.hm-fit ul { font-size: 17px; line-height: 1.5; }
+.hm-fit ul { font-size: 18px; line-height: 1.65; font-weight: 400; }
 .hm-fit li { display: flex; gap: 14px; align-items: baseline; padding: 18px 0; border-top: 1px solid var(--border); }
 .hm-fit li:last-child { border-bottom: 1px solid var(--border); }
-.hm-fit ul em { font-family: var(--font-sans); font-style: italic; font-weight: 500; }
+.hm-fit ul em { font-family: var(--font-sans); font-style: italic; font-weight: 400; }
 .wedding-site .hm-fit-close { margin-top: 26px; font-family: var(--font-editorial); font-style: italic; font-size: 28px; line-height: 1.2; letter-spacing: -.01em; }
 
 .hm-offerings { padding-block: 104px; background: var(--secondary); }
@@ -546,10 +546,10 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .hm-card { display: flex; flex-direction: column; padding: 24px 28px 28px; background: color-mix(in oklch, var(--background) 86%, var(--secondary)); }
 .hm-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--foreground); }
-.wedding-site .hm-card-top p { line-height: 1.4; }
+.wedding-site .hm-card-top p { margin: 0; font-size: 11px; font-weight: 600; line-height: 1.4; color: inherit; }
 .hm-card h3 { margin-top: 52px; font-size: 40px; line-height: 1; letter-spacing: -.025em; }
-.hm-card-copy { margin-top: 16px; font-size: 15px; color: var(--foreground); }
-.wedding-site .hm-card-copy p, .wedding-site .hm-about-copy > p { line-height: 1.65; }
+.hm-card-copy { margin-top: 16px; font-size: 18px; font-weight: 400; color: var(--foreground); }
+.wedding-site .hm-card-copy p, .wedding-site .hm-about-copy > p, .wedding-site .hm-card-note { line-height: 1.65; }
 .hm-card-note { margin-top: 12px; font-size: 14px; font-style: italic; color: var(--muted-foreground); }
 .hm-card-action { margin-top: auto; padding-top: 28px; }
 
@@ -558,8 +558,8 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-about .hm-arch { max-width: 420px; }
 .hm-about .hm-arch img { object-position: center 40%; }
 .wedding-site .hm-about-copy h2 { margin-bottom: 28px; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; }
-.hm-about-copy > p { max-width: 560px; margin-bottom: 18px; font-size: 17px; color: var(--foreground); }
-.hm-about-copy strong { font-weight: 600; color: var(--foreground); }
+.hm-about-copy > p { max-width: 560px; margin-bottom: 18px; font-size: 18px; font-weight: 400; color: var(--foreground); }
+.hm-about-copy strong { font-weight: 500; color: var(--foreground); }
 .hm-about-copy .hm-link { margin-top: 12px; }
 
 .home .intake { padding-block: 104px; }
@@ -569,7 +569,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .home .intake-intro > p:not(.eyebrow) { max-width: none; margin-inline: auto; font-size: 18px; line-height: 1.65; color: var(--foreground); }
 .home .primary-cta { height: 48px; border-radius: 999px; font-size: 14px; font-weight: 600; }
 .home .intake-form label, .home .intake-form legend { font-size: 13px; }
-.home .intake-form input, .home .intake-form select, .home .date-trigger { font-size: 15px; height: 48px; }
+.home .intake-form input, .home .intake-form select, .home .date-trigger { font-size: 16px; font-weight: 400; height: 48px; }
 .home .footer-location { font-size: 20px; }
 
 .hm-footer { max-width: 1280px; margin-inline: auto; padding: 36px 5% 0; }
@@ -584,6 +584,11 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .hm-link, .home .nav-cta { min-height: 44px; align-items: flex-end; padding-bottom: 8px; }
   .hm-footer-row nav a { display: inline-flex; align-items: center; min-height: 44px; }
   .hm-footer-bottom a[aria-label="Back to top"] { min-height: 44px; min-width: 44px; }
+}
+@media (max-width: 1100px) {
+  .hm-cards { grid-template-columns: 1fr; }
+  .hm-card h3 { margin-top: 28px; }
+  .hm-card-copy { max-width: 720px; }
 }
 @media (max-width: 1000px) {
   .hm-hero { gap: 40px; padding-block: 64px 72px; }
@@ -604,8 +609,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .hm-fit, .hm-offerings, .hm-about, .home .intake { padding-block: 60px; }
   .wedding-site .hm-offerings h2 { margin-bottom: 32px; }
   .hm-card { padding: 22px 22px 24px; }
-  .wedding-site .hm-hero-copy, .home .intake-intro > p:not(.eyebrow) { font-size: 17px; }
-  .hm-fit ul, .hm-about-copy > p { font-size: 16px; }
+
   .hm-footer-row { grid-template-columns: 1fr; justify-items: center; gap: 14px; text-align: center; }
   .hm-footer-row .wordmark, .hm-footer-row nav { justify-self: center; }
 }
