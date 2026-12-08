@@ -63,7 +63,7 @@ function AboutPage() {
       <main>
         <section className="about-intro section-space" aria-labelledby="about-page-heading">
           <div className="ornament"><span /><Star /><span /></div>
-          <h1 id="about-page-heading" className="about-page-title">Hello, I’m <em>Kelsey</em></h1>
+          <h1 id="about-page-heading" className="about-page-title">Hello! I’m <em>Kelsey.</em></h1>
           <div className="about-intro-grid">
             <div className="about-intro-copy">
               <p>I'm your logistics mastermind, your timeline keeper, and your biggest hype person on your wedding day. I help couples create stress-free celebrations, designed around the experiences that matter most to them.</p>
