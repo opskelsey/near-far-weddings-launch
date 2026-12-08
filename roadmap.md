@@ -1,4 +1,6 @@
 # Website roadmap
+- [x] Restyle About with the homepage typography, palette, surfaces, controls, and spacing while preserving its content and carousel.
+- [x] Keep only the second half of the homepage list closing line italicized.
 - [x] Adjust the homepage services-section background to better match the original design.
 - [x] Audit homepage text colors for espresso rather than hard black.
 - [x] Center the hero photo credit, remove its hyphen, and make it lighter.

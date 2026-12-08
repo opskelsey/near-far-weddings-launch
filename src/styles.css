@@ -551,6 +551,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-fit li { display: flex; gap: 14px; align-items: baseline; padding: 15px 0; }
 .hm-fit ul em { font-family: var(--font-sans); font-style: italic; font-weight: 400; }
 .wedding-site .hm-fit-close { grid-column: 1 / -1; margin-top: 0; font-family: var(--font-editorial); font-style: italic; font-size: 28px; line-height: 1.2; letter-spacing: -.01em; text-align: center; }
+.hm-fit-close span { font-style: normal; }
 
 .hm-offerings { padding-block: 104px; background: color-mix(in oklch, var(--lace) 24%, var(--background)); }
 .wedding-site .hm-offerings h2 { margin-bottom: 48px; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; }
@@ -617,4 +618,76 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .wedding-site .hm-offerings h2 { margin-bottom: 32px; }
   .hm-card { padding: 22px 22px 24px; }
 
+}
+
+/* About: carry over the homepage editorial typography, surfaces, and controls */
+.about-page { --border: var(--hairline); background: var(--background); }
+.about-page .intake-form { --border: oklch(0.49 0.05 65 / 35%); }
+.about-page .site-header { max-width: 1280px; height: 92px; padding: 0 5%; border-bottom: 1px solid var(--border); }
+.about-page .nav-cta { height: auto; min-height: 0; padding: 0 0 6px; gap: 8px; border: 0; border-bottom: 1px solid var(--primary); border-radius: 0; background: transparent; box-shadow: none; color: var(--foreground); font-size: 13px; font-weight: 500; }
+.about-page .nav-cta:hover { background: transparent; color: var(--primary); }
+.about-page .desktop-nav { font-size: 13px; font-weight: 500; }
+.about-page h1, .about-page h2, .about-page h3, .about-page em { font-family: var(--font-editorial); font-weight: 400; }
+.about-page h1 em, .about-page h2 em { color: var(--primary); font-style: italic; }
+.about-page .ornament, .about-page .headshot-caption { display: none; }
+.about-page .section-space { padding: 104px 5%; }
+.about-page .about-intro { padding-top: 72px; background: var(--background); }
+.about-page .about-page-title { margin-bottom: 64px; font-size: clamp(52px, 6.4vw, 88px); line-height: .96; letter-spacing: -.03em; }
+.about-page .about-intro-grid { max-width: 1152px; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 96px; }
+.about-page .about-intro-copy { font-family: var(--font-sans); font-size: 13px; font-weight: 400; line-height: 1.65; color: var(--foreground); }
+.about-page .about-intro-copy p { line-height: 1.65; }
+.about-page .about-headshot { width: 100%; max-width: 420px; padding: 10px; border: 0; border-radius: 999px 999px 0 0; background: color-mix(in oklch, var(--eucalyptus) 28%, var(--background)); }
+.about-page .about-headshot > img { width: 100%; aspect-ratio: .8; border-radius: 999px 999px 0 0; object-fit: cover; object-position: center 40%; }
+
+.about-page .about-kind-words { background: color-mix(in oklch, var(--lace) 24%, var(--background)); color: var(--foreground); text-align: left; }
+.about-page .about-kind-words h2 { max-width: 1152px; margin: 0 auto 48px; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; text-align: left; }
+.about-page .about-kind-words .testimonials-grid { max-width: 1152px; margin-top: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.about-page .about-kind-words .testimonials-grid figure { display: flex; flex-direction: column; padding: 28px; border: 0; background: var(--lace); }
+.about-page .about-kind-words .testimonials-grid figure + figure { border: 0; }
+.about-page .about-kind-words .quote-mark { height: 40px; margin: 0 0 20px; font-family: var(--font-editorial); font-size: 52px; line-height: 1; color: var(--gold); }
+.about-page .about-kind-words blockquote { margin: 0 0 28px; font-family: var(--font-sans); font-size: 13px; font-style: normal; font-weight: 400; line-height: 1.65; color: var(--foreground); }
+.about-page .about-kind-words figcaption { margin-top: auto; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+
+.about-page .experience { background: var(--background); }
+.about-page .about-section-inner { max-width: 1152px; }
+.about-page .experience .section-heading { margin-bottom: 48px; text-align: left; }
+.about-page .experience .section-heading h2 { max-width: none; margin: 0; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; text-align: left; }
+.about-page .experience-number { margin-bottom: 20px; font-family: var(--font-sans); font-size: 11px; font-weight: 600; letter-spacing: .18em; color: var(--gold); }
+.about-page .experience-copy h3 { margin-bottom: 20px; font-size: 40px; line-height: 1; letter-spacing: -.025em; }
+.about-page .experience-copy p { font-family: var(--font-sans); font-size: 13px; font-weight: 400; line-height: 1.65; color: var(--foreground); }
+.about-page .experience-photos img { border-color: var(--hairline); }
+
+.about-page .intake { padding-block: 104px; background: var(--lace); }
+.about-page .intake-inner { grid-template-columns: 1fr; max-width: 680px; gap: 40px; }
+.about-page .intake-intro { text-align: center; }
+.about-page .intake-intro h2 { font-size: clamp(48px, 6.4vw, 88px); line-height: .96; letter-spacing: -.03em; }
+.about-page .intake-intro > p:not(.eyebrow) { max-width: none; margin-inline: auto; font-size: 13px; line-height: 1.65; color: var(--foreground); }
+.about-page .primary-cta { height: 48px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.about-page .primary-cta:hover { background: var(--foreground); }
+.about-page .intake-form label, .about-page .intake-form legend { font-size: 13px; }
+.about-page .intake-form input, .about-page .intake-form select, .about-page .date-trigger { height: 48px; font-size: 16px; font-weight: 400; }
+
+.about-page .site-footer { max-width: 1280px; margin-inline: auto; padding: 36px 5% 0; }
+.about-page .footer-contact { display: block; margin: 0; text-align: center; }
+.about-page .footer-contact .celestial-star { display: none; }
+.about-page .footer-location { font-family: var(--font-sans); font-size: 13px; font-style: italic; font-weight: 400; line-height: 1.65; color: var(--foreground); }
+.about-page .footer-bottom { max-width: none; height: 64px; margin-top: 28px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted-foreground); }
+
+@media (max-width: 1000px) {
+  .about-page .section-space, .about-page .intake { padding-block: 80px; }
+  .about-page .about-intro { padding-top: 64px; }
+  .about-page .about-intro-grid { gap: 48px; }
+  .about-page .about-kind-words .testimonials-grid { max-width: 680px; grid-template-columns: 1fr; }
+  .about-page .experience-item { gap: 40px; }
+}
+@media (max-width: 700px) {
+  .about-page .section-space, .about-page .intake { padding: 60px 7%; }
+  .about-page .about-intro { padding-top: 48px; }
+  .about-page .about-page-title { margin-bottom: 40px; font-size: clamp(44px, 13vw, 60px); }
+  .about-page .about-intro-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-page .about-headshot { max-width: 320px; justify-self: center; order: -1; }
+  .about-page .about-kind-words h2, .about-page .experience .section-heading h2 { font-size: clamp(40px, 12vw, 54px); }
+  .about-page .about-kind-words .testimonials-grid figure { padding: 24px 22px; }
+  .about-page .experience-copy h3 { font-size: 36px; }
+  .about-page .nav-cta { min-height: 44px; }
 }
