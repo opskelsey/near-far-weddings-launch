@@ -143,9 +143,7 @@ function Index() {
 
       <footer className="hm-footer">
         <div className="hm-footer-row">
-          <a href="#top" className="wordmark" aria-label="Marshall & Rose Events home">MARSHALL <span>&</span> ROSE<small>E V E N T S</small></a>
           <p className="footer-location">Arizona-rooted, travel bag ready.</p>
-          <nav aria-label="Footer navigation"><a href="#offerings">Wedding Services</a><Link to="/about">About</Link></nav>
         </div>
         <div className="hm-footer-bottom"><span>© 2026 Marshall & Rose Events</span><Button asChild variant="ghost" size="icon"><a href="#top" aria-label="Back to top"><ArrowUp size={17} /></a></Button></div>
       </footer>
