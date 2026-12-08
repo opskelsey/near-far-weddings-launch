@@ -28,6 +28,9 @@
   --font-script: 'Stalemate', cursive;
   --color-gold: var(--gold);
   --color-parchment: var(--parchment);
+  --color-lace: var(--lace);
+  --color-hairline: var(--hairline);
+  --color-eucalyptus: var(--eucalyptus);
   --color-hero-wash: var(--hero-wash);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -77,6 +80,9 @@
   --foreground: oklch(0.31 0.031 57);
   --gold: oklch(0.49 0.076 65);
   --parchment: oklch(0.87 0.034 85);
+  --lace: oklch(0.920 0.024 88);
+  --hairline: oklch(0.864 0.026 89);
+  --eucalyptus: oklch(0.707 0.034 129);
   --hero-wash: oklch(0.963 0.012 90 / 82%);
   --card: oklch(0.93 0.022 85);
   --card-foreground: var(--foreground);
@@ -116,6 +122,9 @@
   --foreground: oklch(0.95 0.018 85);
   --gold: oklch(0.76 0.075 65);
   --parchment: oklch(0.31 0.028 57);
+  --lace: oklch(0.31 0.028 57);
+  --hairline: oklch(0.42 0.026 90);
+  --eucalyptus: oklch(0.5 0.035 130);
   --hero-wash: oklch(0.26 0.024 57 / 82%);
   --card: var(--parchment);
   --popover: var(--parchment);
@@ -504,6 +513,8 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 1200px) and (min-width: 701px) { .hero-inner { padding: 0 8% 0 50%; } .hero-inner::before { left: 46%; right: 4%; height: 420px; } }
 
 /* Homepage editorial layout — scoped to .home / hm-* so the other pages keep their own layout */
+.home { --border: var(--hairline); }
+.home .intake-form { --border: oklch(0.49 0.05 65 / 35%); }
 .hm-wrap { max-width: 1280px; margin-inline: auto; padding-inline: 5%; }
 .home .site-header { max-width: 1280px; height: 92px; padding: 0 5%; border-bottom: 1px solid var(--border); }
 .home .nav-cta { height: auto; padding: 0 0 6px; gap: 8px; border: 0; border-bottom: 1px solid var(--primary); }
@@ -517,7 +528,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-link:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
 .hm-pill:hover, .home .primary-cta:hover { background: var(--foreground); }
 .hm-pill { height: 48px; padding: 0 26px; gap: 10px; border-radius: 999px; box-shadow: none; font-size: 14px; font-weight: 600; }
-.hm-arch { width: 100%; padding: 10px; border-radius: 999px 999px 0 0; background: color-mix(in oklch, var(--secondary) 45%, var(--background)); }
+.hm-arch { width: 100%; padding: 10px; border-radius: 999px 999px 0 0; background: color-mix(in oklch, var(--eucalyptus) 28%, var(--background)); }
 .hm-arch img { display: block; width: 100%; aspect-ratio: .8; object-fit: cover; border-radius: 999px 999px 0 0; }
 
 .hm-hero { max-width: 1280px; margin-inline: auto; padding: 88px 5% 96px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 64px; align-items: center; }
@@ -540,11 +551,10 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-fit ul em { font-family: var(--font-sans); font-style: italic; font-weight: 400; }
 .wedding-site .hm-fit-close { margin-top: 26px; font-family: var(--font-editorial); font-style: italic; font-size: 28px; line-height: 1.2; letter-spacing: -.01em; }
 
-.hm-offerings { padding-block: 104px; background: var(--secondary); }
+.hm-offerings { padding-block: 104px; background: var(--background); }
 .wedding-site .hm-offerings h2 { margin-bottom: 48px; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; }
-.home .hm-offerings h2 em { color: var(--secondary-foreground); }
 .hm-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.hm-card { display: flex; flex-direction: column; padding: 24px 28px 28px; background: color-mix(in oklch, var(--background) 86%, var(--secondary)); }
+.hm-card { display: flex; flex-direction: column; padding: 24px 28px 28px; background: var(--lace); }
 .hm-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--foreground); }
 .wedding-site .hm-card-top p { margin: 0; font-size: 11px; font-weight: 600; line-height: 1.4; color: inherit; }
 .hm-card h3 { margin-top: 52px; font-size: 40px; line-height: 1; letter-spacing: -.025em; }
@@ -553,7 +563,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-card-note { margin-top: 12px; font-size: 13px; font-style: italic; color: var(--muted-foreground); }
 .hm-card-action { margin-top: auto; padding-top: 28px; }
 
-.hm-about { padding-block: 104px; background-color: var(--background); background-image: url('./assets/organic-paper.jpg'); background-size: 640px 640px; background-blend-mode: multiply; }
+.hm-about { padding-block: 104px; background: color-mix(in oklch, var(--lace) 60%, var(--background)); }
 .hm-about-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 96px; align-items: center; }
 .hm-about .hm-arch { max-width: 420px; }
 .hm-about .hm-arch img { object-position: center 40%; }
@@ -562,7 +572,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-about-copy strong { font-weight: 500; color: var(--foreground); }
 .hm-about-copy .hm-link { margin-top: 12px; }
 
-.home .intake { padding-block: 104px; }
+.home .intake { padding-block: 104px; background: var(--lace); }
 .home .intake-inner { grid-template-columns: 1fr; max-width: 680px; gap: 40px; }
 .home .intake-intro { text-align: center; }
 .home .intake-intro h2 { font-size: clamp(48px, 6.4vw, 88px); line-height: .96; letter-spacing: -.03em; }
