@@ -532,7 +532,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-arch img { display: block; width: 100%; aspect-ratio: .8; object-fit: cover; border-radius: 999px 999px 0 0; }
 
 .hm-hero { max-width: 1280px; min-height: clamp(680px, 62vw, 820px); margin-inline: auto; padding: 88px 5% 96px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 64px; align-items: center; }
-.hm-hero-eyebrow { margin-bottom: 24px; font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+.hm-hero-eyebrow, .hm-section-eyebrow, .hm-about-copy > .hm-section-eyebrow { margin-bottom: 24px; font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
 .wedding-site .hm-hero h1 { font-size: clamp(48px, 7.4vw, 104px); line-height: .94; letter-spacing: -.035em; }
 .wedding-site .hm-hero-copy { font-weight: 400; max-width: 360px; margin-top: 28px; font-size: 13px; line-height: 1.65; color: var(--foreground); }
 .hm-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px; margin-top: 32px; }
