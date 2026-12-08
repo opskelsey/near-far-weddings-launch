@@ -538,23 +538,21 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px; margin-top: 32px; }
 .hm-hero-media { width: 100%; max-width: 440px; justify-self: end; }
 .hm-hero .hm-arch { max-width: none; }
-.hm-photo-caption { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 12px; font-size: 9px; font-weight: 500; line-height: 1.5; letter-spacing: .12em; text-align: center; text-transform: uppercase; color: var(--muted-foreground); }
-.hm-photo-caption::before { content: ""; width: 22px; height: 1px; flex: 0 0 auto; background: var(--primary); }
+.hm-photo-caption { margin-top: 12px; font-size: 9px; font-weight: 400; line-height: 1.5; letter-spacing: .12em; text-align: center; text-transform: uppercase; color: color-mix(in oklch, var(--muted-foreground) 65%, var(--background)); }
 
 .hm-statement { border-block: 1px solid var(--border); }
 .hm-statement-inner { padding-block: 56px; }
-.wedding-site .hm-statement p { max-width: 920px; margin-inline: auto; font-family: var(--font-editorial); font-size: clamp(24px, 2.7vw, 36px); line-height: 1.2; letter-spacing: -.015em; text-align: center; text-wrap: pretty; }
+.wedding-site .hm-statement p { max-width: 920px; margin-inline: auto; font-family: var(--font-sans); font-size: 13px; font-weight: 400; line-height: 1.65; letter-spacing: 0; text-align: center; text-wrap: pretty; }
 
 .hm-fit { padding-block: 104px; }
 .hm-fit-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 64px; align-items: start; }
 .wedding-site .hm-fit h2 { font-size: clamp(42px, 5.4vw, 76px); line-height: .98; letter-spacing: -.03em; }
 .hm-fit ul { font-size: 13px; line-height: 1.65; font-weight: 400; }
-.hm-fit li { display: flex; gap: 14px; align-items: baseline; padding: 15px 0; border-top: 1px solid var(--border); }
-.hm-fit li:last-child { border-bottom: 1px solid var(--border); }
+.hm-fit li { display: flex; gap: 14px; align-items: baseline; padding: 15px 0; }
 .hm-fit ul em { font-family: var(--font-sans); font-style: italic; font-weight: 400; }
-.wedding-site .hm-fit-close { margin-top: 26px; font-family: var(--font-editorial); font-style: italic; font-size: 28px; line-height: 1.2; letter-spacing: -.01em; }
+.wedding-site .hm-fit-close { grid-column: 1 / -1; margin-top: 0; font-family: var(--font-editorial); font-style: italic; font-size: 28px; line-height: 1.2; letter-spacing: -.01em; text-align: center; }
 
-.hm-offerings { padding-block: 104px; background: var(--background); }
+.hm-offerings { padding-block: 104px; background: color-mix(in oklch, var(--lace) 24%, var(--background)); }
 .wedding-site .hm-offerings h2 { margin-bottom: 48px; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; }
 .hm-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .hm-card { display: flex; flex-direction: column; padding: 24px 28px 28px; background: var(--lace); }

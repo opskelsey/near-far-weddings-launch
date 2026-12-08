@@ -1,4 +1,10 @@
 # Website roadmap
+- [x] Adjust the homepage services-section background to better match the original design.
+- [x] Audit homepage text colors for espresso rather than hard black.
+- [x] Center the hero photo credit, remove its hyphen, and make it lighter.
+- [x] Set the homepage welcome paragraph in the 13px body font.
+- [x] Remove divider lines from the homepage “This might be for you if…” list.
+- [x] Center the list closing line across the full section.
 - [x] Use the design system orange accent for the “FOR THE MOMENTS WORTH SAVORING” hero eyebrow.
 - [x] Remove “Hello, and congratulations!” from the homepage welcome strip and center its body copy.
 - [x] Style “shall we?” in the inquiry heading with green italics.
