@@ -27,6 +27,7 @@
   --font-logo: 'The Seasons', 'Cormorant Garamond', Georgia, serif;
   --font-script: 'Stalemate', cursive;
   --color-gold: var(--gold);
+  --color-rose-clay: var(--rose-clay);
   --color-parchment: var(--parchment);
   --color-lace: var(--lace);
   --color-hairline: var(--hairline);
@@ -79,6 +80,7 @@
   --background: oklch(0.963 0.012 90);
   --foreground: oklch(0.31 0.031 57);
   --gold: oklch(0.49 0.076 65);
+  --rose-clay: oklch(0.530896 0.132555 42.610);
   --parchment: oklch(0.87 0.034 85);
   --lace: oklch(0.920 0.024 88);
   --hairline: oklch(0.864 0.026 89);
@@ -121,6 +123,7 @@
   --background: oklch(0.26 0.024 57);
   --foreground: oklch(0.95 0.018 85);
   --gold: oklch(0.76 0.075 65);
+  --rose-clay: oklch(0.68 0.13 42.610);
   --parchment: oklch(0.31 0.028 57);
   --lace: oklch(0.31 0.028 57);
   --hairline: oklch(0.42 0.026 90);
@@ -532,7 +535,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-arch img { display: block; width: 100%; aspect-ratio: .8; object-fit: cover; border-radius: 999px 999px 0 0; }
 
 .hm-hero { max-width: 1280px; min-height: clamp(680px, 62vw, 820px); margin-inline: auto; padding: 88px 5% 96px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 64px; align-items: center; }
-.hm-hero-eyebrow, .hm-section-eyebrow, .hm-about-copy > .hm-section-eyebrow { margin-bottom: 24px; font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+.hm-hero-eyebrow, .hm-section-eyebrow, .hm-about-copy > .hm-section-eyebrow { margin-bottom: 24px; font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .22em; text-transform: uppercase; color: var(--rose-clay); }
 .wedding-site .hm-hero h1 { font-size: clamp(48px, 7.4vw, 104px); line-height: .94; letter-spacing: -.035em; }
 .wedding-site .hm-hero-copy { font-weight: 400; max-width: 360px; margin-top: 28px; font-size: 13px; line-height: 1.65; color: var(--foreground); }
 .hm-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px; margin-top: 32px; }
@@ -646,13 +649,13 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .about-page .about-kind-words .testimonials-grid figure + figure { border: 0; }
 .about-page .about-kind-words .quote-mark { height: 40px; margin: 0 0 20px; font-family: var(--font-editorial); font-size: 52px; line-height: 1; color: var(--gold); }
 .about-page .about-kind-words blockquote { margin: 0 0 28px; font-family: var(--font-sans); font-size: 13px; font-style: normal; font-weight: 400; line-height: 1.65; color: var(--foreground); }
-.about-page .about-kind-words figcaption { margin-top: auto; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+.about-page .about-kind-words figcaption { margin-top: auto; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-clay); }
 
 .about-page .experience { background: var(--background); }
 .about-page .about-section-inner { max-width: 1152px; }
 .about-page .experience .section-heading { margin-bottom: 48px; text-align: left; }
 .about-page .experience .section-heading h2 { max-width: none; margin: 0; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; text-align: left; }
-.about-page .experience-number { margin-bottom: 20px; font-family: var(--font-sans); font-size: 11px; font-weight: 600; letter-spacing: .18em; color: var(--gold); }
+.about-page .experience-number { margin-bottom: 20px; font-family: var(--font-sans); font-size: 11px; font-weight: 600; letter-spacing: .18em; color: var(--rose-clay); }
 .about-page .experience-copy h3 { margin-bottom: 20px; font-size: 40px; line-height: 1; letter-spacing: -.025em; }
 .about-page .experience-copy p { font-family: var(--font-sans); font-size: 13px; font-weight: 400; line-height: 1.65; color: var(--foreground); }
 .about-page .experience-photos img { border-color: var(--hairline); }
