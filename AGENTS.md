@@ -17,3 +17,4 @@
 - Keep the wordmark font in a separate global logo token from the display and serif tokens so site typography updates do not alter the logo.
 - Keep site photos as files committed to the repo and imported directly, not CDN asset pointers whose relative URLs only resolve on Lovable hosting, so the images load from GitHub and any other host.
 - Use the shared Embla carousel for About experience examples without autoplay or drag advancement; arrow controls keep navigation manual and preserve the existing copy and photos.
+- Scope homepage-only layout styles under the `.home` root class and `hm-` prefixed classes, because the other pages share the base section classes and must not shift when the homepage design changes.

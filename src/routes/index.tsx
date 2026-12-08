@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from 'react';
-import { ArrowRight, ArrowUp, Menu, X } from 'lucide-react';
+import { ArrowRight, ArrowUp, ArrowUpRight, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { IntakeSection } from '@/components/intake-section';
 import { offerings } from '@/lib/wedding-offerings';
@@ -63,10 +63,6 @@ export const Route = createFileRoute("/")({
   }),
 });
 
-function Star({ className = '' }: { className?: string }) {
-  return <span aria-hidden="true" className={`celestial-star ${className}`}>✦</span>;
-}
-
 function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [service, setService] = useState('Not sure yet');
@@ -77,7 +73,7 @@ function Index() {
   }
 
   return (
-    <div id="top" className="wedding-site">
+    <div id="top" className="wedding-site home">
       <header className="site-header">
         <a href="#top" className="wordmark" aria-label="Marshall & Rose Events home">MARSHALL <span>&</span> ROSE<small>E V E N T S</small></a>
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -94,52 +90,65 @@ function Index() {
       </header>
 
       <main>
-        <section className="hero" aria-labelledby="hero-heading">
-          <div className="hero-media">
-            <img src={hero} alt="A bride and groom standing close together in a green meadow, looking toward hazy mountains in warm evening light" className="hero-image" width={1920} height={1280} fetchPriority="high" />
+        <section className="hm-hero" aria-labelledby="hero-heading">
+          <div className="hm-hero-text">
+            <h1 id="hero-heading">Wedding Planning<br /><em>&amp; Coordination</em></h1>
+            <p className="hm-hero-copy">Considerate planning lifts the weight off your shoulders and lets you feel cared for every step of the way.{"\u00a0"}<br />Serving the Greater Phoenix area and beyond.</p>
+            <div className="hm-hero-actions">
+              <Button asChild className="hm-pill"><a href="#inquire">Let’s begin <ArrowUpRight /></a></Button>
+              <a href="#offerings" className="hm-link">Wedding Services <ArrowUpRight size={15} /></a>
+            </div>
           </div>
-          <div className="hero-inner">
-            <h1 id="hero-heading">Wedding Planning<br />&amp; Coordination</h1>
-            <p className="hero-copy">Considerate planning lifts the weight off your shoulders and lets you feel cared for every step of the way.{"\u00a0"}<br />Serving the Greater Phoenix area and beyond.</p>
-          </div>
+          <div className="hm-arch"><img src={hero} alt="A bride and groom standing close together in a green meadow, looking toward hazy mountains in warm evening light" width={1920} height={1280} fetchPriority="high" /></div>
         </section>
 
-        <section className="welcome section-space" aria-labelledby="welcome-heading">
-          <div className="ornament"><span /><Star /><span /></div>
-          <h2 id="welcome-heading">Hello, and <em>congratulations!</em></h2>
-          <div className="welcome-copy"><p>Planning a wedding should feel magical, deeply personal, and full of good things to come. If it feels more like a pile of Post-Its, spreadsheets, and opinions, I’m here to help.</p></div>
-
-        </section>
-
-        <section className="fit section-space" aria-labelledby="fit-heading">
-          <div className="fit-inner"><h2 id="fit-heading"><em>This might be for you if…</em></h2><ul><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to focus on the things <em>you</em> care about rather than follow every wedding tradition.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to celebrate with the people you love.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want your wedding to feel personal, intimate, and a little unconventional.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You have a Pinterest board, 47 browser tabs, and approximately zero idea what comes next.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want an experienced planner in your corner taking the logistical weight off your shoulders.</span></li></ul><p className="fit-close">If that sounds like you, you’re in the right place.</p></div>
-        </section>
-
-        <section id="about" className="about section-space" aria-labelledby="about-heading">
-          <div className="about-inner"><div className="headshot-wrap"><img src={headshot} alt="Kelsey Marshall among snow-covered evergreen trees" width={768} height={1152} loading="lazy" /><div className="headshot-caption" aria-hidden="true"><Star /></div></div>
-          <div className="about-copy"><h2 id="about-heading">Nice to meet you,<br />I’m <em>Kelsey.</em></h2><p>I’m a <strong>lifelong organizer, wanderlusty traveler, and believer that the little details are what make people feel cared for.</strong> I've spent more than a decade managing complex events, projects, creative teams, and budgets. Now I use that experience to make wedding planning feel less overwhelming.</p><p>I believe exceptional wedding planning starts with trust, respect, and a genuine understanding of the people behind the celebration.</p><p>With me, you can rest easy knowing that the details are being handled, the people around you are being respected, and your experience is always at the heart of what I do.</p><p>Based in the Phoenix area and serving couples across the Valley, Sedona, and beyond.</p><Button asChild variant="outline" className="about-more-link"><Link to="/about">Get to know me <ArrowRight /></Link></Button></div></div>
-        </section>
-
-        <section id="offerings" className="offerings section-space" aria-labelledby="offerings-heading">
-          <div className="ornament"><span /><Star /><span /></div>
-          <div className="section-heading"><h2 id="offerings-heading">Ways We Can <em>Work Together</em></h2></div>
-          <div className="offerings-grid">
-            {offerings.map((offering, index) => <article key={offering.id} className="offering"><span className="offering-number" aria-hidden="true">0{index + 1}</span><div className="offering-body">
-              <div className="offering-title"><h3>{offering.name}</h3><p className="offering-price">{offering.priceLabel}</p></div>
-              <div className="offering-copy">{offering.copy.map(p => <p key={p}>{p}</p>)}</div>
-              {offering.note && <p className="offering-note">{offering.note}</p>}
-              <div className="offering-action"><Button variant="link" onClick={() => inquire(offering.service)}>Inquire <ArrowRight /></Button></div>
-            </div></article>)}
+        <section className="hm-statement" aria-labelledby="welcome-heading">
+          <div className="hm-wrap hm-statement-inner">
+            <h2 id="welcome-heading">Hello, and <em>congratulations!</em></h2>
+            <p>Planning a wedding should feel magical, deeply personal, and full of good things to come. If it feels more like a pile of Post-Its, spreadsheets, and opinions, I’m here to help.</p>
           </div>
         </section>
 
+        <section className="hm-fit" aria-labelledby="fit-heading">
+          <div className="hm-wrap hm-fit-inner">
+            <h2 id="fit-heading"><em>This might be for you if…</em></h2>
+            <div><ul><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to focus on the things <em>you</em> care about rather than follow every wedding tradition.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to celebrate with the people you love.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want your wedding to feel personal, intimate, and a little unconventional.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You have a Pinterest board, 47 browser tabs, and approximately zero idea what comes next.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want an experienced planner in your corner taking the logistical weight off your shoulders.</span></li></ul><p className="hm-fit-close">If that sounds like you, you’re in the right place.</p></div>
+          </div>
+        </section>
 
-        {/* <section id="kind-words" className="kind-words section-space" aria-labelledby="kind-heading"><div className="ornament"><span /><Star /><span /></div><h2 id="kind-heading">Kind <em>Words</em></h2><div className="testimonials-grid">{[{ quote: 'Kelsey kept our timeline on track when nothing was going to plan, and we never once felt rushed or forgotten. The day felt like ours from start to finish.', name: 'Jenna R.', state: 'WI' }, { quote: 'She handled every vendor detail we would have fumbled and arrived with a plan for things we never thought to ask about. We actually got to be guests at our own wedding.', name: 'Marcus T.', state: 'AZ' }, { quote: 'Every question I had got an answer, and nothing fell through the cracks, not even the small stuff. Our families still talk about how smoothly the day ran.', name: 'Priya S.', state: 'MI' }].map(({ quote, name, state }) => <figure key={name}><span className="quote-mark" aria-hidden="true">“</span><blockquote>{quote}</blockquote><figcaption>{name} <span aria-hidden="true">·</span> {state}</figcaption></figure>)}</div></section> */}
+        <section id="offerings" className="hm-offerings" aria-labelledby="offerings-heading">
+          <div className="hm-wrap">
+            <h2 id="offerings-heading">Ways We Can <em>Work Together</em></h2>
+            <div className="hm-cards">
+              {offerings.map((offering, index) => <article key={offering.id} className="hm-card">
+                <div className="hm-card-top"><span aria-hidden="true">0{index + 1}</span><p className="offering-price">{offering.priceLabel}</p></div>
+                <h3>{offering.name}</h3>
+                <div className="hm-card-copy">{offering.copy.map(p => <p key={p}>{p}</p>)}</div>
+                {offering.note && <p className="hm-card-note">{offering.note}</p>}
+                <div className="hm-card-action"><button type="button" className="hm-link" onClick={() => inquire(offering.service)}>Inquire <ArrowUpRight size={15} /></button></div>
+              </article>)}
+            </div>
+          </div>
+        </section>
+
+        <section id="about" className="hm-about" aria-labelledby="about-heading">
+          <div className="hm-wrap hm-about-inner">
+            <div className="hm-arch"><img src={headshot} alt="Kelsey Marshall among snow-covered evergreen trees" width={768} height={1152} loading="lazy" /></div>
+            <div className="hm-about-copy"><h2 id="about-heading">Nice to meet you,<br />I’m <em>Kelsey.</em></h2><p>I’m a <strong>lifelong organizer, wanderlusty traveler, and believer that the little details are what make people feel cared for.</strong> I've spent more than a decade managing complex events, projects, creative teams, and budgets. Now I use that experience to make wedding planning feel less overwhelming.</p><p>I believe exceptional wedding planning starts with trust, respect, and a genuine understanding of the people behind the celebration.</p><p>With me, you can rest easy knowing that the details are being handled, the people around you are being respected, and your experience is always at the heart of what I do.</p><p>Based in the Phoenix area and serving couples across the Valley, Sedona, and beyond.</p><Link to="/about" className="hm-link">Get to know me <ArrowUpRight size={15} /></Link></div>
+          </div>
+        </section>
 
         <IntakeSection service={service} onServiceChange={setService} />
       </main>
 
-      <footer className="site-footer"><div className="footer-contact"><p className="footer-location">Arizona-rooted, travel bag ready.</p><Star /></div><div className="footer-bottom"><span>© 2026 Marshall & Rose Events</span><Button asChild variant="ghost" size="icon"><a href="#top" aria-label="Back to top"><ArrowUp size={17} /></a></Button></div></footer>
+      <footer className="hm-footer">
+        <div className="hm-footer-row">
+          <a href="#top" className="wordmark" aria-label="Marshall & Rose Events home">MARSHALL <span>&</span> ROSE<small>E V E N T S</small></a>
+          <p className="footer-location">Arizona-rooted, travel bag ready.</p>
+          <nav aria-label="Footer navigation"><a href="#offerings">Wedding Services</a><Link to="/about">About</Link></nav>
+        </div>
+        <div className="hm-footer-bottom"><span>© 2026 Marshall & Rose Events</span><Button asChild variant="ghost" size="icon"><a href="#top" aria-label="Back to top"><ArrowUp size={17} /></a></Button></div>
+      </footer>
     </div>
   );
 }
