@@ -63,9 +63,9 @@ function AboutPage() {
       <main>
         <section className="about-intro section-space" aria-labelledby="about-page-heading">
           <div className="ornament"><span /><Star /><span /></div>
-          <h1 id="about-page-heading" className="about-page-title">Hello! I’m <em>Kelsey.</em></h1>
           <div className="about-intro-grid">
             <div className="about-intro-copy">
+              <h1 id="about-page-heading" className="about-page-title">Hello! I’m <em>Kelsey.</em></h1>
               <p>I'm your logistics mastermind, your timeline keeper, and your biggest hype person on your wedding day. I help couples create stress-free celebrations, designed around the experiences that matter most to them.</p>
               <p>I started planning events more than 10 years ago and have since directed and executed over 60 gatherings, from weddings and intimate banquets to corporate retreats and keynotes. Weddings hold a soft spot in my heart, but the variety of events I’ve worked on has taught me to be adaptable, resourceful, and quick at figuring things out when plans change. <br /><br />On this day that you've dreamed about, you deserve to have someone in your corner who has all the details handled.</p>
             </div>
