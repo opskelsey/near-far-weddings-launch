@@ -635,10 +635,10 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .about-page .about-section-inner { max-width: 1152px; }
 .about-page .experience-eyebrow { display: flex; align-items: center; gap: 18px; margin: 0 0 64px; font-family: var(--font-sans); font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-clay); }
 .about-page .experience-eyebrow::after { content: ''; width: 66px; height: 1px; background: var(--rose-clay); opacity: .55; }
-.about-page .experience-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(48px, 6vw, 88px); }
-.about-page .experience-heading { margin: 0 0 38px; font-size: clamp(56px, 6.6vw, 88px); line-height: .92; letter-spacing: -.035em; text-align: left; }
+.about-page .experience-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: clamp(48px, 6vw, 88px); }
+.about-page .experience-heading { margin: 0 0 24px; font-size: clamp(56px, 6.6vw, 88px); line-height: .92; letter-spacing: -.035em; text-align: left; }
 .about-page .experience-heading span, .about-page .experience-heading em { display: block; }
-.about-page .experience-heading em { color: var(--rose-clay); font-style: normal; }
+.about-page .experience-heading em { color: var(--rose-clay); font-style: italic; }
 .about-page .experience-body { max-width: 430px; }
 .about-page .experience-body p { margin: 0; font-family: var(--font-sans); font-size: 13px; font-weight: 400; line-height: 1.8; color: var(--foreground); }
 .about-page .experience-body p + p { margin-top: 20px; }
@@ -684,7 +684,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .about-page .about-kind-words .testimonials-grid figure { padding: 24px 22px; }
   .about-page .experience-eyebrow { margin-bottom: 40px; }
   .about-page .experience-grid { grid-template-columns: 1fr; gap: 48px; }
-  .about-page .experience-heading { margin-bottom: 30px; font-size: clamp(52px, 14vw, 64px); }
+  .about-page .experience-heading { margin-bottom: 24px; font-size: clamp(52px, 14vw, 64px); }
   .about-page .experience-link { margin-top: 24px; }
   .about-page .experience-photo-frame { padding: 8px; }
   .about-page .experience-caption { font-size: 8px; }

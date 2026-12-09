@@ -1,4 +1,5 @@
 # Website roadmap
+- [x] Set “wedding planning” in orange italics, tighten the heading gap, and flip the About moments photo left with text right.
 - [x] Remove the About moments section label, photo caption, photo counter, and section inquiry link with its arrow.
 - [x] Replace About's Memorable Moments carousel with the referenced editorial layout, uploaded gathering photo, and editable lorem ipsum copy.
 - [x] Set the homepage shared-link image to its hands-and-bouquet photo without the arch frame.
