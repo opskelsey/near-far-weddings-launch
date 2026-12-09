@@ -92,11 +92,6 @@ function AboutPage() {
         <section className="experience section-space" aria-labelledby="experience-heading">
           <div className="about-section-inner experience-editorial">
             <div className="experience-grid">
-              <figure className="experience-figure">
-                <div className="experience-photo-frame">
-                  <img src={staffMeetingArena} alt="A crowded auditorium facing three large screens that read Welcome to Staff Meeting" width={1920} height={1280} loading="lazy" />
-                </div>
-              </figure>
               <div className="experience-copy">
                 <h2 id="experience-heading" className="experience-heading"><span>Life before</span><em>wedding planning</em></h2>
                 <div className="experience-body">
@@ -104,6 +99,11 @@ function AboutPage() {
                   <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem. We make room for the unexpected, the meaningful, and the moments that stay with you long after the day is done.</p>
                 </div>
               </div>
+              <figure className="experience-figure">
+                <div className="experience-photo-frame">
+                  <img src={staffMeetingArena} alt="A crowded auditorium facing three large screens that read Welcome to Staff Meeting" width={1920} height={1280} loading="lazy" />
+                </div>
+              </figure>
             </div>
           </div>
         </section>
