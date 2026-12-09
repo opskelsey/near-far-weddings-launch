@@ -138,7 +138,7 @@ function Index() {
 
         <section id="about" className="hm-about" aria-labelledby="about-heading">
           <div className="hm-wrap hm-about-inner">
-            <div className="hm-arch"><img src={headshot} alt="Kelsey Marshall among snow-covered evergreen trees" width={768} height={1152} loading="lazy" /></div>
+            <div className="hm-arch"><img src={headshot} alt="Kelsey Marshall among snow-covered evergreen trees" width={768} height={1152} loading="eager" /></div>
             <div className="hm-about-copy"><p className="hm-section-eyebrow">02 / THE GIRL WITH THE PLAN</p><h2 id="about-heading">Nice to meet you,<br />I’m <em>Kelsey.</em></h2><p>I’m a <strong>lifelong organizer, wanderlusty traveler, and believer that the little details are what make people feel cared for.</strong> I've spent more than a decade managing complex events, projects, creative teams, and budgets. Now I use that experience to make wedding planning feel less overwhelming.</p><p>I believe exceptional wedding planning starts with trust, respect, and a heartfelt understanding of the people behind the celebration.</p><p>With me, you can rest easy knowing that the details are being handled, the people around you are being taken care of, and your priorities are always at the center of what I create.</p><p>Based in the Phoenix area and serving couples across the Valley, Sedona, and beyond.</p><Link to="/about" className="hm-link">Get to know me <ArrowUpRight size={15} /></Link></div>
           </div>
         </section>
