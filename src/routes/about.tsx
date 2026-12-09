@@ -103,6 +103,7 @@ function AboutPage() {
                 <div className="experience-photo-frame">
                   <img src={staffMeetingArena} alt="A crowded auditorium facing three large screens that read Welcome to Staff Meeting" width={1920} height={1280} loading="lazy" />
                 </div>
+                <figcaption className="hm-photo-caption">A room I know by heart. I led content and creative direction here for more than three dozen keynotes.</figcaption>
               </figure>
             </div>
           </div>
