@@ -106,16 +106,13 @@ function Index() {
           </div>
         </section>
 
-        <section className="hm-statement">
-          <div className="hm-wrap hm-statement-inner">
-            <p>Planning a wedding should feel magical, deeply personal, and full of good things to come. If it feels more like a pile of Post-Its, spreadsheets, and opinions, I’m here to help.</p>
-          </div>
-        </section>
-
         <section className="hm-fit" aria-labelledby="fit-heading">
           <div className="hm-wrap hm-fit-inner">
-            <h2 id="fit-heading"><em>This might be for you if…</em></h2>
-            <div><ul><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to focus on the things <em>you</em> care about rather than follow every wedding tradition.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to celebrate with the people you love.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want your wedding to feel personal, intimate, and a little unconventional.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You have a Pinterest board, 47 browser tabs, and approximately zero idea what comes next.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want an experienced planner in your corner taking the logistical weight off your shoulders.</span></li></ul></div>
+            <div className="hm-fit-vision">
+              <p className="hm-fit-philosophy">Planning a wedding should feel magical, deeply personal, and full of good things to come.</p>
+              <p className="hm-fit-reality">If it feels more like a pile of Post-Its, spreadsheets, and opinions, I’m here to help.</p>
+            </div>
+            <div className="hm-fit-checklist"><h2 id="fit-heading"><em>This might be for you if…</em></h2><ul><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to focus on the things <em>you</em> care about rather than follow every wedding tradition.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want to celebrate with the people you love.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want your wedding to feel personal, intimate, and a little unconventional.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You have a Pinterest board, 47 browser tabs, and approximately zero idea what comes next.</span></li><li><span className="fit-star" aria-hidden="true">✦</span><span>You want an experienced planner in your corner taking the logistical weight off your shoulders.</span></li></ul></div>
             <p className="hm-fit-close"><span>If that sounds like you,</span> you’re in the right place.</p>
           </div>
         </section>
