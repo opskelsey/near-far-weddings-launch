@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { ArrowRight, ArrowUp, ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowRight, ArrowUp, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { IntakeSection } from "@/components/intake-section";
 import headshot from "@/assets/kelsey-marshall-desert.jpg";
@@ -91,7 +91,6 @@ function AboutPage() {
 
         <section className="experience section-space" aria-labelledby="experience-heading">
           <div className="about-section-inner experience-editorial">
-            <p className="experience-eyebrow">03 / MEMORABLE MOMENTS</p>
             <div className="experience-grid">
               <div className="experience-copy">
                 <h2 id="experience-heading" className="experience-heading"><span>A moment</span><span>worth</span><em>remembering.</em></h2>
@@ -99,13 +98,11 @@ function AboutPage() {
                   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel nisi facilisis dignissim. Every gathering begins with a feeling, and every detail has a part to play.</p>
                   <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem. We make room for the unexpected, the meaningful, and the moments that stay with you long after the day is done.</p>
                 </div>
-                <a className="experience-link" href="#inquire">Let’s begin <ArrowUpRight aria-hidden="true" /></a>
               </div>
               <figure className="experience-figure">
                 <div className="experience-photo-frame">
                   <img src={staffMeetingArena} alt="A crowded auditorium facing three large screens that read Welcome to Staff Meeting" width={1920} height={1280} loading="lazy" />
                 </div>
-                <figcaption className="experience-caption"><span>Gathered with intention</span><span>01 / 01</span></figcaption>
               </figure>
             </div>
           </div>

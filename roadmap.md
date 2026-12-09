@@ -1,4 +1,5 @@
 # Website roadmap
+- [x] Remove the About moments section label, photo caption, photo counter, and section inquiry link with its arrow.
 - [x] Replace About's Memorable Moments carousel with the referenced editorial layout, uploaded gathering photo, and editable lorem ipsum copy.
 - [x] Set the homepage shared-link image to its hands-and-bouquet photo without the arch frame.
 - [x] Align header navigation text and place the action underline below it across screen sizes.
