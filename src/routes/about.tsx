@@ -3,8 +3,8 @@ import { useState } from "react";
 import { ArrowRight, ArrowUp, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { IntakeSection } from "@/components/intake-section";
+import { ExperiencePhotoFlip } from "@/components/experience-photo-flip";
 import headshot from "@/assets/kelsey-marshall-desert.jpg";
-import staffMeetingArena from "@/assets/staff_meeting-2.jpg";
 
 export const Route = createFileRoute("/about")({
   component: AboutPage,
@@ -99,12 +99,7 @@ function AboutPage() {
                   <p>{'\n'}</p>
                 </div>
               </div>
-              <figure className="experience-figure">
-                <div className="experience-photo-frame">
-                  <img src={staffMeetingArena} alt="A crowded auditorium facing three large screens that read Welcome to Staff Meeting" width={1920} height={1280} loading="lazy" />
-                </div>
-                <figcaption className="hm-photo-caption">A room I know by heart. I led content and creative direction here for more than three dozen keynotes.</figcaption>
-              </figure>
+              <ExperiencePhotoFlip />
             </div>
           </div>
         </section>
