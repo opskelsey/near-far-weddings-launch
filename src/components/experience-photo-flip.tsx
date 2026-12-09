@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import staffMeetingArena from "@/assets/staff_meeting-2.jpg";
-import skydivers from "@/assets/skydivers-five-aircraft.jpg.asset.json";
+import skydivers from "@/assets/skydivers-five-aircraft.jpg";
 import { shouldRevealSecondPhoto } from "@/lib/photo-flip";
 
 export function ExperiencePhotoFlip() {
@@ -43,7 +43,7 @@ export function ExperiencePhotoFlip() {
         </figure>
         <figure className="experience-flip-face experience-flip-back" aria-hidden={!flipped}>
           <div className="experience-photo-frame">
-            <img src={skydivers.url} alt="Skydivers exiting synchronized aircraft above Skydive Arizona" width={1920} height={1160} loading="lazy" />
+            <img src={skydivers} alt="Skydivers exiting synchronized aircraft above Skydive Arizona" width={1920} height={1160} loading="lazy" />
           </div>
           <figcaption className="hm-photo-caption">105 skydivers exit five synchronized aircraft to build a world record formation at Skydive Arizona.</figcaption>
         </figure>
