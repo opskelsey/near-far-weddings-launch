@@ -93,7 +93,7 @@ function AboutPage() {
           <div className="about-section-inner experience-editorial">
             <div className="experience-grid">
               <div className="experience-copy">
-                <h2 id="experience-heading" className="experience-heading"><span>A moment</span><span>worth</span><em>remembering.</em></h2>
+                <h2 id="experience-heading" className="experience-heading"><span>Life before</span><span>wedding planning</span><em></em></h2>
                 <div className="experience-body">
                   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel nisi facilisis dignissim. Every gathering begins with a feeling, and every detail has a part to play.</p>
                   <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem. We make room for the unexpected, the meaningful, and the moments that stay with you long after the day is done.</p>
