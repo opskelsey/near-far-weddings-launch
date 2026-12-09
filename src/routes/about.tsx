@@ -95,8 +95,8 @@ function AboutPage() {
               <div className="experience-copy">
                 <h2 id="experience-heading" className="experience-heading"><span>Life before</span><em>wedding planning</em></h2>
                 <div className="experience-body">
-                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel nisi facilisis dignissim. Every gathering begins with a feeling, and every detail has a part to play.</p>
-                  <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem. We make room for the unexpected, the meaningful, and the moments that stay with you long after the day is done.</p>
+                  <p>{'Before wedding planning became my main focus, I spent years running high-stakes gatherings that looked nothing like a traditional bridal portfolio, from 10,000-person tech keynotes to multi-aircraft skydiving world records. Those rooms were loud, fast-moving, and packed with variables, where a missed cue sheet, a aircraft exit hiccup, or a sudden shift in schedule had to be solved on the spot without letting the crowd feel the strain.\n\n\nThat unconventional path is why I run weddings the way I do, with an emphasis on seamless logistics. Producing shows for thousands of people taught me how to keep complex timelines calm and invisible. Six-figure event sponsorship and expense budgets taught me to stay diligent and resourceful, ensuring that no details were missed.\n\n\nWhen it comes to weddings, you need someone who can read a room, adapt when plans bend, and handle the issues without you ever knowing about them. Because I built my chops in high-pressure, real-world events, you get to stay present with the people you love while I keep the day moving smoothly.'}</p>
+                  <p>{'\n'}</p>
                 </div>
               </div>
               <figure className="experience-figure">
