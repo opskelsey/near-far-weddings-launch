@@ -109,7 +109,7 @@ function Index() {
         <section className="hm-fit" aria-labelledby="fit-heading">
           <div className="hm-wrap hm-fit-inner">
             <div className="hm-fit-vision">
-              <p className="hm-fit-philosophy">Planning a wedding should feel magical, deeply personal, and full of good things to come.</p>
+              <p className="hm-fit-philosophy">Planning a wedding should feel <em>magical</em>, deeply personal, and full of good things to come.</p>
             </div>
             <div className="hm-fit-checklist">
               <p className="hm-fit-reality">If it feels more like a pile of Post-Its, spreadsheets, and opinions, I’m here to help.</p>
