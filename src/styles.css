@@ -656,6 +656,8 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 }
 .about-page .experience-photo-frame { padding: 10px; border: 1px solid var(--hairline); border-radius: 999px 999px 0 0; }
 .about-page .experience-photo-frame img { display: block; width: 100%; aspect-ratio: 1.03; border-radius: 999px 999px 0 0; object-fit: cover; object-position: center 52%; }
+.about-page .experience-flip-back .experience-photo-frame { border-radius: 12px; }
+.about-page .experience-flip-back .experience-photo-frame img { aspect-ratio: 1920 / 1160; border-radius: 4px; object-fit: contain; object-position: center; }
 .about-page .experience-caption { display: flex; justify-content: space-between; gap: 20px; margin-top: 18px; font-family: var(--font-sans); font-size: 9px; font-weight: 500; line-height: 1.5; letter-spacing: .18em; text-transform: uppercase; color: var(--muted-foreground); }
 
 .about-page .intake { padding-block: 104px; background: var(--lace); }
