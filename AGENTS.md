@@ -16,5 +16,5 @@
 - Keep the organic palette and paper material in global CSS semantic tokens so shared controls and section surfaces remain consistent when colors change.
 - Keep the wordmark font in a separate global logo token from the display and serif tokens so site typography updates do not alter the logo.
 - Keep site photos as files committed to the repo and imported directly, not CDN asset pointers whose relative URLs only resolve on Lovable hosting, so the images load from GitHub and any other host.
-- Keep the About photo scroll flip in ExperiencePhotoFlip with its two-thirds threshold in the tested photo-flip helper; isolate measurement from rotation to avoid scroll jitter and respect reduced-motion preferences.
+- Keep the About photo scroll flip in ExperiencePhotoFlip with its halfway threshold in the tested photo-flip helper; isolate measurement from rotation to avoid scroll jitter and respect reduced-motion preferences.
 - Scope homepage-only layout styles under the `.home` root class and `hm-` prefixed classes, because the other pages share the base section classes and must not shift when the homepage design changes.
