@@ -1,16 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { ArrowRight, ArrowUp, Menu, X } from "lucide-react";
+import { ArrowRight, ArrowUp, ArrowUpRight, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { IntakeSection } from "@/components/intake-section";
-import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import headshot from "@/assets/kelsey-marshall-desert.jpg";
-import banquetTables from "@/assets/30_yr_banquet_2.jpg";
-import banquetHall from "@/assets/30yr_banquet.jpg";
-import staffMeetingArena from "@/assets/staff_meeting.jpg";
-import staffTeamPhoto from "@/assets/CSAGroupPic-6399.jpg";
-import recordFormation from "@/assets/SWN05646_point1.jpg";
-import recordExit from "@/assets/SWN05591.jpg";
+import staffMeetingArena from "@/assets/staff_meeting-2.jpg";
 
 export const Route = createFileRoute("/about")({
   component: AboutPage,
@@ -96,57 +90,24 @@ function AboutPage() {
         </section>
 
         <section className="experience section-space" aria-labelledby="experience-heading">
-          <div className="about-section-inner">
-            <div className="ornament"><span /><Star /><span /></div>
-            <div className="section-heading"><h2 id="experience-heading">Memorable&nbsp;<em>Moments</em></h2></div>
-            <Carousel className="experience-carousel" opts={{ loop: true, watchDrag: false }} aria-labelledby="experience-heading">
-              <CarouselPrevious className="experience-arrow experience-arrow-prev" variant="ghost" />
-              <CarouselNext className="experience-arrow experience-arrow-next" variant="ghost" />
-              <CarouselContent>
-              <CarouselItem aria-label="1 of 3: Reunion Banquet">
-              <article className="experience-item">
-                <div className="experience-copy">
-                  <span className="experience-number" aria-hidden="true">01</span>
-                  <h3>Reunion Banquet</h3>
-                  <p>When Arizona Airspeed, a skydiving team with six world championships to its name, turned 30, they asked me to plan a banquet to bring alumni, sponsors, and friends back together. The guest list was over 200, with a firm $20,000 budget.</p>
-                  <p>We made it feel special without overspending. We booked a lovely local banquet hall, and I built DIY tablescapes to tie the space together. Rather than hire a DJ, we featured a playlist of songs from 1994, the year the team was founded. A friend of the team emceed, so I made sure he had time to practice, that the AV was set up the way he liked, and that his cues landed on time. Then I greeted guests and kept the evening flowing from arrival to dinner to presentation, without anyone feeling rushed. It was the kind of night where nobody notices the planning, which is exactly the point.</p>
+          <div className="about-section-inner experience-editorial">
+            <p className="experience-eyebrow">03 / MEMORABLE MOMENTS</p>
+            <div className="experience-grid">
+              <div className="experience-copy">
+                <h2 id="experience-heading" className="experience-heading"><span>A moment</span><span>worth</span><em>remembering.</em></h2>
+                <div className="experience-body">
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo vel nisi facilisis dignissim. Every gathering begins with a feeling, and every detail has a part to play.</p>
+                  <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem. We make room for the unexpected, the meaningful, and the moments that stay with you long after the day is done.</p>
                 </div>
-                <div className="experience-photos">
-                  <img src={banquetTables} alt="Guests seated at round dinner tables with gold runners and sunflower centerpieces at the reunion banquet" loading="lazy" />
-                  <img src={banquetHall} alt="The full banquet room filled with guests seated at round tables, watching the program" loading="lazy" />
+                <a className="experience-link" href="#inquire">Let’s begin <ArrowUpRight aria-hidden="true" /></a>
+              </div>
+              <figure className="experience-figure">
+                <div className="experience-photo-frame">
+                  <img src={staffMeetingArena} alt="A crowded auditorium facing three large screens that read Welcome to Staff Meeting" width={1920} height={1280} loading="lazy" />
                 </div>
-              </article>
-              </CarouselItem>
-              <CarouselItem aria-label="2 of 3: Corporate Gatherings">
-              <article className="experience-item">
-                <div className="experience-copy">
-                  <span className="experience-number" aria-hidden="true">02</span>
-                  <h3>Corporate Gatherings</h3>
-                  <p>For several years, I produced a monthly all-hands at a healthcare software company: two hours, in person, 10,000 employees, one auditorium. Every show involved both content development and creative direction, with milestone anniversaries, moving stories about patients helped, customer videos, and even live musical numbers.</p>
-                  <p>I worked directly with the CEO on a four-week cycle, and handled run-of-show with a crew of projectionists, sound engineers, and camera operators. Printed cue sheets went to every person before the show, and I handled the unexpected in real-time with the crew — often without the audience noticing at all. The experience taught me how to make complicated things look effortless and stay calm under pressure (even with 10,000 people watching!).</p>
-                </div>
-                <div className="experience-photos">
-                  <img src={staffMeetingArena} alt="A packed auditorium facing three large screens reading Welcome to Staff Meeting" loading="lazy" />
-                  <img src={staffTeamPhoto} alt="The production team gathered on stage in front of a colorful illustrated backdrop for a group photo" loading="lazy" />
-                </div>
-              </article>
-              </CarouselItem>
-              <CarouselItem aria-label="3 of 3: World Records">
-              <article className="experience-item">
-                <div className="experience-copy">
-                  <span className="experience-number" aria-hidden="true">03</span>
-                  <h3>World Records</h3>
-                  <p>Skydive Arizona, in Eloy, is where people come from around the world to try to set records, with dozens or even hundreds of skydivers building huge formations in the sky. I organized the 150-way record in 2024 from start to finish over 12 months, and coordinated the month-of details and on-site support for the 100-way record in 2026.</p>
-                  <p>That meant recruiting participants and tracking payments and licenses, managing a six-figure budget, hiring about a dozen coaches and videographers, and getting everyone where they needed to be while the dropzone kept running around us. I also organized a participant dinner for 150, and solved every port-a-potty and hydration-station problem the week threw at me. In the end, both records were successfully achieved, and the participants left with one of the most memorable experiences of their skydiving careers.</p>
-                </div>
-                <div className="experience-photos">
-                  <img src={recordFormation} alt="Dozens of skydivers in a giant diamond formation falling over the desert" loading="lazy" />
-                  <img className="is-tall" src={recordExit} alt="Skydivers exiting two aircraft in a line over the desert during a record attempt" loading="lazy" />
-                </div>
-              </article>
-              </CarouselItem>
-              </CarouselContent>
-            </Carousel>
+                <figcaption className="experience-caption"><span>Gathered with intention</span><span>01 / 01</span></figcaption>
+              </figure>
+            </div>
           </div>
         </section>
 

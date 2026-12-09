@@ -56,7 +56,7 @@ describe("Search listing metadata", () => {
 
   it("uses the 1200 by 630 homepage photo for social link previews", () => {
     const meta = head().meta;
-    const imageUrl = `${ORIGIN}/og-image.jpg`;
+    const imageUrl = `${ORIGIN}/wedding-hands-share.jpg`;
 
     expect(meta?.find((m) => m.property === "og:image")?.content).toBe(imageUrl);
     expect(meta?.find((m) => m.property === "og:image:width")?.content).toBe("1200");
