@@ -18,3 +18,4 @@
 - Keep site photos as files committed to the repo and imported directly, not CDN asset pointers whose relative URLs only resolve on Lovable hosting, so the images load from GitHub and any other host.
 - Keep the About photo scroll flip in ExperiencePhotoFlip with its halfway threshold in the tested photo-flip helper; isolate measurement from rotation to avoid scroll jitter and respect reduced-motion preferences.
 - Scope homepage-only layout styles under the `.home` root class and `hm-` prefixed classes, because the other pages share the base section classes and must not shift when the homepage design changes.
+- Keep the user-supplied Google Tag Manager scripts in the root route's body scripts, initializing dataLayer before the async loader, so every page shares one installation.

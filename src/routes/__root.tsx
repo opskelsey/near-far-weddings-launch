@@ -99,6 +99,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Stalemate&family=DM+Sans:ital,wght@0,400;0,450;0,500;0,600;1,400&display=swap" },
     ],
   }),
+  scripts: () => [
+    {
+      children: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+    },
+    {
+      async: true,
+      src: "https://www.googletagmanager.com/gtm.js?id=GTM-KDL368HN",
+    },
+  ],
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
