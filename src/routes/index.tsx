@@ -94,7 +94,7 @@ function Index() {
           <div className="hm-hero-text">
             <p className="hm-hero-eyebrow">FOR THE MOMENTS WORTH SAVORING</p>
             <h1 id="hero-heading">Wedding Planning<br /><em>&amp; Coordination</em></h1>
-            <p className="hm-hero-copy">Creating experiences that are full of connection, meaning, and fun, without the stress.{"\u00a0"}<br />Serving the Greater Phoenix area, Sedona, and beyond.</p>
+            <p className="hm-hero-copy">Creating experiences that are full of connection, meaning, and joy, without the stress.{"\u00a0"}<br />Serving the Greater Phoenix area, Sedona, and beyond.</p>
             <div className="hm-hero-actions">
               <Button asChild className="hm-pill"><a href="#inquire">Let’s begin <ArrowUpRight /></a></Button>
               <a href="#offerings" className="hm-link">Wedding Services <ArrowUpRight size={15} /></a>
