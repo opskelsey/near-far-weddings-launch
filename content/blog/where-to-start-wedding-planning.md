@@ -47,13 +47,15 @@ Pick a few dates that work for you and your key guests, and keep them handy when
 
 Your budget is what you can afford **without going into debt**. 
 
-For some couples, a wedding is the first time you’re making major purchases together, so here’s a simple way to find your number:
+For many couples, a wedding is the first time you’re making major purchases together, so here’s a simple way to find your number:
 
 1. Add up what you’ve already saved together for a wedding.
 2. Subtract your emergency fund. That money is not for centerpieces.
 3. Add what you can save each month going forward, multiplied by the number of months you want to be engaged.
 
-That’s your starting budget. Again, do not rely on advertising platforms to build a budget for you based on your wish list. That's not how budgeting works, and this method is likely to push you toward a day that makes you uncomfortable later on.
+That’s your starting budget. 
+
+Again, do not rely on advertising platforms to build a budget for you based on your wish list. That's not how budgeting works, and this method is likely to push you toward a day that makes you uncomfortable later on.
 
 ### Talk about family contributions early
 
