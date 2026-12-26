@@ -21,7 +21,7 @@ Without that context, it’s easy to get more attached to the image than to the 
 
 Design is a craft. Great designers and planners turn a pile of ideas into something cohesive that feels like *you*, and they do it by working from your location, date, budget, and priorities. Without those, a Pinterest board can easily become a mishmash of random decor purchases and “other people’s weddings” — rather than feeling personal. So let's build the constraints first.
 
-#### A word about wedding platforms
+### A word about wedding platforms
 
 Sites like The Knot are advertising businesses, and vendors pay them for listings. The first names you see aren't necessarily the best fit for you. And their checklists and budget tools aren't neutral rules for how a wedding has to go. Browse if it helps, but also ask friends and other references for recommendations, and always read reviews on multiple platforms.
 
@@ -45,21 +45,19 @@ Pick a few dates that work for you and your key guests, and keep them handy when
 
 ## Step 3: Budget
 
-Your budget is what you can afford **without going into debt**.
+Your budget is what you can afford **without going into debt**. 
 
 For some couples, a wedding is the first time you’re making major purchases together, so here’s a simple way to find your number:
 
-1. Add up what you’ve already saved together.
+1. Add up what you’ve already saved together for a wedding.
 2. Subtract your emergency fund. That money is not for centerpieces.
-3. Add what you can save each month, multiplied by the number of months you want to be engaged.
+3. Add what you can save each month going forward, multiplied by the number of months you want to be engaged.
 
-That’s what you have available. For example: $12,000 saved, minus a $5,000 emergency fund, plus $500 a month for 15 months, gives you $14,500.
-
-Note that many vendors ask for deposits long before the wedding, so check that the money will be there when each payment is due.
+That’s your starting budget. Again, do not rely on advertising platforms to build a budget for you based on your wish list. That's not how budgeting works, and this method is likely to push you toward a day that makes you uncomfortable later on.
 
 ### Talk about family contributions early
 
-If family may contribute, discuss it early and directly: how much, when, and what it’s for. Recognize that a contribution often comes with an expectation to have a voice in the planning. It’s much easier to agree on what that looks like *before* the money starts being spent.
+If family may contribute, discuss it early and directly: how much, when, and what it’s for. Recognize that a contribution often comes with an expectation to have a voice in the planning. It’s much easier to agree on what that looks like *before* the money starts getting spent.
 
 ## Now, begin researching venues
 
