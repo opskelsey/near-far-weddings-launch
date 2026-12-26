@@ -21,10 +21,6 @@ Without that context, it's easy to get more attached to the image than to the po
 
 Design is a craft. Great designers and planners turn a pile of ideas into something cohesive that feels like you, working from your location, date, budget and priorities. Without those, a Pinterest board can easily become a mishmash of random decor and "other people's weddings." So let's build the constraints first.
 
-### And a word about wedding platforms
-
-Sites like The Knot are advertising businesses, and vendors pay them for listings. The first names you see aren't necessarily the best fit for you. And their checklists and budget tools aren't neutral rules for how a wedding has to go. Browse if it helps, but also ask friends and other references for recommendations, and always read reviews on multiple platforms.
-
 ## Step 1: Location
 
 Start thinking about where you’d like to get married. I don’t mean venues. I mean *where in the world*.
@@ -66,6 +62,10 @@ If family may contribute, discuss it early and directly: how much, when, and wha
 Once you have a location, a date range, and a budget, browsing venues gets so much easier. You can filter to the ones in your price range, then compare aesthetics, guest experience, and comfort with the right context. 
 
 For the venue, I recommend expecting to spend **15–25% of your budget**. Plan on the low end if it’s just the space, and the high end if it includes rentals like chairs, tables, linens, plates, and cutlery. Your percentage spend can also run beyond 25% if the venue includes services like bartending, catering, or a DJ.
+
+### And a final word about wedding platforms
+
+Sites like The Knot are advertising businesses; vendors pay them for listings. The first names you see aren't necessarily the best fit for you, and their checklists and budget tools aren't neutral rules for how a wedding has to go. Browse if it helps, but also ask friends and other references for recommendations, and always read reviews on multiple platforms.
 
 ### Have more questions?
 I'd love to hear what you're dreaming up, even if all you have so far is a ring and a lot of questions. [Say hello](/#inquire) or [grab 30 minutes with me for free](https://calendly.com/marshall-kelseyrose/30min), and congratulations again!
