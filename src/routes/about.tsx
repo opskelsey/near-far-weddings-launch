@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { ArrowRight, ArrowUp, Menu, X } from "lucide-react";
+import { ArrowUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { IntakeSection } from "@/components/intake-section";
 import { ExperiencePhotoFlip } from "@/components/experience-photo-flip";
@@ -34,25 +34,11 @@ function Star({ className = "" }: { className?: string }) {
 }
 
 function AboutPage() {
-  const [menuOpen, setMenuOpen] = useState(false);
   const [service, setService] = useState('Not sure yet');
 
   return (
     <div id="top" className="wedding-site about-page">
-      <header className="site-header">
-        <Link to="/" className="wordmark" aria-label="Marshall & Rose Events home">MARSHALL <span>&</span> ROSE<small>E V E N T S</small></Link>
-        <nav className="desktop-nav" aria-label="Main navigation">
-          <Link to="/" hash="offerings">Wedding Services</Link>
-          <Link to="/about" aria-current="page">About</Link>
-          <Button asChild variant="outline" className="nav-cta"><a href="#inquire">Let’s begin <ArrowRight /></a></Button>
-        </nav>
-        <Button className="mobile-menu" variant="ghost" size="icon" aria-label={menuOpen ? "Close menu" : "Open menu"} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</Button>
-        {menuOpen && <nav className="mobile-nav" aria-label="Mobile navigation">
-          <Link to="/" hash="offerings" onClick={() => setMenuOpen(false)}>Wedding Services<ArrowRight size={16} /></Link>
-          <Link to="/about" onClick={() => setMenuOpen(false)}>About<ArrowRight size={16} /></Link>
-          <a href="#inquire" onClick={() => setMenuOpen(false)}>Let’s begin<ArrowRight size={16} /></a>
-        </nav>}
-      </header>
+
 
       <main>
         <section className="about-intro section-space" aria-labelledby="about-page-heading">

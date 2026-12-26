@@ -1,4 +1,9 @@
 # Website roadmap
+- [ ] Add the supplied Blog cover photo in a left-hand arch, The Blog heading, and a wedding-advice subheader.
+- [ ] Add GitHub Markdown blog and image folders with a visible editable starter article.
+- [ ] Add thumbnail landing and indexable article pages.
+- [ ] Consolidate desktop and phone menus with Blog and preserve inquiry destinations.
+- [ ] Verify authoring rules, article navigation, images, and search metadata.
 - [x] Flip the About experience photo and caption at the two-thirds scroll point, crop the skydiving watermark strip out, and verify desktop, tablet, phone, reverse scroll, and reduced motion.
 - [x] Set “wedding planning” in orange italics, tighten the heading gap, and flip the About moments photo left with text right.
 - [x] Remove the About moments section label, photo caption, photo counter, and section inquiry link with its arrow.

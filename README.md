@@ -34,3 +34,8 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+
+## GitHub blog authoring
+
+Add and edit Markdown articles in `content/blog/` and upload their images to `public/blog/images/`. Start with `content/blog/welcome-to-the-blog.md`. See [the article instructions](content/blog/README.md) for fields, formatting, draft visibility, and deployment steps.

@@ -1,6 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState } from "react";
-import { ArrowRight, Check, Menu, X } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export const CONTACT_EMAIL = "marshall.kelseyrose@gmail.com";
@@ -52,24 +51,10 @@ function Star() {
 }
 
 function CustomEvents() {
-  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <div className="wedding-site">
-      <header className="site-header">
-        <Link to="/" className="wordmark" aria-label="Marshall & Rose Events home">MARSHALL <span>&</span> ROSE<small>E V E N T S</small></Link>
-        <nav className="desktop-nav" aria-label="Main navigation">
-          <Link to="/" hash="offerings">Wedding Services</Link>
-          <Link to="/about">About</Link>
-          <Button asChild variant="outline" className="nav-cta"><a href="#contact">Let’s begin <ArrowRight /></a></Button>
-        </nav>
-        <Button className="mobile-menu" variant="ghost" size="icon" aria-label={menuOpen ? "Close menu" : "Open menu"} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</Button>
-        {menuOpen && <nav className="mobile-nav" aria-label="Mobile navigation">
-          <Link to="/" hash="offerings" onClick={() => setMenuOpen(false)}>Wedding Services<ArrowRight size={16} /></Link>
-          <Link to="/about" onClick={() => setMenuOpen(false)}>About<ArrowRight size={16} /></Link>
-          <a href="#contact" onClick={() => setMenuOpen(false)}>Let’s begin<ArrowRight size={16} /></a>
-        </nav>}
-      </header>
+
       <main>
         <section className="welcome section-space" aria-labelledby="events-heading">
           <div className="ornament"><span /><Star /><span /></div>

@@ -1,9 +1,10 @@
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import path from "node:path";
+import { blogMetadataPlugin } from "./scripts/blog-plugin";
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [blogMetadataPlugin(), react()],
   test: {
     environment: "jsdom",
     globals: true,
