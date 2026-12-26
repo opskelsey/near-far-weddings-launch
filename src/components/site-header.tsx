@@ -1,11 +1,13 @@
 import { Link, useRouterState } from '@tanstack/react-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowRight, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 export function SiteHeader() {
   const pathname = useRouterState({ select: state => state.location.pathname });
   const [menuOpen, setMenuOpen] = useState(false);
+  const [ready, setReady] = useState(false);
+  useEffect(() => { setReady(true); }, []);
   const home = pathname === '/';
   const localInquiry = home || pathname === '/about' || pathname === '/custom-events';
   const inquiryHash = pathname === '/custom-events' ? 'contact' : 'inquire';
@@ -20,7 +22,7 @@ export function SiteHeader() {
     </>;
   }
   return <div className="wedding-site shared-navigation">
-    <header className="site-header shared-header">
+    <header className="site-header shared-header" data-ready={ready}>
       {home ? <a href="#top" className="wordmark" aria-label="Marshall & Rose Events home" onClick={close}>MARSHALL <span>&</span> ROSE<small>E V E N T S</small></a> : <Link to="/" className="wordmark" aria-label="Marshall & Rose Events home" onClick={close}>MARSHALL <span>&</span> ROSE<small>E V E N T S</small></Link>}
       <nav className="desktop-nav" aria-label="Main navigation">{links(false)}</nav>
       <Button className="mobile-menu" variant="ghost" size="icon" aria-expanded={menuOpen} aria-controls="site-mobile-menu" aria-label={menuOpen ? 'Close menu' : 'Open menu'} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</Button>

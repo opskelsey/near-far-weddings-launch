@@ -704,7 +704,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 :is(.home, .about-page) .mobile-nav a { align-items: center; min-height: 44px; line-height: 20px; }
 
 /* Shared navigation, with one link definition for all pages. */
-.shared-navigation { --border: var(--hairline); }
+.shared-navigation { --border: var(--hairline); overflow: visible; position: relative; z-index: 30; }
 .shared-navigation .shared-header { max-width: 1280px; height: 92px; padding: 0 5%; border-bottom: 1px solid var(--hairline); }
 .shared-header .desktop-nav { gap: 30px; font-size: 13px; font-weight: 500; }
 .shared-header .desktop-nav > a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; line-height: 20px; border: 0; }
