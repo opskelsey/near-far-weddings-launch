@@ -67,7 +67,5 @@ Once you have a location, a date range, and a budget, browsing venues gets so mu
 
 For the venue, I recommend expecting to spend **15–25% of your budget**. Plan on the low end if it’s just the space, and the high end if it includes rentals like chairs, tables, linens, plates, and cutlery. Your percentage spend can also run beyond 25% if the venue includes services like bartending, catering, or a DJ.
 
-And if you need an extra hand getting started, I'd love to hear what you're dreaming up, even if all you have so far is a ring and a lot of questions. Say hello here, and congratulations again!
-
-## Have more questions?
+### Have more questions?
 I'd love to hear what you're dreaming up, even if all you have so far is a ring and a lot of questions. [Say hello](/#inquire) or [grab 30 minutes with me for free](https://calendly.com/marshall-kelseyrose/30min), and congratulations again!
