@@ -44,7 +44,7 @@ Your budget is what you can afford **without going into debt**.
 For many couples, a wedding is the first time you’re making major purchases together, so here’s a simple way to find your number:
 
 1. Add up what you’ve already saved together for a wedding.
-2. Subtract your emergency fund. That money is not for centerpieces.
+2. Exclude or subtract your emergency fund. That money is not for centerpieces.
 3. Add what you can save each month going forward, multiplied by the number of months you want to be engaged.
 
 That’s your starting budget. 
