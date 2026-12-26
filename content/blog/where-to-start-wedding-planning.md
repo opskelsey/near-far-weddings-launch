@@ -11,7 +11,7 @@ draft: false
 
 You just got engaged — congratulations! If you’re already feeling overwhelmed by conflicting advice about where to start (or your family started asking for a date 17 minutes after you said yes), you’re not alone. Below is my no-nonsense, practical advice for getting started, without losing yourself in your algorithm along the way.
 
-## Before We Begin: Put down that Pinterest board, girl!
+## Put the mood board down, babe!
 
 At the risk of being a party pooper, I tell my couples not to start planning with a vision board.
 
