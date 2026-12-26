@@ -31,8 +31,6 @@ Start thinking about where you’d like to get married. I don’t mean venues. I
 
 If there are must-have people, share your ideas with them early and talk it through.
 
-And don’t rush into venue research until you’ve done steps two and three!
-
 ## Step 2: Date
 
 With a general location in mind, think about when you’d like to get married. Consider the season where you’re headed (an August afternoon feels very different in Arizona than it does in Maine) and how much time you need to prepare. Many couples are engaged for somewhere around 12 to 18 months.
@@ -51,7 +49,7 @@ For many couples, a wedding is the first time you’re making major purchases to
 
 That’s your starting budget. 
 
-Again, do not rely on advertising platforms to build a budget for you based on your wish list. That's not how budgeting works, and this method is likely to push you toward a day that makes you uncomfortable later on.
+Do not rely on wedding websites to build a "budget" for you based on your wish list and average spend. This bottoms-up method is only likely to lead to heartbreak, frustration, or both.
 
 ### Talk about family contributions early
 
