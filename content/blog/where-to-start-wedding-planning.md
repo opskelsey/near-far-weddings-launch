@@ -11,17 +11,17 @@ draft: false
 
 You just got engaged — congratulations! If you’re already feeling overwhelmed by conflicting advice about where to start (or your family started asking for a date 17 minutes after you said yes), you’re not alone. Below is my no-nonsense, practical advice for getting started, without losing yourself in your algorithm along the way.
 
-## Step 0: Skip the vision board for now
+## Before We Begin: Put down that Pinterest board, girl!
 
-At the risk of being a party pooper, I advise my couples to avoid starting their wedding planning with a vision board or inspiration photos.
+At the risk of being a party pooper, I tell my couples not to start planning with a vision board.
 
-Why? Because on their own, inspiration photos come with very little context. You don't know the budget, the guest count, who paid for what, or what mattered most that day. You don't know whether anyone had a good time, or whether it was a wedding at all or a styled shoot designed to showcase vendors' work. That work can be beautiful, but it isn't a plan for *your* day.
+Why? Inspiration photos come with very little context. You don't know the budget, the guest count, who paid for what, what mattered most, whether anyone had a good time, or if it was even a wedding and not a styled shoot for vendors. It can be beautiful work, but it isn't a plan for your day.
 
-Without that context, it’s easy to get more attached to the image than to the actual purpose of your wedding: celebrating your new union with the people who shaped you and supported your relationship. Starting with images turns wedding planning into a “have to have it” retail tornado. 
+Without that context, it's easy to get more attached to the image than to the point of your wedding: celebrating your union with the people who shaped you and supported your relationship. Planning becomes a "have to have it" retail tornado.
 
-Design is a craft. Great designers and planners turn a pile of ideas into something cohesive that feels like *you*, and they do it by working from your location, date, budget, and priorities. Without those, a Pinterest board can easily become a mishmash of random decor purchases and “other people’s weddings” — rather than feeling personal. So let's build the constraints first.
+Design is a craft. Great designers and planners turn a pile of ideas into something cohesive that feels like you, working from your location, date, budget and priorities. Without those, a Pinterest board can easily become a mishmash of random decor and "other people's weddings." So let's build the constraints first.
 
-### A word about wedding platforms
+### And a word about wedding platforms
 
 Sites like The Knot are advertising businesses, and vendors pay them for listings. The first names you see aren't necessarily the best fit for you. And their checklists and budget tools aren't neutral rules for how a wedding has to go. Browse if it helps, but also ask friends and other references for recommendations, and always read reviews on multiple platforms.
 
