@@ -1,36 +1,68 @@
 ---
-title: "Welcome to the blog"
-excerpt: "A starter article for Marshall & Rose Events. Replace this introduction with a short summary of your first wedding-planning story."
-date: "2026-12-26"
-image: "/blog/images/wedding-details.jpg"
-imageAlt: "A bride’s hands, lace gown, engagement ring, and warm-toned bouquet"
-author: "Kelsey Marshall"
-category: "Wedding planning"
-draft: false
+title: "Where to Start Wedding Planning: A Practical Intro for the Newly Engaged"
+slug: "where-to-start-wedding-planning"
+date: "2026-12-25"
+description: "Just engaged? Before the vision board, start with location, date and budget. A practical, no-nonsense guide to your first wedding planning steps."
+category: "Planning Tips"
+image: "/public/blog/images/engagement-ring-rose.jpg"
+imageAlt: "An engagement ring sits in a bouquet of red roses."
 ---
+You just got engaged — congratulations! If you’re already feeling overwhelmed by conflicting advice about where to start (or your family started asking for a date 17 minutes after you said yes), you’re not alone. Below is my no-nonsense, practical advice for getting started, without losing yourself in your algorithm along the way.
 
-This is your starter article. You can replace this text directly in GitHub with your own story, advice, or wedding-planning guide.
+## Step 0: Skip the vision board for now
 
-## Start with what matters
+At the risk of being a party pooper, I advise my couples to avoid starting their wedding planning with a vision board or inspiration photos.
 
-Use this opening section to introduce your topic and the question you want to help couples answer. Keep your voice warm, thoughtful, and true to you.
+Why? Because on their own, inspiration photos come with very little context. You don't know the budget, the guest count, who paid for what, or what mattered most that day. You don't know whether anyone had a good time, or whether it was a wedding at all or a styled shoot designed to showcase vendors' work. That work can be beautiful, but it isn't a plan for *your* day.
 
-## Make it useful
+Without that context, it’s easy to get more attached to the image than to the actual purpose of your wedding: celebrating your new union with the people who shaped you and supported your relationship. Starting with images turns wedding planning into a “have to have it” retail tornado. 
 
-Break your article into short sections. Markdown lets you add **bold text**, *italic text*, and lists:
+Design is a craft. Great designers and planners turn a pile of ideas into something cohesive that feels like *you*, and they do it by working from your location, date, budget, and priorities. Without those, a Pinterest board can easily become a mishmash of random decor purchases and “other people’s weddings” — rather than feeling personal. So let's build the constraints first.
 
-- Share a practical tip.
-- Explain why it matters.
-- Give couples a next step.
+### A word about wedding platforms
 
-### Add a photo
+Sites like The Knot are advertising businesses, and vendors pay them for listings. The first names you see aren't necessarily the best fit for you. And their checklists and budget tools aren't neutral rules for how a wedding has to go. Browse if it helps, but also ask friends and other references for recommendations, and always read reviews on multiple platforms.
 
-Upload photos to `public/blog/images/`, then reference them like this:
+## Step 1: Location
 
-![A bride’s hands and bouquet](/blog/images/wedding-details.jpg)
+Start thinking about where you’d like to get married. I don’t mean venues. I mean *where in the world*.
 
-*Photo courtesy of Vow to Wander Elopements.*
+- Is there a place that feels like home to both of you?
+- Do you have a certain vibe in mind (e.g. coastal, rustic, formal, casual?)
+- Who can you not imagine getting married without, and can they get there?
 
-## Bring it back to your reader
+If there are must-have people, share your ideas with them early and talk it through.
 
-Replace this closing section with your own takeaway. When it fits your story, invite couples to [explore wedding services](/#offerings) or [get in touch](/#inquire).
+And don’t rush into venue research until you’ve done steps two and three!
+
+## Step 2: Date
+
+With a general location in mind, think about when you’d like to get married. Consider the season where you’re headed (an August afternoon feels very different in Arizona than it does in Maine) and how much time you need to prepare. Many couples are engaged for somewhere around 12 to 18 months.
+
+Pick a few dates that work for you and your key guests, and keep them handy when you start contacting vendors, especially venues. Flexibility is your friend here.
+
+## Step 3: Budget
+
+Your budget is what you can afford **without going into debt**.
+
+For some couples, a wedding is the first time you’re making major purchases together, so here’s a simple way to find your number:
+
+1. Add up what you’ve already saved together.
+2. Subtract your emergency fund. That money is not for centerpieces.
+3. Add what you can save each month, multiplied by the number of months you want to be engaged.
+
+That’s what you have available. For example: $12,000 saved, minus a $5,000 emergency fund, plus $500 a month for 15 months, gives you $14,500.
+
+Note that many vendors ask for deposits long before the wedding, so check that the money will be there when each payment is due.
+
+### Talk about family contributions early
+
+If family may contribute, discuss it early and directly: how much, when, and what it’s for. Recognize that a contribution often comes with an expectation to have a voice in the planning. It’s much easier to agree on what that looks like *before* the money starts being spent.
+
+## Now, begin researching venues
+
+Once you have a location, a date range, and a budget, browsing venues gets so much easier. You can filter to the ones in your price range, then compare aesthetics, guest experience, and comfort with the right context. 
+
+For the venue, I recommend expecting to spend **15–25% of your budget**. Plan on the low end if it’s just the space, and the high end if it includes rentals like chairs, tables, linens, plates, and cutlery. Your percentage spend can also run beyond 25% if the venue includes services like bartending, catering, or a DJ.
+
+And if you need an extra hand getting started, I'd love to hear what you're dreaming up, even if all you have so far is a ring and a lot of questions. Say hello here, and congratulations again!
