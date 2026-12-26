@@ -28,7 +28,7 @@ export const Route = createFileRoute('/blog/')({
 function BlogIndex() {
   return <BlogLayout>
     <section className="blog-intro blog-wrap">
-      <figure className="blog-hero-photo"><div className="hm-arch"><img src="/blog/images/oxana-daeva-wedding-journal.jpg" alt="Apricot flowers resting on a golden velvet journal against a deep green backdrop" width={1920} height={1440} fetchPriority="high" /></div><figcaption className="hm-photo-caption">Photo by Oxana Daeva on Unsplash</figcaption></figure>
+      <figure className="blog-hero-photo"><div className="hm-arch"><img src="/blog/images/oxana-daeva-wedding-journal.jpg" alt="Apricot flowers resting on a golden velvet journal against a deep green backdrop" width={1920} height={1440} fetchPriority="high" /></div></figure>
       <div className="blog-hero-copy"><h1>The <em>Blog</em></h1><p>Tips, guides, and practical advice for creating your seamless and special wedding day.</p></div>
     </section>
     <section className="blog-list-band" aria-label="Blog articles">
