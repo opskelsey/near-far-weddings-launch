@@ -777,3 +777,12 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .blog-prose { margin-top: 32px; }
   .blog-prose h2 { font-size: 32px; }
 }
+
+/* Shared third-level headings stay subordinate to section headings. */
+.wedding-site h3 {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(24px, 2.2vw, 28px);
+  line-height: 1.2;
+}
