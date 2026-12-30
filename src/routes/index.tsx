@@ -155,14 +155,14 @@ function Index() {
       <footer className="hm-footer">
         <div className="hm-footer-row">
           <p className="hm-footer-description">Marshall and Rose Events provides wedding planning and coordination in Phoenix and Sedona, with travel available. Contact <a href="mailto:marshallandroseevents@gmail.com">marshallandroseevents@gmail.com</a> or follow <a href="https://www.instagram.com/marshallandroseevents/" target="_blank" rel="noopener noreferrer">@marshallandroseevents</a>.</p>
-        </div>
-        <nav className="hm-footer-nav" aria-label="Footer navigation">
+          <nav className="hm-footer-nav" aria-label="Footer navigation">
           <Link to="/">Home</Link>
           <a href="#offerings">Wedding Services</a>
           <Link to="/about">About</Link>
           <Link to="/blog">Blog</Link>
           <Link to="/contact">Contact</Link>
-        </nav>
+          </nav>
+        </div>
         <div className="hm-footer-bottom"><span>© 2026 Marshall & Rose Events</span><Button asChild variant="ghost" size="icon"><a href="#top" aria-label="Back to top"><ArrowUp size={17} /></a></Button></div>
       </footer>
     </div>
