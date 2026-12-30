@@ -70,7 +70,7 @@ function Index() {
         <section className="hm-hero" aria-labelledby="hero-heading">
           <div className="hm-hero-text">
             <p className="hm-hero-eyebrow">FOR THE MOMENTS WORTH SAVORING</p>
-            <h1 id="hero-heading">Be a guest of honor at your{"\u00a0"}<br /><em>own wedding</em></h1>
+            <h1 id="hero-heading">Be a guest of honor at your{"\u00a0"}<em>own wedding</em></h1>
             <p className="hm-hero-copy">Wedding planning and coordination in Phoenix and Sedona – with the organization for a seamless day, and space for the joy of bringing your favorite people together.</p>
             <div className="hm-hero-actions">
               <Button asChild className="hm-pill"><Link to="/contact">Check your wedding date <ArrowUpRight /></Link></Button>
