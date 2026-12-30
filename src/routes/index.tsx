@@ -113,9 +113,9 @@ function Index() {
                 <h3>{offering.name}</h3>
                 <div className="hm-card-copy">{offering.copy.map(p => <p key={p}>{p}</p>)}</div>
                 {offering.note && <p className="hm-card-note">{offering.note}</p>}
-                <div className="hm-card-action"><button type="button" className="hm-link" onClick={() => inquire(offering.service)}>Inquire <ArrowUpRight size={15} /></button></div>
               </article>)}
             </div>
+            <div className="hm-offerings-action"><button type="button" className="hm-link" onClick={() => inquire('Not sure yet')}>Compare services <ArrowUpRight size={15} /></button></div>
           </div>
         </section>
 

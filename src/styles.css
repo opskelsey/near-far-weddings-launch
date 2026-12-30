@@ -536,13 +536,10 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-card-copy { margin-top: 16px; font-size: 13px; font-weight: 400; color: var(--foreground); }
 .wedding-site .hm-card-copy p, .wedding-site .hm-about-copy > p, .wedding-site .hm-card-note { line-height: 1.65; }
 .hm-card-note { margin-top: 12px; font-size: 13px; font-style: italic; color: var(--muted-foreground); }
-.hm-card-action { margin-top: auto; padding-top: 28px; }
+.hm-offerings-action { display: flex; justify-content: center; margin-top: 40px; }
 .home .hm-card-featured { position: relative; background: var(--deep-olive); color: var(--background); }
 .home .hm-card-featured .hm-card-top { color: inherit; border-color: color-mix(in oklch, var(--background) 30%, transparent); }
 .home .hm-card-featured h3, .home .hm-card-featured .hm-card-copy, .home .hm-card-featured .hm-card-note { color: inherit; }
-.home .hm-card-featured .hm-link { color: inherit; border-color: currentColor; }
-.home .hm-card-featured .hm-link:hover { color: var(--lace); }
-.home .hm-card-featured .hm-link:focus-visible { outline-color: var(--background); }
 .hm-card-top-left { display: inline-flex; align-items: center; gap: 12px; }
 .home .hm-card-popular { display: inline-flex; align-items: center; gap: 6px; padding-left: 12px; border-left: 1px solid color-mix(in oklch, var(--background) 30%, transparent); color: var(--lace); font-size: 9px; line-height: 1.4; letter-spacing: .12em; white-space: nowrap; }
 .home .hm-card-popular > span { font-size: 11px; line-height: 1; }
