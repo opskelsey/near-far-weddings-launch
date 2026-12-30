@@ -1,4 +1,5 @@
 # Website roadmap
+- [x] Add Services with supplied copy and existing prices, update service links, and verify desktop, phone, metadata and navigation.
 - [x] Add the closing inquiry section, update the homepage footer and description, and verify layouts and Contact navigation.
 - [x] Italicize Alex’s testimonial and make its decorative quotation mark ivory (latest choice); verify appearance.
 - [x] Move the footer divider above the description and add basic navigation, keeping Custom Events hidden.

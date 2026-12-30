@@ -55,7 +55,7 @@ function BlogArticle() {
         img: ({ node, ...props }) => <img {...props} loading="lazy" />,
         a: ({ node, href, children, ...props }) => {
           if (href === '/#inquire' || href === '/contact') return <Link to="/contact">{children}</Link>;
-          if (href === '/#offerings') return <Link to="/" hash="offerings">{children}</Link>;
+          if (href === '/#offerings' || href === '/services') return <Link to="/services">{children}</Link>;
           if (href === '/about') return <Link to="/about">{children}</Link>;
           if (href === '/blog') return <Link to="/blog">{children}</Link>;
           if (href?.startsWith('/blog/')) return <Link to="/blog/$slug" params={{ slug: href.slice(6) }}>{children}</Link>;

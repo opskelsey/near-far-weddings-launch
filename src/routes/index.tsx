@@ -76,7 +76,7 @@ function Index() {
             <p className="hm-hero-copy">Wedding planning and coordination in Phoenix and Sedona{"\u00a0"}– with the organization for a seamless day, and space for the joy of bringing your favorite people together.</p>
             <div className="hm-hero-actions">
               <Link to="/contact" className="hm-link">Check your wedding date <ArrowRight size={16} /></Link>
-              <a href="#offerings" className="hm-link">Explore wedding services <ArrowRight size={16} /></a>
+              <Link to="/services" className="hm-link">Explore wedding services <ArrowRight size={16} /></Link>
             </div>
           </div>
           <div className="hm-hero-media">
@@ -108,7 +108,7 @@ function Index() {
                 {offering.note && <p className="hm-card-note">{offering.note}</p>}
               </article>)}
             </div>
-            <div className="hm-offerings-action"><Link to="/contact" className="hm-link">Compare services <ArrowUpRight size={15} /></Link></div>
+            <div className="hm-offerings-action"><Link to="/services" className="hm-link">Compare services <ArrowUpRight size={15} /></Link></div>
           </div>
         </section>
 
@@ -157,7 +157,7 @@ function Index() {
           <p className="hm-footer-description">Marshall and Rose Events provides wedding planning and coordination in Phoenix and Sedona, with travel available. Contact <a href="mailto:marshallandroseevents@gmail.com">marshallandroseevents@gmail.com</a> or follow <a href="https://www.instagram.com/marshallandroseevents/" target="_blank" rel="noopener noreferrer">@marshallandroseevents</a>.</p>
           <nav className="hm-footer-nav" aria-label="Footer navigation">
           <Link to="/">Home</Link>
-          <a href="#offerings">Wedding Services</a>
+          <Link to="/services">Wedding Services</Link>
           <Link to="/about">About</Link>
           <Link to="/blog">Blog</Link>
           <Link to="/contact">Contact</Link>
