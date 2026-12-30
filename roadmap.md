@@ -1,4 +1,5 @@
 # Website roadmap
+- [x] Restyle the homepage Alex testimonial with larger editorial type and a decorative quotation mark; verify desktop and phone layouts.
 - [x] Move the inquiry form to Contact and update its previous links.
 - [x] Verify Contact navigation and unchanged form behavior on desktop, tablet, and phone; simulated provider acceptance checked without sending a live inquiry.
 - [x] Add the supplied Blog cover photo in a left-hand arch, The Blog heading, and a wedding-advice subheader.

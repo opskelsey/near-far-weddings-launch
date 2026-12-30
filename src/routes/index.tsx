@@ -135,6 +135,7 @@ function Index() {
               </div>
             </div>
             <figure className="hm-planning-quote">
+              <span className="hm-quote-mark" aria-hidden="true">“</span>
               <blockquote>“Working with Kelsey is great because your brain is free to focus on what you care about. You know the details and problem-solving are handled. She’s excellent at anticipating and solving small issues before they ever reach you.”</blockquote>
               <figcaption>Alex</figcaption>
             </figure>
