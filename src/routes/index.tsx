@@ -1,8 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState } from 'react';
 import { ArrowUp, ArrowUpRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { IntakeSection } from '@/components/intake-section';
 import { offerings } from '@/lib/wedding-offerings';
 import hero from '@/assets/vow-to-wander-elopements.jpg';
 import headshot from '@/assets/kelsey-marshall.jpg';
@@ -64,13 +62,6 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const [service, setService] = useState('Not sure yet');
-
-  function inquire(selectedService: string) {
-    setService(selectedService);
-    document.getElementById('inquire')?.scrollIntoView({ behavior: 'smooth' });
-  }
-
   return (
     <div id="top" className="wedding-site home">
 
@@ -82,7 +73,7 @@ function Index() {
             <h1 id="hero-heading">Be a guest of honor at your{"\u00a0"}<br /><em>own wedding</em></h1>
             <p className="hm-hero-copy">Wedding planning and coordination in Phoenix and Sedona – with the organization for a seamless day, and space for the joy of bringing your favorite people together.</p>
             <div className="hm-hero-actions">
-              <Button asChild className="hm-pill"><a href="#inquire">Check your wedding date <ArrowUpRight /></a></Button>
+              <Button asChild className="hm-pill"><Link to="/contact">Check your wedding date <ArrowUpRight /></Link></Button>
               <a href="#offerings" className="hm-link">Explore wedding services <ArrowUpRight size={15} /></a>
             </div>
           </div>
@@ -115,7 +106,7 @@ function Index() {
                 {offering.note && <p className="hm-card-note">{offering.note}</p>}
               </article>)}
             </div>
-            <div className="hm-offerings-action"><button type="button" className="hm-link" onClick={() => inquire('Not sure yet')}>Compare services <ArrowUpRight size={15} /></button></div>
+            <div className="hm-offerings-action"><Link to="/contact" className="hm-link">Compare services <ArrowUpRight size={15} /></Link></div>
           </div>
         </section>
 
@@ -126,7 +117,6 @@ function Index() {
           </div>
         </section>
 
-        <IntakeSection service={service} onServiceChange={setService} />
       </main>
 
       <footer className="hm-footer">

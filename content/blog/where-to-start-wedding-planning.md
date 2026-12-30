@@ -66,4 +66,4 @@ For the venue, I recommend expecting to spend **15–25% of your budget**. Plan 
 Sites like The Knot are advertising businesses; vendors pay them for listings. The first names you see aren't necessarily the best fit for you, and their checklists and budget tools aren't neutral rules for how a wedding has to go. Browse if it helps, but also ask friends and other references for recommendations, and always read reviews on multiple platforms.
 
 ### Have more questions?
-I'd love to hear what you're dreaming up, even if all you have so far is a ring and a lot of questions. [Say hello](/#inquire) or [grab 30 minutes with me for free](https://calendly.com/marshall-kelseyrose/30min), and congratulations again!
+I'd love to hear what you're dreaming up, even if all you have so far is a ring and a lot of questions. [Say hello](/contact) or [grab 30 minutes with me for free](https://calendly.com/marshall-kelseyrose/30min), and congratulations again!

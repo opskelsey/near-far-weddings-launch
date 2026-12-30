@@ -1,4 +1,6 @@
 # Website roadmap
+- [x] Move the inquiry form to Contact and update its previous links.
+- [x] Verify Contact navigation and unchanged form behavior on desktop, tablet, and phone; simulated provider acceptance checked without sending a live inquiry.
 - [x] Add the supplied Blog cover photo in a left-hand arch, The Blog heading, and a wedding-advice subheader.
 - [x] Add GitHub Markdown blog and image folders with a visible editable starter article.
 - [x] Add thumbnail landing and indexable article pages.

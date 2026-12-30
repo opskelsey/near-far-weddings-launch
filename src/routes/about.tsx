@@ -1,8 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState } from "react";
 import { ArrowUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { IntakeSection } from "@/components/intake-section";
 import { ExperiencePhotoFlip } from "@/components/experience-photo-flip";
 import headshot from "@/assets/kelsey-marshall-desert.jpg";
 
@@ -34,8 +32,6 @@ function Star({ className = "" }: { className?: string }) {
 }
 
 function AboutPage() {
-  const [service, setService] = useState('Not sure yet');
-
   return (
     <div id="top" className="wedding-site about-page">
 
@@ -90,7 +86,6 @@ function AboutPage() {
           </div>
         </section>
 
-        <IntakeSection service={service} onServiceChange={setService} />
       </main>
 
       <footer className="site-footer"><div className="footer-contact"><p className="footer-location">Arizona-rooted, travel bag ready.</p><Star /></div><div className="footer-bottom"><span>© 2026 Marshall & Rose Events</span><Button asChild variant="ghost" size="icon"><a href="#top" aria-label="Back to top"><ArrowUp size={17} /></a></Button></div></footer>
