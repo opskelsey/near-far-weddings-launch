@@ -117,6 +117,29 @@ function Index() {
           </div>
         </section>
 
+        <section className="hm-planning" aria-labelledby="planning-heading">
+          <div className="hm-wrap">
+            <h2 id="planning-heading">Good planning makes room for <em>the good stuff</em></h2>
+            <div className="hm-planning-steps">
+              <div>
+                <h3>Start with a conversation</h3>
+                <p>We talk about what you’re planning, what matters to you, and where you’d like a hand.</p>
+              </div>
+              <div>
+                <h3>Make a workable plan</h3>
+                <p>I turn your priorities into clear next steps, a realistic timeline, and a plan your vendors can follow.</p>
+              </div>
+              <div>
+                <h3>Take care of the details</h3>
+                <p>I coordinate the team, keep an eye on the schedule, and handle the inevitable little surprises.</p>
+              </div>
+            </div>
+            <figure className="hm-planning-quote">
+              <blockquote>“Working with Kelsey is great because your brain is free to focus on what you care about. You know the details and problem-solving are handled. She’s excellent at anticipating and solving small issues before they ever reach you.”</blockquote>
+              <figcaption>Alex</figcaption>
+            </figure>
+          </div>
+        </section>
       </main>
 
       <footer className="hm-footer">

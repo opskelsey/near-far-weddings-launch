@@ -553,6 +553,18 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-about-copy strong { font-weight: 500; color: var(--foreground); }
 .hm-about-copy .hm-link { margin-top: 12px; }
 
+.home .hm-planning { padding-block: 104px; background: var(--background); }
+.home .hm-planning h2 { max-width: 800px; margin-inline: auto; text-align: center; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; text-wrap: pretty; }
+.home .hm-planning-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 56px; }
+.home .hm-planning-steps > div { border-top: 1px solid var(--border); padding-top: 24px; }
+.home .hm-planning-steps h3 { margin: 0 0 16px; font-size: 30px; font-style: italic; line-height: 1.1; letter-spacing: -.02em; }
+.home .hm-planning-steps p { font-size: 13px; font-weight: 400; line-height: 1.65; color: var(--foreground); }
+.home .hm-planning-quote { max-width: 800px; margin: 64px auto 0; padding: 40px; background: var(--lace); text-align: center; }
+.home .hm-planning-quote blockquote { margin: 0; font-family: var(--font-sans); font-size: 13px; font-style: normal; font-weight: 400; line-height: 1.65; color: var(--foreground); }
+.home .hm-planning-quote figcaption { margin-top: 20px; font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-clay); }
+@media (max-width: 1000px) { .home .hm-planning { padding-block: 80px; } .home .hm-planning-steps { gap: 24px; } }
+@media (max-width: 700px) { .home .hm-planning { padding-block: 60px; } .home .hm-planning-steps { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; } .home .hm-planning-quote { margin-top: 40px; padding: 28px 24px; } }
+
 .home .intake { padding-block: 104px; background: var(--lace); }
 .home .intake-inner { grid-template-columns: 1fr; max-width: 680px; gap: 40px; }
 .home .intake-intro { text-align: center; }
