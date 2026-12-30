@@ -92,22 +92,13 @@ function Index() {
           </div>
         </section>
 
-        <section className="hm-fit" aria-labelledby="fit-heading">
+        <section className="hm-fit" aria-label="Make room for what matters">
           <div className="hm-wrap hm-fit-inner">
             <div className="hm-fit-vision">
               <p className="hm-fit-philosophy">Make room for what matters</p>
             </div>
             <div className="hm-fit-checklist">
               <p className="hm-fit-reality">Your wedding is about more than just throwing a party. It’s a chance to gather the people you love most, celebrate your relationship, and make a day that showcases the real you. You should be on the dance floor, catching up with friends and enjoying the moments you’ve been looking forward to—not wondering whether the florist arrived or the dinner service is running late.<br />That’s where I come in. I keep track of the details, stay in touch with your vendors, and make decisions when the plan needs adjusting. I’ll champion your vision, give you practical guidance, and make sure the people who are a part of your wedding know what they need to know.</p>
-              <h2 id="fit-heading">This might be for you if…</h2>
-              <ul>
-                <li><span className="fit-star" aria-hidden="true">✦</span><span>You want to focus on the things <em>you</em> care about rather than follow every wedding tradition.</span></li>
-                <li><span className="fit-star" aria-hidden="true">✦</span><span>You want to celebrate with the people you love.</span></li>
-                <li><span className="fit-star" aria-hidden="true">✦</span><span>You want your wedding to feel personal, intimate, and a little unconventional.</span></li>
-                <li><span className="fit-star" aria-hidden="true">✦</span><span>You have a Pinterest board, 47 browser tabs, and approximately zero idea what comes next.</span></li>
-                <li><span className="fit-star" aria-hidden="true">✦</span><span>You want an experienced planner in your corner taking the logistical weight off your shoulders.</span></li>
-              </ul>
-              <p className="hm-fit-close">If that sounds like you, you’re in the right place.</p>
             </div>
           </div>
         </section>
