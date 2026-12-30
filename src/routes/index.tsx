@@ -4,7 +4,6 @@ import { Button } from '@/components/ui/button';
 import { offerings } from '@/lib/wedding-offerings';
 import hero from '@/assets/vow-to-wander-elopements.jpg';
 import headshot from '@/assets/kelsey-marshall.jpg';
-import celebration from '@/assets/wedding-celebration.jpg';
 import { getRequestOrigin } from '@/lib/origin.functions';
 
 const OG_IMAGE_ALT = 'Close-up of a bride’s hands, engagement ring, lace gown, and warm-toned bouquet';
@@ -85,7 +84,6 @@ function Index() {
         </section>
 
         <section className="hm-fit" aria-label="Make room for what matters">
-          <img className="hm-fit-photo" src={celebration} alt="" width={1920} height={1280} loading="lazy" />
           <div className="hm-wrap hm-fit-inner">
             <div className="hm-fit-vision">
               <p className="hm-fit-philosophy">Make room for what matters</p>
