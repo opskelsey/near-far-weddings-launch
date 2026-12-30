@@ -572,10 +572,11 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .home .hm-footer-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px clamp(24px, 8vw, 120px); align-items: start; text-align: left; border-top: 1px solid var(--border); padding-top: 32px; }
 .home .hm-footer-bottom { border-top: 0; margin-top: 12px; }
 .home .hm-footer-nav { display: flex; flex-direction: column; align-items: flex-start; gap: 0; margin: 0; font-size: 13px; font-weight: 500; }
-.home .hm-footer-nav a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+.home .hm-footer-nav a { display: inline-flex; align-items: center; min-height: 30px; text-underline-offset: 4px; }
 .home .hm-footer-nav a:hover { text-decoration: underline; }
 .home .hm-footer-nav a:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
 @media (max-width: 500px) { .home .hm-footer-row { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 700px) { .home .hm-footer-nav a { min-height: 44px; } }
 @media (max-width: 700px) { .home .hm-closing { padding-block: 60px; } }
 @media (max-width: 1000px) { .home .hm-planning { padding-block: 80px; } .home .hm-planning-steps { gap: 24px; } }
 @media (max-width: 700px) { .home .hm-planning { padding-block: 60px; } .home .hm-planning-steps { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; } .home .hm-planning-quote { margin-top: 40px; padding: 28px 24px; } }
