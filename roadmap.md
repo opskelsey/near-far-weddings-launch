@@ -1,4 +1,8 @@
 # Website roadmap
+- [x] Add the closing inquiry section, update the homepage footer and description, and verify layouts and Contact navigation.
+- [x] Italicize Alex’s testimonial and make its decorative quotation mark ivory (latest choice); verify appearance.
+- [x] Move the footer divider above the description and add basic navigation, keeping Custom Events hidden.
+- [x] Make the statement section and Alex testimonial deep olive with ivory text; verify both at desktop and phone sizes.
 - [x] Restyle the homepage Alex testimonial with larger editorial type and a decorative quotation mark; verify desktop and phone layouts.
 - [x] Move the inquiry form to Contact and update its previous links.
 - [x] Verify Contact navigation and unchanged form behavior on desktop, tablet, and phone; simulated provider acceptance checked without sending a live inquiry.

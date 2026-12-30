@@ -513,12 +513,12 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-hero .hm-arch { max-width: none; }
 .hm-photo-caption { margin-top: 12px; font-size: 9px; font-weight: 400; line-height: 1.5; letter-spacing: .12em; text-align: center; text-transform: uppercase; color: color-mix(in oklch, var(--muted-foreground) 65%, var(--background)); }
 
-.home .hm-fit { padding-block: 104px; background: var(--lace); }
+.home .hm-fit { padding-block: 104px; background: var(--deep-olive); color: var(--primary-foreground); }
 .home .hm-fit-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 1280px; gap: clamp(40px, 6vw, 88px); align-items: start; text-align: left; }
 .home .hm-fit-vision { min-width: 0; }
-.home .hm-fit-philosophy { margin: 0; font-family: var(--font-editorial); font-size: clamp(48px, 5.8vw, 80px); font-weight: 400; line-height: 1.02; letter-spacing: -.03em; text-wrap: pretty; color: var(--foreground); }
+.home .hm-fit-philosophy { margin: 0; font-family: var(--font-editorial); font-size: clamp(48px, 5.8vw, 80px); font-weight: 400; line-height: 1.02; letter-spacing: -.03em; text-wrap: pretty; color: inherit; }
 .home .hm-fit-philosophy em { color: var(--rose-clay); font-style: italic; }
-.home .hm-fit-reality { margin: 0 0 28px; font-size: 13px; line-height: 1.65; color: var(--foreground); }
+.home .hm-fit-reality { margin: 0 0 28px; font-size: 13px; line-height: 1.65; color: inherit; }
 .home .hm-fit-checklist { min-width: 0; }
 .home .hm-fit h2 { margin: 0 0 12px; font-family: var(--font-sans); font-size: 10px; font-weight: 600; font-style: normal; line-height: 1.8; letter-spacing: .22em; text-transform: uppercase; color: var(--rose-clay); }
 .home .hm-fit ul { font-size: 13px; line-height: 1.65; font-weight: 400; list-style: none; }
@@ -559,10 +559,23 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .home .hm-planning-steps > div { border-top: 1px solid var(--border); padding-top: 24px; }
 .home .hm-planning-steps h3 { margin: 0 0 16px; font-size: 30px; font-style: italic; line-height: 1.1; letter-spacing: -.02em; }
 .home .hm-planning-steps p { font-size: 13px; font-weight: 400; line-height: 1.65; color: var(--foreground); }
-.home .hm-planning-quote { max-width: 900px; margin: 64px auto 0; padding: 48px clamp(24px, 5vw, 72px); background: var(--lace); text-align: center; border-block: 1px solid var(--hairline); }
-.home .hm-quote-mark { display: block; height: 64px; font-family: var(--font-editorial); font-size: 112px; line-height: 1; color: var(--primary); }
-.home .hm-planning-quote blockquote { margin: 12px 0 0; font-family: var(--font-editorial); font-size: clamp(26px, 2.8vw, 36px); font-style: normal; font-weight: 400; line-height: 1.3; letter-spacing: -.015em; text-wrap: pretty; color: var(--foreground); }
-.home .hm-planning-quote figcaption { margin-top: 28px; font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-clay); }
+.home .hm-planning-quote { max-width: 900px; margin: 64px auto 0; padding: 48px clamp(24px, 5vw, 72px); background: var(--deep-olive); color: var(--primary-foreground); text-align: center; border-block: 1px solid var(--deep-olive); }
+.home .hm-quote-mark { display: block; height: 64px; font-family: var(--font-editorial); font-size: 112px; line-height: 1; color: inherit; }
+.home .hm-planning-quote blockquote { margin: 12px 0 0; font-family: var(--font-editorial); font-size: clamp(26px, 2.8vw, 36px); font-style: italic; font-weight: 400; line-height: 1.3; letter-spacing: -.015em; text-wrap: pretty; color: inherit; }
+.home .hm-planning-quote figcaption { margin-top: 28px; font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: inherit; }
+.home .hm-closing { padding-block: 88px; background: color-mix(in oklch, var(--lace) 60%, var(--background)); text-align: center; }
+.home .hm-closing h2 { max-width: 850px; margin-inline: auto; font-size: clamp(42px, 5.8vw, 72px); line-height: 1.05; letter-spacing: -.03em; text-wrap: balance; }
+.home .hm-closing p { margin: 24px auto 28px; max-width: 560px; font-size: 13px; line-height: 1.65; text-wrap: balance; }
+.home .hm-footer-description { max-width: 740px; font-size: 13px; line-height: 1.8; text-wrap: pretty; }
+.home .hm-footer-description a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.home .hm-footer-description a:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
+.home .hm-footer-row { border-top: 1px solid var(--border); padding-top: 32px; }
+.home .hm-footer-bottom { border-top: 0; margin-top: 12px; }
+.home .hm-footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; margin-top: 20px; font-size: 13px; font-weight: 500; }
+.home .hm-footer-nav a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+.home .hm-footer-nav a:hover { text-decoration: underline; }
+.home .hm-footer-nav a:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
+@media (max-width: 700px) { .home .hm-closing { padding-block: 60px; } }
 @media (max-width: 1000px) { .home .hm-planning { padding-block: 80px; } .home .hm-planning-steps { gap: 24px; } }
 @media (max-width: 700px) { .home .hm-planning { padding-block: 60px; } .home .hm-planning-steps { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; } .home .hm-planning-quote { margin-top: 40px; padding: 28px 24px; } }
 

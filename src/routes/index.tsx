@@ -7,6 +7,7 @@ import headshot from '@/assets/kelsey-marshall.jpg';
 import { getRequestOrigin } from '@/lib/origin.functions';
 
 const OG_IMAGE_ALT = 'Close-up of a bride’s hands, engagement ring, lace gown, and warm-toned bouquet';
+const DESCRIPTION = 'Phoenix wedding planner serving Sedona, too. Marshall and Rose Events offers wedding planning and coordination with thoughtful guidance and hands-on logistics. Inquire about your date.';
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -22,14 +23,15 @@ export const Route = createFileRoute("/")({
       { name: 'twitter:image:alt', content: OG_IMAGE_ALT },
     ] : []),
     { title: 'Phoenix Wedding Planner & Month-Of Coordinator | Arizona & Beyond' },
-    { name: 'description', content: 'Wedding planning & month-of coordination based in Phoenix, Arizona. An experienced planner who can take the weight off your shoulders.' },
+    { name: 'description', content: DESCRIPTION },
     { name: "robots", content: "index, follow, max-image-preview:large" },
     { property: 'og:title', content: 'Phoenix Wedding Planner & Month-Of Coordinator | Arizona & Beyond' },
-    { property: 'og:description', content: 'Wedding planning & month-of coordination based in Phoenix, Arizona. An experienced planner who can take the weight off your shoulders.' },
+    { property: 'og:description', content: DESCRIPTION },
     { property: 'og:type', content: 'website' },
     { property: 'og:site_name', content: "Marshall & Rose Events" },
     { property: 'og:locale', content: "en_US" },
     { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:description', content: DESCRIPTION },
   ], scripts: loaderData?.origin ? [{
     type: 'application/ld+json',
     children: JSON.stringify({
@@ -43,7 +45,7 @@ export const Route = createFileRoute("/")({
           url: `${loaderData.origin}/`,
           logo: `${loaderData.origin}/marshall-and-rose-logo.png`,
           image: `${loaderData.origin}/wedding-hands-share.jpg`,
-          description: 'Wedding planning & month-of coordination based in Phoenix, Arizona. An experienced planner who can take the weight off your shoulders.',
+          description: DESCRIPTION,
           founder: { '@type': 'Person', name: 'Kelsey Marshall' },
           areaServed: ['Phoenix', 'Scottsdale', 'Tempe', 'Gilbert', 'Chandler', 'Mesa', 'Casa Grande', 'Apache Junction', 'Queen Creek', 'San Tan Valley', 'Arizona', 'Worldwide'],
         },
@@ -141,12 +143,26 @@ function Index() {
             </figure>
           </div>
         </section>
+        <section className="hm-closing" aria-labelledby="closing-heading">
+          <div className="hm-wrap">
+            <h2 id="closing-heading">Bring your people together. <em>I’ll help with the rest.</em></h2>
+            <p>Tell me your date, where you’re getting married, and what you have in mind.</p>
+            <Link to="/contact" className="hm-link">Start your inquiry <ArrowRight size={16} /></Link>
+          </div>
+        </section>
       </main>
 
       <footer className="hm-footer">
         <div className="hm-footer-row">
-          <p className="footer-location">Arizona-rooted, travel bag ready.</p>
+          <p className="hm-footer-description">Marshall and Rose Events provides wedding planning and coordination in Phoenix and Sedona, with travel available. Contact <a href="mailto:marshallandroseevents@gmail.com">marshallandroseevents@gmail.com</a> or follow <a href="https://www.instagram.com/marshallandroseevents/" target="_blank" rel="noopener noreferrer">@marshallandroseevents</a>.</p>
         </div>
+        <nav className="hm-footer-nav" aria-label="Footer navigation">
+          <Link to="/">Home</Link>
+          <a href="#offerings">Wedding Services</a>
+          <Link to="/about">About</Link>
+          <Link to="/blog">Blog</Link>
+          <Link to="/contact">Contact</Link>
+        </nav>
         <div className="hm-footer-bottom"><span>© 2026 Marshall & Rose Events</span><Button asChild variant="ghost" size="icon"><a href="#top" aria-label="Back to top"><ArrowUp size={17} /></a></Button></div>
       </footer>
     </div>
