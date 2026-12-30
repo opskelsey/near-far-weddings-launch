@@ -507,18 +507,18 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-hero { max-width: 1280px; min-height: clamp(680px, 62vw, 820px); margin-inline: auto; padding: 88px 5% 96px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 64px; align-items: center; }
 .hm-hero-eyebrow, .hm-section-eyebrow, .hm-about-copy > .hm-section-eyebrow { margin-bottom: 24px; font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .22em; text-transform: uppercase; color: var(--rose-clay); }
 .wedding-site .hm-hero h1 { font-size: clamp(48px, 7.4vw, 104px); line-height: .94; letter-spacing: -.035em; }
-.wedding-site .hm-hero-copy { font-weight: 400; max-width: 360px; margin-top: 28px; font-size: 13px; line-height: 1.65; text-wrap: balance; color: var(--foreground); }
+.wedding-site .hm-hero-copy { font-weight: 400; max-width: 360px; margin-top: 28px; font-size: 13px; line-height: 1.65; color: var(--foreground); }
 .hm-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px; margin-top: 32px; }
 .hm-hero-media { width: 100%; max-width: 440px; justify-self: end; }
 .hm-hero .hm-arch { max-width: none; }
 .hm-photo-caption { margin-top: 12px; font-size: 9px; font-weight: 400; line-height: 1.5; letter-spacing: .12em; text-align: center; text-transform: uppercase; color: color-mix(in oklch, var(--muted-foreground) 65%, var(--background)); }
 
-.home .hm-fit { padding-block: 104px; background: var(--deep-olive); color: var(--primary-foreground); }
+.home .hm-fit { padding-block: 104px; background: var(--lace); }
 .home .hm-fit-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 1280px; gap: clamp(40px, 6vw, 88px); align-items: start; text-align: left; }
 .home .hm-fit-vision { min-width: 0; }
-.home .hm-fit-philosophy { margin: 0; font-family: var(--font-editorial); font-size: clamp(48px, 5.8vw, 80px); font-weight: 400; line-height: 1.02; letter-spacing: -.03em; text-wrap: pretty; color: inherit; }
+.home .hm-fit-philosophy { margin: 0; font-family: var(--font-editorial); font-size: clamp(48px, 5.8vw, 80px); font-weight: 400; line-height: 1.02; letter-spacing: -.03em; text-wrap: pretty; color: var(--foreground); }
 .home .hm-fit-philosophy em { color: var(--rose-clay); font-style: italic; }
-.home .hm-fit-reality { margin: 0 0 28px; font-size: 13px; line-height: 1.65; color: inherit; }
+.home .hm-fit-reality { margin: 0 0 28px; font-size: 13px; line-height: 1.65; color: var(--foreground); }
 .home .hm-fit-checklist { min-width: 0; }
 .home .hm-fit h2 { margin: 0 0 12px; font-family: var(--font-sans); font-size: 10px; font-weight: 600; font-style: normal; line-height: 1.8; letter-spacing: .22em; text-transform: uppercase; color: var(--rose-clay); }
 .home .hm-fit ul { font-size: 13px; line-height: 1.65; font-weight: 400; list-style: none; }
@@ -536,10 +536,13 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-card-copy { margin-top: 16px; font-size: 13px; font-weight: 400; color: var(--foreground); }
 .wedding-site .hm-card-copy p, .wedding-site .hm-about-copy > p, .wedding-site .hm-card-note { line-height: 1.65; }
 .hm-card-note { margin-top: 12px; font-size: 13px; font-style: italic; color: var(--muted-foreground); }
-.hm-offerings-action { display: flex; justify-content: center; margin-top: 40px; }
+.hm-card-action { margin-top: auto; padding-top: 28px; }
 .home .hm-card-featured { position: relative; background: var(--deep-olive); color: var(--background); }
 .home .hm-card-featured .hm-card-top { color: inherit; border-color: color-mix(in oklch, var(--background) 30%, transparent); }
 .home .hm-card-featured h3, .home .hm-card-featured .hm-card-copy, .home .hm-card-featured .hm-card-note { color: inherit; }
+.home .hm-card-featured .hm-link { color: inherit; border-color: currentColor; }
+.home .hm-card-featured .hm-link:hover { color: var(--lace); }
+.home .hm-card-featured .hm-link:focus-visible { outline-color: var(--background); }
 .hm-card-top-left { display: inline-flex; align-items: center; gap: 12px; }
 .home .hm-card-popular { display: inline-flex; align-items: center; gap: 6px; padding-left: 12px; border-left: 1px solid color-mix(in oklch, var(--background) 30%, transparent); color: var(--lace); font-size: 9px; line-height: 1.4; letter-spacing: .12em; white-space: nowrap; }
 .home .hm-card-popular > span { font-size: 11px; line-height: 1; }
@@ -553,34 +556,6 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hm-about-copy strong { font-weight: 500; color: var(--foreground); }
 .hm-about-copy .hm-link { margin-top: 12px; }
 
-.home .hm-planning { padding-block: 104px; background: var(--background); }
-.home .hm-planning h2 { max-width: 800px; margin-inline: auto; text-align: center; font-size: clamp(44px, 5.8vw, 80px); line-height: .98; letter-spacing: -.03em; text-wrap: pretty; }
-.home .hm-planning-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 56px; }
-.home .hm-planning-steps > div { border-top: 1px solid var(--border); padding-top: 24px; }
-.home .hm-planning-steps h3 { margin: 0 0 16px; font-size: 30px; font-style: italic; line-height: 1.1; letter-spacing: -.02em; }
-.home .hm-planning-steps p { font-size: 13px; font-weight: 400; line-height: 1.65; color: var(--foreground); }
-.home .hm-planning-quote { max-width: 900px; margin: 64px auto 0; padding: 48px clamp(24px, 5vw, 72px); background: var(--deep-olive); color: var(--primary-foreground); text-align: center; border-block: 1px solid var(--deep-olive); }
-.home .hm-quote-mark { display: block; height: 64px; font-family: var(--font-editorial); font-size: 112px; line-height: 1; color: inherit; }
-.home .hm-planning-quote blockquote { margin: 12px 0 0; font-family: var(--font-editorial); font-size: clamp(26px, 2.8vw, 36px); font-style: italic; font-weight: 400; line-height: 1.3; letter-spacing: -.015em; text-wrap: pretty; color: inherit; }
-.home .hm-planning-quote figcaption { margin-top: 28px; font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: inherit; }
-.home .hm-closing { padding-block: 88px; background: color-mix(in oklch, var(--lace) 60%, var(--background)); text-align: center; }
-.home .hm-closing h2 { max-width: 850px; margin-inline: auto; font-size: clamp(42px, 5.8vw, 72px); line-height: 1.05; letter-spacing: -.03em; text-wrap: balance; }
-.home .hm-closing p { margin: 24px auto 28px; max-width: 560px; font-size: 13px; line-height: 1.65; text-wrap: balance; }
-.home .hm-footer-description { max-width: 540px; margin: 0; font-size: 13px; line-height: 1.8; text-wrap: pretty; }
-.home .hm-footer-description a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
-.home .hm-footer-description a:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
-.home .hm-footer-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px clamp(24px, 8vw, 120px); align-items: start; text-align: left; border-top: 1px solid var(--border); padding-top: 32px; }
-.home .hm-footer-bottom { border-top: 0; margin-top: 12px; }
-.home .hm-footer-nav { display: flex; flex-direction: column; align-items: flex-start; gap: 0; margin: 0; font-size: 13px; font-weight: 500; }
-.home .hm-footer-nav a { display: inline-flex; align-items: center; min-height: 30px; text-underline-offset: 4px; }
-.home .hm-footer-nav a:hover { text-decoration: underline; }
-.home .hm-footer-nav a:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
-@media (max-width: 500px) { .home .hm-footer-row { grid-template-columns: 1fr; gap: 24px; } }
-@media (max-width: 700px) { .home .hm-footer-nav a { min-height: 44px; } }
-@media (max-width: 700px) { .home .hm-closing { padding-block: 60px; } }
-@media (max-width: 1000px) { .home .hm-planning { padding-block: 80px; } .home .hm-planning-steps { gap: 24px; } }
-@media (max-width: 700px) { .home .hm-planning { padding-block: 60px; } .home .hm-planning-steps { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; } .home .hm-planning-quote { margin-top: 40px; padding: 28px 24px; } }
-
 .home .intake { padding-block: 104px; background: var(--lace); }
 .home .intake-inner { grid-template-columns: 1fr; max-width: 680px; gap: 40px; }
 .home .intake-intro { text-align: center; }
@@ -589,20 +564,6 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .home .primary-cta { height: 48px; border-radius: 999px; font-size: 14px; font-weight: 600; }
 .home .intake-form label, .home .intake-form legend { font-size: 13px; }
 .home .intake-form input, .home .intake-form select, .home .date-trigger { font-size: 16px; font-weight: 400; height: 48px; }
-.contact-page { --border: var(--hairline); }
-.contact-page .intake { padding-block: 104px; background: var(--lace); }
-.contact-page .intake-inner { grid-template-columns: 1fr; max-width: 680px; gap: 40px; }
-.contact-page .intake-intro { text-align: center; }
-.contact-page .intake-intro h1 { margin: 16px 0 19px; font-family: var(--font-editorial); font-size: clamp(48px, 6.4vw, 88px); font-weight: 400; line-height: .96; letter-spacing: -.03em; }
-.contact-page .intake-intro h1 em { font-family: var(--font-editorial); font-weight: 400; color: var(--primary); }
-.contact-page .intake-intro > p:not(.eyebrow) { max-width: none; margin-inline: auto; font-size: 13px; line-height: 1.65; color: var(--foreground); }
-.contact-page .intake-intro .contact-eyebrow { color: var(--rose-clay); font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; }
-.contact-page .intake-form { --border: oklch(0.49 0.05 65 / 35%); }
-.contact-page .primary-cta { height: 48px; border-radius: 999px; font-size: 14px; font-weight: 600; }
-.contact-page .intake-form label, .contact-page .intake-form legend { font-size: 13px; }
-.contact-page .intake-form input, .contact-page .intake-form select, .contact-page .date-trigger { font-size: 16px; font-weight: 400; height: 48px; }
-@media (max-width: 1000px) { .contact-page .intake { padding-block: 80px; } }
-@media (max-width: 700px) { .contact-page .intake { padding: 60px 7%; } }
 .wedding-site.home .footer-location { font-family: var(--font-sans); font-style: italic; font-weight: 400; font-size: 13px; line-height: 1.65; color: var(--foreground); }
 
 .hm-footer { max-width: 1280px; margin-inline: auto; padding: 36px 5% 0; }
@@ -637,56 +598,6 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .wedding-site .hm-offerings h2 { margin-bottom: 32px; }
   .hm-card { padding: 22px 22px 24px; }
 
-}
-
-/* Services: editorial comparison page */
-.services-page { --border: var(--hairline); }
-.services-page h1, .services-page h2, .services-page h3, .services-page em { font-family: var(--font-editorial); font-weight: 400; }
-.services-page h1, .services-page h2 { letter-spacing: -.03em; text-wrap: balance; }
-.services-page h1 em, .services-page h2 em { color: var(--primary); }
-.services-page p, .services-page li { font-size: 13px; line-height: 1.8; }
-.services-page .sv-eyebrow { margin: 0 0 24px; font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-clay); }
-.services-page .sv-intro { padding-block: 88px 72px; }
-.services-page .sv-intro h1 { max-width: 960px; margin: 0; font-size: clamp(48px, 6.2vw, 84px); line-height: 1.02; }
-.services-page .sv-intro-copy { max-width: 660px; margin: 32px 0 48px; text-wrap: pretty; }
-.services-page .sv-overview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-.services-page .sv-overview a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; align-items: center; min-height: 80px; padding-block: 20px; border-top: 1px solid var(--border); font-size: 13px; line-height: 1.7; }
-.services-page .sv-overview strong { font-weight: 600; }
-.services-page .sv-overview a:hover { color: var(--primary); }
-.services-page .sv-overview a:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
-.services-page .sv-service { padding-block: 88px; background: var(--lace); scroll-margin-top: 110px; }
-.services-page .sv-service-olive { background: var(--deep-olive); color: var(--primary-foreground); }
-.services-page .sv-service-olive .sv-eyebrow { color: inherit; }
-.services-page .sv-service-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 8vw, 120px); }
-.services-page .sv-service-copy h2 { margin: 0; font-size: clamp(42px, 4.8vw, 64px); line-height: 1.05; }
-.services-page .sv-service-copy > p:last-child { max-width: 470px; margin: 28px 0 0; text-wrap: pretty; }
-.services-page .sv-price { margin: 24px 0 0; font-weight: 600; }
-.services-page .sv-inclusions { list-style: none; margin: 0; padding: 0; }
-.services-page .sv-inclusions li { position: relative; padding: 14px 0 14px 22px; border-top: 1px solid var(--border); }
-.services-page .sv-inclusions li::before { content: '·'; position: absolute; left: 0; font-size: 22px; line-height: 1; }
-.services-page .sv-service-olive .sv-inclusions li { border-color: color-mix(in oklch, var(--primary-foreground) 28%, transparent); }
-.services-page .sv-process { padding-block: 88px; }
-.services-page .sv-process h2, .services-page .sv-invitation h2 { max-width: 850px; margin: 0; font-size: clamp(44px, 5.8vw, 72px); line-height: 1.05; }
-.services-page .sv-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; list-style: none; padding: 0; margin: 48px 0 0; }
-.services-page .sv-steps li { border-top: 1px solid var(--border); padding-top: 20px; }
-.services-page .sv-step-number { color: var(--rose-clay); font-size: 11px; letter-spacing: .12em; }
-.services-page .sv-steps h3 { margin: 20px 0 16px; font-size: 30px; line-height: 1.1; font-style: italic; }
-.services-page .sv-steps p { margin: 0; }
-.services-page .sv-invitation { padding-block: 88px; background: color-mix(in oklch, var(--lace) 60%, var(--background)); text-align: center; }
-.services-page .sv-invitation h2 { margin-inline: auto; }
-.services-page .sv-invitation .sv-eyebrow { margin-bottom: 24px; }
-.services-page .sv-invitation h2 + p { max-width: 520px; margin: 28px auto; text-wrap: balance; }
-.services-page .sv-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 24px 36px; }
-.services-page .hm-link { min-height: 44px; }
-@media (max-width: 1000px) { .services-page .sv-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .services-page .sv-overview { gap: 24px; } }
-@media (max-width: 700px) {
-  .services-page .hm-wrap { padding-inline: 7%; }
-  .services-page .sv-intro, .services-page .sv-service, .services-page .sv-process, .services-page .sv-invitation { padding-block: 60px; }
-  .services-page .sv-intro h1 { font-size: clamp(42px, 10.5vw, 60px); }
-  .services-page .sv-overview, .services-page .sv-service-grid, .services-page .sv-steps { grid-template-columns: 1fr; }
-  .services-page .sv-overview { gap: 0; }
-  .services-page .sv-service-grid { gap: 32px; }
-  .services-page .sv-actions { flex-direction: column; align-items: center; gap: 16px; }
 }
 
 /* About: carry over the homepage editorial typography, surfaces, and controls */

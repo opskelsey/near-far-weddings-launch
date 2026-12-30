@@ -9,7 +9,7 @@
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
 
-- Keep the homepage as a long-scrolling index route with hash navigation for its sections, while Wedding Services and comparison links open /services. The main navigation links /, /services, /about, and /blog; keep /custom-events available directly but hidden from navigation. Published blog posts and these public pages are indexable; other pages remain noindex unless requested.
+- Keep the homepage as a long-scrolling index route with hash navigation for its sections. The main navigation links /, /about, and /blog; keep /custom-events available directly but hidden from navigation. Published blog posts and these public pages are indexable; other pages remain noindex unless requested.
 - Keep offering names and prices in the shared wedding-offerings module with concrete rule tests, so business values remain consistent.
 - Send intake inquiries directly from browser event handlers to Web3Forms using its publishable submission key and shared input validation, because its free tier blocks server requests; confirm submission only after provider acceptance.
 

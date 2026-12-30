@@ -9,14 +9,16 @@ export function SiteHeader() {
   const [ready, setReady] = useState(false);
   useEffect(() => { setReady(true); }, []);
   const home = pathname === '/';
+  const localInquiry = home || pathname === '/about' || pathname === '/custom-events';
+  const inquiryHash = pathname === '/custom-events' ? 'contact' : 'inquire';
   const close = () => setMenuOpen(false);
   function links(mobile: boolean) {
     const arrow = mobile ? <ArrowRight size={16} /> : null;
     return <>
-      <Link to="/services" aria-current={pathname === '/services' ? 'page' : undefined} onClick={close}>Wedding Services{arrow}</Link>
+      {home ? <a href="#offerings" onClick={close}>Wedding Services{arrow}</a> : <Link to="/" hash="offerings" onClick={close}>Wedding Services{arrow}</Link>}
       <Link to="/about" aria-current={pathname === '/about' ? 'page' : undefined} onClick={close}>About{arrow}</Link>
       <Link to="/blog" aria-current={pathname.startsWith('/blog') ? 'page' : undefined} onClick={close}>Blog{arrow}</Link>
-      {pathname === '/custom-events' ? <a href="#contact" className={mobile ? undefined : 'nav-cta'} onClick={close}>Let’s begin <ArrowRight size={16} /></a> : <Link to="/contact" aria-current={pathname === '/contact' ? 'page' : undefined} className={mobile ? undefined : 'nav-cta'} onClick={close}>Let’s begin <ArrowRight size={16} /></Link>}
+      {localInquiry ? <a href={`#${inquiryHash}`} className={mobile ? undefined : 'nav-cta'} onClick={close}>Let’s begin <ArrowRight size={16} /></a> : <Link to="/" hash="inquire" className={mobile ? undefined : 'nav-cta'} onClick={close}>Let’s begin <ArrowRight size={16} /></Link>}
     </>;
   }
   return <><div className="site-header-space" aria-hidden="true" /><div className="wedding-site shared-navigation">

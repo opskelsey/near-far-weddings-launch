@@ -1,12 +1,4 @@
 # Website roadmap
-- [x] Add Services with supplied copy and existing prices, update service links, and verify desktop, phone, metadata and navigation.
-- [x] Add the closing inquiry section, update the homepage footer and description, and verify layouts and Contact navigation.
-- [x] Italicize Alex’s testimonial and make its decorative quotation mark ivory (latest choice); verify appearance.
-- [x] Move the footer divider above the description and add basic navigation, keeping Custom Events hidden.
-- [x] Make the statement section and Alex testimonial deep olive with ivory text; verify both at desktop and phone sizes.
-- [x] Restyle the homepage Alex testimonial with larger editorial type and a decorative quotation mark; verify desktop and phone layouts.
-- [x] Move the inquiry form to Contact and update its previous links.
-- [x] Verify Contact navigation and unchanged form behavior on desktop, tablet, and phone; simulated provider acceptance checked without sending a live inquiry.
 - [x] Add the supplied Blog cover photo in a left-hand arch, The Blog heading, and a wedding-advice subheader.
 - [x] Add GitHub Markdown blog and image folders with a visible editable starter article.
 - [x] Add thumbnail landing and indexable article pages.
