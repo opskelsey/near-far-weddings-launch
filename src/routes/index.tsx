@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowUp, ArrowUpRight } from 'lucide-react';
+import { ArrowRight, ArrowUp, ArrowUpRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { offerings } from '@/lib/wedding-offerings';
 import hero from '@/assets/vow-to-wander-elopements.jpg';
@@ -73,8 +73,8 @@ function Index() {
             <h1 id="hero-heading">Be a guest of honor at your{"\u00a0"}<em>own wedding</em></h1>
             <p className="hm-hero-copy">Wedding planning and coordination in Phoenix and Sedona – with the organization for a seamless day, and space for the joy of bringing your favorite people together.</p>
             <div className="hm-hero-actions">
-              <Button asChild className="hm-pill"><Link to="/contact">Check your wedding date <ArrowUpRight /></Link></Button>
-              <a href="#offerings" className="hm-link">Explore wedding services <ArrowUpRight size={15} /></a>
+              <Link to="/contact" className="hm-link">Check your wedding date <ArrowRight size={16} /></Link>
+              <a href="#offerings" className="hm-link">Explore wedding services <ArrowRight size={16} /></a>
             </div>
           </div>
           <div className="hm-hero-media">
