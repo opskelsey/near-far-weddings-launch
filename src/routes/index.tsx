@@ -98,7 +98,7 @@ function Index() {
               <p className="hm-fit-philosophy">Make room for what matters</p>
             </div>
             <div className="hm-fit-checklist">
-              <p className="hm-fit-reality">Your wedding is about more than just throwing a party. It’s a chance to gather the people you love most, celebrate your relationship, and make a day that showcases the real you. You should be on the dance floor, catching up with friends and enjoying the moments you’ve been looking forward to—not wondering whether the florist arrived or the dinner service is running late.<br />That’s where I come in. I keep track of the details, stay in touch with your vendors, and make decisions when the plan needs adjusting. I’ll champion your vision, give you practical guidance, and make sure the people who are a part of your wedding know what they need to know.</p>
+              <p className="hm-fit-reality">Your wedding is about more than just throwing a party. It’s a chance to gather the people you love most, celebrate your relationship, and make a day that showcases the real you. You should be on the dance floor, catching up with friends and enjoying the moments you’ve been looking forward to—not wondering whether the florist arrived or the dinner service is running late.<br /><br />That’s where I come in. I keep track of the details, stay in touch with your vendors, and make decisions when the plan needs adjusting. I’ll champion your vision, give you practical guidance, and make sure the people who are a part of your wedding know what they need to know.</p>
             </div>
           </div>
         </section>
