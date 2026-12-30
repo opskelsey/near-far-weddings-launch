@@ -82,8 +82,8 @@ function Index() {
             <h1 id="hero-heading">Be a guest of honor at your{"\u00a0"}<br /><em>own wedding</em></h1>
             <p className="hm-hero-copy">Wedding planning and coordination in Phoenix and Sedona – with the organization for a seamless day, and space for the joy of bringing your favorite people together.</p>
             <div className="hm-hero-actions">
-              <Button asChild className="hm-pill"><a href="#inquire">Let’s begin <ArrowUpRight /></a></Button>
-              <a href="#offerings" className="hm-link">Wedding Services <ArrowUpRight size={15} /></a>
+              <Button asChild className="hm-pill"><a href="#inquire">Check your wedding date <ArrowUpRight /></a></Button>
+              <a href="#offerings" className="hm-link">Explore wedding services <ArrowUpRight size={15} /></a>
             </div>
           </div>
           <div className="hm-hero-media">
