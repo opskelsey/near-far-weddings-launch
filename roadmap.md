@@ -92,4 +92,4 @@
 - [x] Add sand-colored padding around the overlapping photo in the Make room section, like the About page layering.
 - [x] Make the selected homepage photo the bride-with-bridesmaids picture.
 - [x] Crop the homepage hero so the ceremony kiss sits clear of the title, like the original design
-- [ ] Check the closing banner across pages and vertically center its text and button group.
+- [x] Check the closing banner across pages and vertically center its text and button group.
