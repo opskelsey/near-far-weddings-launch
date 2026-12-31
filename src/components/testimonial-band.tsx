@@ -8,7 +8,6 @@ const quotes = [
 export function TestimonialBand() {
  const [index, setIndex] = useState(0);
  const [playing, setPlaying] = useState(false);
- const quote = quotes[index] ?? quotes[0]!;
  useEffect(() => {
   const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
   setPlaying(!preference.matches);
@@ -18,5 +17,5 @@ export function TestimonialBand() {
   const timer = window.setInterval(() => setIndex(current => (current + 1) % quotes.length), 5000);
   return () => window.clearInterval(timer);
  }, [playing]);
- return <section className="rd-testimonials" aria-label="Kind words"><div aria-live="polite"><figure><blockquote>“{quote.text}”</blockquote><figcaption>{quote.name}</figcaption></figure></div><div className="rd-quote-controls"><button type="button" aria-label="Previous testimonial" onClick={() => { setPlaying(false); setIndex((index + quotes.length - 1) % quotes.length); }}><ArrowLeft size={17} /></button><span aria-label={`Testimonial ${index + 1} of ${quotes.length}`}>{index + 1} / {quotes.length}</span><button type="button" aria-label="Next testimonial" onClick={() => { setPlaying(false); setIndex((index + 1) % quotes.length); }}><ArrowRight size={17} /></button><button type="button" className="rd-quote-toggle" onClick={() => setPlaying(value => !value)}>{playing ? 'Pause quotes' : 'Play quotes'}</button></div></section>;
+ return <section className="rd-testimonials" aria-label="Kind words"><div className="rd-quote-stage" aria-live="polite">{quotes.map((item, quoteIndex) => <figure key={item.name} aria-hidden={quoteIndex !== index}><blockquote>“{item.text}”</blockquote><figcaption>{item.name}</figcaption></figure>)}</div><div className="rd-quote-controls"><button type="button" aria-label="Previous testimonial" onClick={() => { setPlaying(false); setIndex((index + quotes.length - 1) % quotes.length); }}><ArrowLeft size={17} /></button><span aria-label={`Testimonial ${index + 1} of ${quotes.length}`}>{index + 1} / {quotes.length}</span><button type="button" aria-label="Next testimonial" onClick={() => { setPlaying(false); setIndex((index + 1) % quotes.length); }}><ArrowRight size={17} /></button></div></section>;
 }

@@ -96,3 +96,8 @@
 - [x] Remove unused old-design photos while retaining the ring photo for link previews.
 - [x] Auto-advance testimonials every five seconds, loop to the first quote, and preserve manual controls.
 - [x] Serve responsive photo sizes and compress active originals without changing the page layouts.
+- [x] Remove the testimonial pause/play button and keep all three quotes at one fixed section height.
+- [x] Match the overlapping homepage photo's padding to the section background.
+- [x] Move the text and buttons down in every shared closing banner for better vertical centering.
+- [x] Add a 1.5-second fade between quotes in every shared testimonial section.
+- [x] Remove the slashes from all three homepage service summaries and put each price on its own italic line.
