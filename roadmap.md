@@ -1,4 +1,6 @@
 # Website roadmap
+- [x] Verify photographic Contact layout with a half-width desktop form.
+- [x] Remove the shared footer logo and tighten email/Instagram lines with an envelope icon.
 - [x] Remove the Services consultation link and keep the date-inquiry link centered.
 - [x] Finish and verify the approved website redesign across Home, About, Services, Contact, and Blog.
 - [x] Apply the supplied rose image at 50% opacity over espresso on closing banners; no credits required.
