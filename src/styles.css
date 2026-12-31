@@ -853,7 +853,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .rd-about-opening .rd-copy { padding-top:90px; }
 .rd-about-opening .rd-copy > p:last-child { margin-top:65px; }
 .rd-about-opening .rd-copy > h1,
-.rd-about-opening .rd-copy > .rd-label { margin-left:-70px; }
+.rd-about-opening .rd-copy > .rd-label { margin-left:-110px; }
 .rd-about-opening .rd-copy > p:last-child { margin-left:70px; }
 .rd-about-photos { height:600px; }
 .rd-about-photos img:first-child { left:0; top:0; width:80%; height:85%; }
@@ -932,7 +932,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
  .rd-about-opening { padding-block:55px 95px; }
  .rd-about-approach { gap:25px; } .rd-about-approach h2 { font-size:30px; } .rd-about-approach > img { height:420px; }
  .rd-about-opening .rd-copy { padding-top:35px; } .rd-about-opening .rd-copy > p:last-child { margin-top:40px; }
- .rd-about-opening .rd-copy > h1, .rd-about-opening .rd-copy > .rd-label { margin-left:-35px; } .rd-about-opening .rd-copy > p:last-child { margin-left:35px; }
+ .rd-about-opening .rd-copy > h1, .rd-about-opening .rd-copy > .rd-label { margin-left:-70px; } .rd-about-opening .rd-copy > p:last-child { margin-left:35px; }
  .rd-experience { padding-block:50px; } .rd-experience .rd-copy { padding:55px 10%; } .rd-package { gap:45px; } .rd-package ul { columns:1; } .rd-contact-details { gap:45px; }
  .shared-header .desktop-nav { gap:24px; }
 }
