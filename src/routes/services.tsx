@@ -7,12 +7,12 @@ import table from '@/assets/tablescape.jpg';
 import rose from '@/assets/rose-detail.jpg';
 import reception from '@/assets/reception-flowers.jpg';
 import fireplace from '@/assets/fireplace-flowers.jpg';
-import shoes from '@/assets/bridal-shoes.jpg';
+import receptionTable from '@/assets/reception-table-candles.jpg';
 
 const servicePhotos = {
   'full-service': { src: reception, alt: 'Autumn wedding flowers with brass candlesticks' },
   'month-of': { src: fireplace, alt: 'Wedding fireplace decorated with flowers and candles' },
-  intimate: { src: shoes, alt: 'Lace bridal shoes with delicate ribbon ties' },
+  intimate: { src: receptionTable, alt: 'Candlelit wedding reception table with eucalyptus garland and amber glassware' },
 };
 const planningSteps = [
   { title: 'We talk', copy: 'You tell me what you have planned, what matters to you, and what you’d like help with.' },
