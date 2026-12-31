@@ -25,11 +25,11 @@ describe('GitHub Markdown blog', () => {
     expect(() => parseBlogPost(source().replace('"Wedding bouquet"', '""'), 'post')).toThrow();
     expect(() => parseBlogPost(source(), 'Wrong Filename')).toThrow();
   });
-  it('includes the editable template and loads it directly by slug', async () => {
-    expect(blogPosts.some(post => post.slug === 'welcome-to-the-blog')).toBe(true);
-    const post = await loadBlogPost('welcome-to-the-blog');
-    expect(post.body).toContain('This is your starter article.');
-    expect(post.image).toBe('/blog/images/wedding-details.jpg');
+  it('loads the existing published article directly by slug', async () => {
+    expect(blogPosts.some(post => post.slug === 'where-to-start-wedding-planning')).toBe(true);
+    const post = await loadBlogPost('where-to-start-wedding-planning');
+    expect(post.body).toContain('You just got engaged');
+    expect(post.image).toBe('/blog/images/engagement-ring-rose.jpg');
   });
   it('returns not found for an unknown article instead of a blank page', async () => {
     await expect(loadBlogPost('missing-post')).rejects.toMatchObject({ isNotFound: true });
@@ -37,11 +37,11 @@ describe('GitHub Markdown blog', () => {
   it('allows Google to index the landing page and published articles', async () => {
     type Head = { meta?: { name?: string; property?: string; content?: string }[]; scripts?: { children?: string }[] };
     const landing = BlogRoute.options.head!({} as never) as Head;
-    const post = await loadBlogPost('welcome-to-the-blog');
+    const post = await loadBlogPost('where-to-start-wedding-planning');
     const article = ArticleRoute.options.head!({ loaderData: { post, origin: 'https://example.com' } } as never) as Head;
     expect(landing.meta?.find(meta => meta.name === 'robots')?.content).toBe('index, follow, max-image-preview:large');
     expect(article.meta?.find(meta => meta.name === 'robots')?.content).toBe('index, follow, max-image-preview:large');
-    expect(article.meta?.find(meta => meta.property === 'og:image')?.content).toBe('https://example.com/blog/images/wedding-details.jpg');
+    expect(article.meta?.find(meta => meta.property === 'og:image')?.content).toBe('https://example.com/blog/images/engagement-ring-rose.jpg');
     expect(JSON.parse(article.scripts?.[0]?.children ?? '{}')['@type']).toBe('BlogPosting');
     const missing = ArticleRoute.options.head!({} as never) as Head;
     expect(missing.meta?.find(meta => meta.name === 'robots')?.content).toBe('noindex, follow');

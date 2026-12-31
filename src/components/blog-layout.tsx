@@ -1,12 +1,9 @@
 import type { ReactNode } from 'react';
-import { ArrowUp } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { SiteFooter } from '@/components/site-footer';
 
 export function BlogLayout({ children }: { children: ReactNode }) {
-  return <div id="top" className="wedding-site blog-page">
+  return <div id="top" className="wedding-site blog-page redesign">
     <main>{children}</main>
-    <footer className="hm-footer">
-      <div className="hm-footer-bottom"><span>© 2026 Marshall & Rose Events</span><Button asChild variant="ghost" size="icon"><a href="#top" aria-label="Back to top"><ArrowUp size={17} /></a></Button></div>
-    </footer>
+    <SiteFooter />
   </div>;
 }

@@ -2,9 +2,21 @@ import { describe, expect, it, vi } from 'vitest';
 import { intakeSchema } from '@/lib/intake-schema';
 import { deliverIntake } from '@/lib/intake';
 
-const input = { name: 'Test Couple', email: 'test@example.com', date: '2027-05-22', services: 'Month-Of Coordination', botcheck: false };
+const input = { name: 'Test Couple', email: 'test@example.com', date: '2027-05-22', services: 'Month-of Coordination', botcheck: false, location: 'Sedona', message: 'An intimate outdoor celebration' };
 
 describe('Intake submissions', () => {
+  it('allows both added fields to be omitted or empty', () => {
+    const { location, message, ...required } = input;
+    expect(intakeSchema.safeParse(required).success).toBe(true);
+    expect(intakeSchema.safeParse({ ...input, location: '', message: '' }).success).toBe(true);
+  });
+  it('includes the location and message in the delivered inquiry', async () => {
+    const send = vi.fn<typeof fetch>().mockResolvedValue(Response.json({ success: true }));
+    await deliverIntake(input, 'test-only', send);
+    const body = send.mock.calls[0]?.[1]?.body;
+    if (!(body instanceof FormData)) throw new Error('Expected form data');
+    expect(body.get('location')).toBe('Sedona'); expect(body.get('message')).toBe('An intimate outdoor celebration');
+  });
   it('rejects missing names, invalid emails, dates, and unavailable services', () => {
     for (const invalid of [{ name: ' ' }, { email: 'invalid' }, { date: '2027-02-30' }, { services: 'Unknown' }]) {
       expect(intakeSchema.safeParse({ ...input, ...invalid }).success).toBe(false);
@@ -23,7 +35,7 @@ describe('Intake submissions', () => {
   });
   it('allows an undecided date', () => expect(intakeSchema.safeParse({ ...input, date: '' }).success).toBe(true));
   it('accepts each newly offered service', () => {
-    for (const services of ['Planning & Coordination', 'Month-Of Coordination', 'Intimate Wedding Coordination']) {
+    for (const services of ['Planning and Coordination', 'Month-of Coordination', 'Intimate Wedding Coordination']) {
       expect(intakeSchema.safeParse({ ...input, services }).success).toBe(true);
     }
   });

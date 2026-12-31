@@ -1,5 +1,6 @@
 # Website roadmap
-- [ ] Execute the approved website redesign — waiting for Kelsey’s original design photos, including the dark fabric closing image, and any required credits.
+- [x] Finish and verify the approved website redesign across Home, About, Services, Contact, and Blog.
+- [x] Apply the supplied rose image at 50% opacity over espresso on closing banners; no credits required.
 - [x] Add the supplied Blog cover photo in a left-hand arch, The Blog heading, and a wedding-advice subheader.
 - [x] Add GitHub Markdown blog and image folders with a visible editable starter article.
 - [x] Add thumbnail landing and indexable article pages.

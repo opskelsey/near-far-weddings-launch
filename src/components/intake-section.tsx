@@ -34,6 +34,7 @@ export function IntakeSection({ service, onServiceChange }: IntakeSectionProps) 
       name: fields.get('name'), email: fields.get('email'),
       date: date ? format(date, 'yyyy-MM-dd') : '', services: service,
       botcheck: fields.get('botcheck') === 'on',
+      location: fields.get('location') ?? '', message: fields.get('message') ?? '',
     });
     if (!parsed.success) {
       setSubmitError(parsed.error.issues[0]?.message ?? 'Please check your details.');
@@ -44,7 +45,7 @@ export function IntakeSection({ service, onServiceChange }: IntakeSectionProps) 
     try {
       const result = await deliverIntake(parsed.data, WEB3FORMS_PUBLIC_ACCESS_KEY);
       if (!result.success) throw new Error('Submission failed');
-      const message = 'Thank you! Your inquiry has been sent. I’ll reply within 1–2 business days.';
+      const message = 'Thank you! Your inquiry has been sent. I’ll reply within two business days.';
       setConfirmation(message);
       toast.success(message);
       form.reset();
@@ -59,7 +60,7 @@ export function IntakeSection({ service, onServiceChange }: IntakeSectionProps) 
   }
 
   return (
-    <section id="inquire" className="intake section-space" aria-labelledby="intake-heading"><div className="intake-inner"><div className="intake-intro"><span aria-hidden="true" className="celestial-star">✦</span><h2 id="intake-heading">Let’s begin, <em>shall we?</em></h2><p>Tell me about your day and I’ll reply within 1–2 business days.</p></div>
+    <section id="inquire" className="intake section-space" aria-labelledby="intake-heading"><div className="intake-inner"><div className="intake-intro"><h2 id="intake-heading">Start your inquiry</h2><p>Tell me about your day and I’ll reply within two business days.</p></div>
       <form onSubmit={submitNote} className="intake-form" aria-busy={sending}>
         <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} aria-hidden="true" />
         <div className="form-row form-names"><label>Your names <span>*</span><input name="name" autoComplete="name" maxLength={100} disabled={sending} required /></label><label htmlFor="wedding-date">Wedding date
@@ -76,7 +77,9 @@ export function IntakeSection({ service, onServiceChange }: IntakeSectionProps) 
           </Popover>
         </label></div>
         <div className="form-row form-single"><label>Email <span>*</span><input type="email" name="email" autoComplete="email" maxLength={255} disabled={sending} required /></label></div>
-        <div className="form-row form-service"><label htmlFor="service">Which service interests you? <span className="optional">(optional)</span><select id="service" name="services" value={service} disabled={sending} onChange={event => onServiceChange(event.target.value)}><option>Not sure yet</option>{offerings.map(item => <option key={item.id}>{item.service}</option>)}</select></label><Button type="submit" className="primary-cta" disabled={sending}>{sending ? <>Sending… <LoaderCircle className="motion-safe:animate-spin" /></> : <>Send it my way <ArrowRight /></>}</Button></div>
+        <div className="form-row form-single"><label>Wedding location <span className="optional">(optional)</span><input name="location" maxLength={200} disabled={sending} /></label></div>
+        <div className="form-row form-single"><label>What do you have in mind? <span className="optional">(optional)</span><textarea name="message" rows={5} maxLength={3000} disabled={sending} /></label></div>
+        <div className="form-row form-service"><label htmlFor="service">Which service interests you? <span className="optional">(optional)</span><select id="service" name="services" value={service} disabled={sending} onChange={event => onServiceChange(event.target.value)}><option>Not sure yet</option>{offerings.map(item => <option key={item.id}>{item.service}</option>)}</select></label><Button type="submit" className="primary-cta" disabled={sending}>{sending ? <>Sending… <LoaderCircle className="motion-safe:animate-spin" /></> : <>Send your inquiry <ArrowRight /></>}</Button></div>
         {confirmation && <p role="status" className="text-sm text-foreground">{confirmation}</p>}
         {submitError && <p role="alert" className="text-sm text-destructive">{submitError}</p>}
       </form>

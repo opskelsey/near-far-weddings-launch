@@ -56,7 +56,7 @@ describe("Search listing metadata", () => {
 
   it("uses the 1200 by 630 homepage photo for social link previews", () => {
     const meta = head().meta;
-    const imageUrl = `${ORIGIN}/wedding-hands-share.jpg`;
+    const imageUrl = `${ORIGIN}/wedding-celebration-share.jpg`;
 
     expect(meta?.find((m) => m.property === "og:image")?.content).toBe(imageUrl);
     expect(meta?.find((m) => m.property === "og:image:width")?.content).toBe("1200");
@@ -74,7 +74,7 @@ describe("Search listing metadata", () => {
   });
 
   it("uses the Phoenix planning description for search and sharing", () => {
-    const description = "Wedding planning & month-of coordination based in Phoenix, Arizona. An experienced planner who can take the weight off your shoulders.";
+    const description = "Phoenix wedding planner serving Sedona, too. Marshall and Rose Events offers wedding planning and coordination with thoughtful guidance and hands-on logistics. Inquire about your date.";
     const meta = head().meta;
 
     expect(meta?.find((m) => m.name === "description")?.content).toBe(description);
