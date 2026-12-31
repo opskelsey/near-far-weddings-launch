@@ -1,4 +1,5 @@
 # Website roadmap
+- [x] Move the About heading and label left toward the photos and add space between the headshot and the body text.
 - [x] Style the Services overview names as colored all-caps subheads.
 - [x] Update Contact’s direct-contact heading and use body typography for email and Instagram.
 - [x] Left-align the Contact inquiry submission button and check all screen sizes.

@@ -850,6 +850,9 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .rd-about-opening { align-items:start; padding-block:70px; }
 .rd-about-opening .rd-copy { padding-top:90px; }
 .rd-about-opening .rd-copy > p:last-child { margin-top:65px; }
+.rd-about-opening .rd-copy > h1,
+.rd-about-opening .rd-copy > .rd-label { margin-left:-70px; }
+.rd-about-opening .rd-copy > p:last-child { margin-left:70px; }
 .rd-about-photos { height:600px; }
 .rd-about-photos img:first-child { left:0; top:0; width:80%; height:85%; }
 .rd-about-photos img:last-child { right:-10%; bottom:0; width:63%; height:65%; border:15px solid var(--redesign-cream); border-bottom:0; border-right:0; }
@@ -921,6 +924,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
  .rd-split { gap:45px; } .rd-overlap { height:440px; } .rd-tall-photo { height:470px; } .rd-section { padding-block:55px; }
  .rd-about-approach { gap:25px; } .rd-about-approach h2 { font-size:30px; } .rd-about-approach > img { height:420px; }
  .rd-about-opening .rd-copy { padding-top:35px; } .rd-about-opening .rd-copy > p:last-child { margin-top:40px; }
+ .rd-about-opening .rd-copy > h1, .rd-about-opening .rd-copy > .rd-label { margin-left:-35px; } .rd-about-opening .rd-copy > p:last-child { margin-left:35px; }
  .rd-experience .rd-copy { padding:55px 10%; } .rd-package { gap:45px; } .rd-package ul { columns:1; } .rd-contact-details { gap:45px; }
  .shared-header .desktop-nav { gap:24px; }
 }
@@ -934,6 +938,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
  .rd-closing { padding:80px 7%; } .rd-actions { gap:15px 30px; }
  .rd-footer { padding:45px 6% 12px; } .rd-footer-main { gap:35px; grid-template-columns:minmax(0,1fr) 80px; } .rd-footer nav a,.rd-footer-blurb > a:not(.wordmark) { min-height:44px; }
  .rd-about-photos { height:500px; } .rd-about-photos img:last-child { right:0; } .rd-about-opening .rd-copy { padding-top:0; } .rd-about-opening .rd-copy > p:last-child { margin-top:28px; }
+ .rd-about-opening .rd-copy > h1, .rd-about-opening .rd-copy > .rd-label, .rd-about-opening .rd-copy > p:last-child { margin-left:0; }
  .rd-about-approach { grid-template-columns:1fr 1fr; gap:0; } .rd-about-approach .rd-copy { grid-column:1/-1; grid-row:2; padding:45px 6%; } .rd-about-approach > img { height:300px; } .rd-about-approach > img:last-child { grid-column:2; grid-row:1; }
  .rd-experience { grid-template-columns:1fr; } .rd-experience .rd-copy { padding:45px 6%; } .rd-experience > img { min-height:0; height:440px; }
  .rd-package,.rd-package:nth-child(even) { grid-template-columns:1fr; gap:30px; padding-block:45px; }
