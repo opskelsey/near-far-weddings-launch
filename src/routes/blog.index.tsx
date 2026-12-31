@@ -4,6 +4,7 @@ import { blogPosts } from '@/lib/blog';
 import { formatBlogDate } from '@/lib/blog-schema';
 import { BlogLayout } from '@/components/blog-layout';
 import { getRequestOrigin } from '@/lib/origin.functions';
+import { blogImageSrcSet } from '@/lib/blog-images';
 
 export const Route = createFileRoute('/blog/')({
   component: BlogIndex,
@@ -28,13 +29,13 @@ export const Route = createFileRoute('/blog/')({
 function BlogIndex() {
   return <BlogLayout>
     <section className="blog-intro blog-wrap">
-      <figure className="blog-hero-photo"><div className="hm-arch"><img src="/blog/images/oxana-daeva-wedding-journal.jpg" alt="Apricot flowers resting on a golden velvet journal against a deep green backdrop" width={1920} height={1440} fetchPriority="high" /></div></figure>
+      <figure className="blog-hero-photo"><div className="hm-arch"><img src="/blog/images/oxana-daeva-wedding-journal.jpg" srcSet={blogImageSrcSet('/blog/images/oxana-daeva-wedding-journal.jpg')} sizes="(max-width: 700px) 100vw, 430px" alt="Apricot flowers resting on a golden velvet journal against a deep green backdrop" width={1920} height={1440} fetchPriority="high" /></div></figure>
       <div className="blog-hero-copy"><h1>The <em>Blog</em></h1><p>Tips, guides, and practical advice for creating your seamless and special wedding day.</p></div>
     </section>
     <section className="blog-list-band" aria-label="Blog articles">
       <div className="blog-wrap blog-grid">
         {blogPosts.map((post, index) => <article className="blog-card" key={post.slug}>
-          <Link to="/blog/$slug" params={{ slug: post.slug }} className="blog-card-image" aria-label={`Read ${post.title}`}><img src={post.image} alt={post.imageAlt} width={1200} height={800} loading={index === 0 ? 'eager' : 'lazy'} fetchPriority="auto" /></Link>
+          <Link to="/blog/$slug" params={{ slug: post.slug }} className="blog-card-image" aria-label={`Read ${post.title}`}><img src={post.image} srcSet={blogImageSrcSet(post.image)} sizes="(max-width: 700px) 100vw, 33vw" alt={post.imageAlt} width={1200} height={800} loading={index === 0 ? 'eager' : 'lazy'} fetchPriority="auto" /></Link>
           <div className="blog-card-copy">
             <p className="blog-eyebrow">{post.category}</p>
             <h2><Link to="/blog/$slug" params={{ slug: post.slug }}>{post.title}</Link></h2>

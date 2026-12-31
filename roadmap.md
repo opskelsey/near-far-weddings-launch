@@ -93,3 +93,6 @@
 - [x] Make the selected homepage photo the bride-with-bridesmaids picture.
 - [x] Crop the homepage hero so the ceremony kiss sits clear of the title, like the original design
 - [x] Check the closing banner across pages and vertically center its text and button group.
+- [x] Remove unused old-design photos while retaining the ring photo for link previews.
+- [x] Auto-advance testimonials every five seconds, loop to the first quote, and preserve manual controls.
+- [x] Serve responsive photo sizes and compress active originals without changing the page layouts.

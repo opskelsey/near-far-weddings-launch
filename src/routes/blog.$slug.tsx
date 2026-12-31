@@ -5,6 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 import { loadBlogPost } from '@/lib/blog';
 import { formatBlogDate } from '@/lib/blog-schema';
 import { getRequestOrigin } from '@/lib/origin.functions';
+import { blogImageSrcSet } from '@/lib/blog-images';
 import { BlogLayout } from '@/components/blog-layout';
 
 export const Route = createFileRoute('/blog/$slug')({
@@ -50,7 +51,7 @@ function BlogArticle() {
         <p className="blog-eyebrow">{post.category}</p><h1>{post.title}</h1>
         <p className="blog-byline">By {post.author} <span aria-hidden="true">·</span> <time dateTime={post.date}>{formatBlogDate(post.date)}</time></p>
       </header>
-      <img className="blog-cover" src={post.image} alt={post.imageAlt} width={1200} height={800} fetchPriority="high" />
+      <img className="blog-cover" src={post.image} srcSet={blogImageSrcSet(post.image)} sizes="(max-width: 700px) 100vw, 1200px" alt={post.imageAlt} width={1200} height={800} fetchPriority="high" />
       <div className="blog-prose"><ReactMarkdown remarkPlugins={[remarkGfm]} skipHtml components={{
         img: ({ node, ...props }) => <img {...props} loading="lazy" />,
         a: ({ node, href, children, ...props }) => {
