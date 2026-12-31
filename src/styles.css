@@ -861,6 +861,8 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .rd-about-approach { display:grid; grid-template-columns:26% minmax(0,1fr) 26%; align-items:center; gap:40px; }
 .rd-about-approach > img { width:100%; height:430px; object-fit:cover; }
 .rd-about-approach h2 { font-size:34px; }
+.redesign .rd-about-approach .rd-copy h2 { margin-bottom:10px; }
+.redesign .rd-about-approach .rd-copy h2 + .rd-label { margin-top:0; }
 .rd-experience { display:grid; grid-template-columns:1fr 1fr; align-items:stretch; padding-block:70px; }
 .rd-experience .rd-copy { padding:75px 12% 65px 18%; align-self:center; }
 .rd-experience .rd-copy .rd-label { margin:40px 0 0; }
