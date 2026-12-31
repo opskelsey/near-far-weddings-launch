@@ -5,7 +5,7 @@ Rework Home and About around the five supplied screenshots, and create Services 
 
 The design takes priority where its wording or placement differs from the copy document. Use the document for the remaining copy and all four supplied meta descriptions. Do not invent marketing copy.
 
-Original photo files will be supplied before implementation. Do not use screenshots as finished photos or substitute lookalikes. The opening photo/video choice is pending; the current proposal keeps the full-width photo.
+Original photo files will be supplied before implementation. Do not use screenshots as finished photos or substitute lookalikes. Keep the full-width opening photograph, as confirmed; no background video.
 
 ## 1. Establish the shared design
 - Warm cream canvas, espresso body text, olive navigation, terracotta labels, sand testimonial bands, and ivory text over dark photographic closing banners.
@@ -96,6 +96,5 @@ Use the same collection on Home and About, with visible previous/next controls a
 Do not send a real test inquiry without Kelsey’s permission. Mocked provider tests do not prove inbox delivery; live receipt remains a separate authorized check. Save the completed work for review without publishing automatically.
 
 ## Needed before implementation
-- Answer the opening photo/video question.
 - Supply the original image files shown in the design, including the dark fabric banner; identify any required photographer credits or usage restrictions.
 - Approve this plan, including the proposed testimonial excerpts.
