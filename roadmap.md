@@ -91,3 +91,4 @@
 - [x] Replace the homepage hero photo with the bridesmaids photo and crop it so the bride sits just above the title.
 - [x] Add sand-colored padding around the overlapping photo in the Make room section, like the About page layering.
 - [x] Make the selected homepage photo the bride-with-bridesmaids picture.
+- [x] Crop the homepage hero so the ceremony kiss sits clear of the title, like the original design
