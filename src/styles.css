@@ -849,7 +849,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .shared-navigation { background:var(--redesign-cream); }
 .shared-navigation .shared-header { border-bottom:0; }
 .shared-header .desktop-nav { text-transform:uppercase; letter-spacing:.21em; font-size:10px; gap:34px; color:var(--primary); font-weight:600; }
-.rd-about-opening { align-items:start; padding-block:70px; }
+.rd-about-opening { align-items:start; padding-block:70px 110px; }
 .rd-about-opening .rd-copy { padding-top:90px; }
 .rd-about-opening .rd-copy > p:last-child { margin-top:65px; }
 .rd-about-opening .rd-copy > h1,
@@ -929,6 +929,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .redesign.blog-page .blog-hero-photo .hm-arch img { border-radius:0; }
 @media(max-width:1000px) {
  .rd-split { gap:45px; } .rd-overlap { height:440px; } .rd-tall-photo { height:470px; } .rd-section { padding-block:55px; } .rd-hero > img { object-position:50% 68%; }
+ .rd-about-opening { padding-block:55px 95px; }
  .rd-about-approach { gap:25px; } .rd-about-approach h2 { font-size:30px; } .rd-about-approach > img { height:420px; }
  .rd-about-opening .rd-copy { padding-top:35px; } .rd-about-opening .rd-copy > p:last-child { margin-top:40px; }
  .rd-about-opening .rd-copy > h1, .rd-about-opening .rd-copy > .rd-label { margin-left:-35px; } .rd-about-opening .rd-copy > p:last-child { margin-left:35px; }
@@ -944,6 +945,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
  .rd-testimonials { padding:55px 7% 25px; }
  .rd-closing { padding:95px 7% 65px; } .rd-actions { gap:15px 30px; }
  .rd-footer { padding:45px 6% 12px; } .rd-footer-main { gap:35px; grid-template-columns:minmax(0,1fr) 80px; } .rd-footer nav a,.rd-footer-blurb > a:not(.wordmark) { min-height:44px; }
+ .rd-about-opening { padding-block:45px 75px; }
  .rd-about-photos { height:500px; } .rd-about-photos img:last-child { right:0; } .rd-about-opening .rd-copy { padding-top:0; } .rd-about-opening .rd-copy > p:last-child { margin-top:28px; }
  .rd-about-opening .rd-copy > h1, .rd-about-opening .rd-copy > .rd-label, .rd-about-opening .rd-copy > p:last-child { margin-left:0; }
  .rd-about-approach { grid-template-columns:1fr 1fr; gap:0; } .rd-about-approach .rd-copy { grid-column:1/-1; grid-row:2; padding:45px 6%; } .rd-about-approach > img { height:300px; } .rd-about-approach > img:last-child { grid-column:2; grid-row:1; }
