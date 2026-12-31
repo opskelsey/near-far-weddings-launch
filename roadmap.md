@@ -1,4 +1,8 @@
 # Website roadmap
+- [x] Style the Services overview names as colored all-caps subheads.
+- [x] Update Contact’s direct-contact heading and use body typography for email and Instagram.
+- [x] Left-align the Contact inquiry submission button and check all screen sizes.
+- [x] Add service photos and verify the decorative wavy planning timeline.
 - [x] Verify photographic Contact layout with a half-width desktop form.
 - [x] Remove the shared footer logo and tighten email/Instagram lines with an envelope icon.
 - [x] Remove the Services consultation link and keep the date-inquiry link centered.
