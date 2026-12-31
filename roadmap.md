@@ -1,4 +1,5 @@
 # Website roadmap
+- [x] Remove the Services consultation link and keep the date-inquiry link centered.
 - [x] Finish and verify the approved website redesign across Home, About, Services, Contact, and Blog.
 - [x] Apply the supplied rose image at 50% opacity over espresso on closing banners; no credits required.
 - [x] Add the supplied Blog cover photo in a left-hand arch, The Blog heading, and a wedding-advice subheader.
