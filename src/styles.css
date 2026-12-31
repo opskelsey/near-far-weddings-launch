@@ -811,6 +811,7 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .rd-hero h1 { font-size:clamp(44px,5.4vw,76px); }
 .rd-hero-content p { font-size:16px; line-height:1.6; max-width:530px; margin:32px auto; text-wrap:balance; }
 .rd-hero-content .rd-link { margin-top:8px; }
+@media (min-width:1001px) { .rd-hero-content { width:min(1150px,88%); padding-top:300px; } .rd-hero h1 { font-size:clamp(72px,8.6vw,124px); } }
 .rd-overlap { position:relative; height:560px; }
 .rd-overlap img { position:absolute; object-fit:cover; }
 .rd-matters-photos img:first-child { right:-10%; top:0; width:82%; height:83%; }
